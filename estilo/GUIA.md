@@ -19,6 +19,9 @@ Wizebot e Cervello (`referencias/movimento-*`) são só referência de **técnic
 - A legenda mostra só o trecho da frase atual, não o texto todo.
 
 ## Elementos visuais
+> **Preferências do dono (fixas, 29/11/2026):**
+> 1. **Um elemento só e grande por cena**, no centro. Nada de ícones pequenos espalhados/flutuando nos cantos ("satélites") nem vários elementos dividindo a tela.
+> 2. **Todo elemento com imagem real dentro** (foto livre em moldura). Ícone/gráfico só quando não existir foto livre para aquela ideia — e aí o ícone também deve ser um só e grande.
 - **Fotos reais** (P&B quando históricas) em molduras arredondadas (raio ~18 px, borda escura grossa, sombra), flutuando com leve movimento/zoom. Ex.: navio, iceberg, capitão, navio vizinho, bote.
 - **Ícones 3D** estilo "app icon": azulejo arredondado com volume (brilho no topo, sombra embaixo), **branco** com símbolo escuro, ou **vermelho** com símbolo branco (alerta, cadeado). Pequenos ícones-satélite desfocados em volta do principal dão profundidade.
   - **Feitos em código** (CSS/SVG em Remotion). Não usar Higgsfield nem geração de imagem paga.

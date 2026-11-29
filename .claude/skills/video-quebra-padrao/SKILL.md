@@ -20,6 +20,7 @@ Antes de tudo, leia `estilo/GUIA.md` e olhe `estilo/referencias/titanic-prancha.
 8. **Entrega**: renderize `final.mp4` (1080×1920, 30 fps, só narração — **sem música/efeitos**) e envie com `post.md` (legenda do post + hashtags, regras na skill `crescimento-instagram`).
 
 ## Como construir no Remotion
+- **Preferência do dono:** cada cena = **um elemento só, grande, com foto real dentro**. Sem ícones-satélite espalhados. Ícone só quando não houver foto livre. (Detalhes em `estilo/GUIA.md`.)
 - O projeto Remotion vive na raiz deste repositório. Se ainda não existir, crie (skills `remotion:*` ajudam). Reaproveite e melhore componentes já existentes em `src/` — nunca recomece do zero se já houver.
 - Componentes esperados: fundo com vinheta, legenda karaokê, foto em moldura, ícone 3D em código (branco/vermelho), gráficos em linha, contador, card de vidro, texto circular, anéis, câmera 3D/profundidade, card final Seguir.
 - Imagens: domínio público/licença livre (Wikimedia Commons, Library of Congress). Fonte e licença em `videos/<slug>/imagens/FONTES.md`. Sem imagem livre → ícone/gráfico.

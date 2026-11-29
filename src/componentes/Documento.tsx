@@ -1,5 +1,5 @@
 import React from 'react';
-import { interpolate, useCurrentFrame } from 'remotion';
+import { Img, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { FONTE, VERMELHO } from './base';
 import { Glifo, NomeGlifo } from './glifos';
 
@@ -18,7 +18,9 @@ export const Documento: React.FC<{
   icone?: NomeGlifo;
   claro?: boolean;
   linhas?: string[];
-}> = ({ titulo, rotulo, nome, apagarEm, riscarEm, novoNome, digitarEm = 0, icone = 'mulher', claro, linhas = [] }) => {
+  /** foto (relativa a videos/) no lugar do ícone */
+  foto?: string;
+}> = ({ titulo, rotulo, nome, apagarEm, riscarEm, novoNome, digitarEm = 0, icone = 'mulher', claro, linhas = [], foto }) => {
   const frame = useCurrentFrame();
   const apagado = apagarEm === undefined ? 0 : interpolate(frame, [apagarEm, apagarEm + 20], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const risco = riscarEm === undefined ? 0 : interpolate(frame, [riscarEm, riscarEm + 12], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
@@ -42,8 +44,8 @@ export const Documento: React.FC<{
       <div style={{ display: 'flex', alignItems: 'center', gap: 34 }}>
         <div
           style={{
-            width: 150,
-            height: 150,
+            width: foto ? 190 : 150,
+            height: foto ? 230 : 150,
             borderRadius: 30,
             background: claro ? '#cfcfcf' : 'rgba(255,255,255,0.1)',
             display: 'flex',
@@ -52,7 +54,11 @@ export const Documento: React.FC<{
             overflow: 'hidden',
           }}
         >
-          <Glifo nome={icone} tamanho={128} cor={claro ? '#555' : '#bdbdbd'} fundo={claro ? '#cfcfcf' : '#2a2a2a'} />
+          {foto ? (
+            <Img src={staticFile(foto)} style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'grayscale(1) contrast(1.1)' }} />
+          ) : (
+            <Glifo nome={icone} tamanho={128} cor={claro ? '#555' : '#bdbdbd'} fundo={claro ? '#cfcfcf' : '#2a2a2a'} />
+          )}
         </div>
         <div>
           <div style={{ color: sub, fontSize: 30, fontWeight: 700, letterSpacing: 4, textTransform: 'uppercase' }}>{titulo}</div>

@@ -8,6 +8,6 @@ Quando o dono pedir um vídeo ou temas:
 2. Para temas, ganchos, capa, legenda do post e métricas: `.claude/skills/crescimento-instagram/SKILL.md`.
 3. Estilo visual: `estilo/GUIA.md` — **o vídeo do Titanic é sempre a referência** (`estilo/referencias/`, `estilo/roteiro-modelo-titanic.md`).
 
-Regras fixas: 1080×1920; fundo preto, branco + vermelho #E53935; legenda karaokê sincronizada com a voz; sem música/efeitos; sem Higgsfield; imagens só livres; site bloqueado → pedir liberação ao dono. Fale com o dono em português simples.
+Regras fixas: 1080×1920; **uma foto real grande por cena (sem ícones espalhados)**; fundo preto, branco + vermelho #E53935; legenda karaokê sincronizada com a voz; sem música/efeitos; sem Higgsfield; imagens só livres; site bloqueado → pedir liberação ao dono. Fale com o dono em português simples.
 
 `docs/superpowers/` guarda um design e um plano de um motor Remotion reutilizável — use como ideia ao construir os componentes, não é obrigatório seguir.
