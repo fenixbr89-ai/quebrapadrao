@@ -1,0 +1,22 @@
+{
+  "slug": "2026-11-29-taliba-mulheres",
+  "titulo": "O que o Talibã está fazendo com as mulheres",
+  "pergunta": "qual regra te chocou mais?",
+  "cenas": [
+    { "id": "abertura", "texto": "No Afeganistão, uma mulher pode perder até o próprio nome.", "destaques": ["Afeganistão"], "vermelhos": ["nome"], "visual": "Documento de vidro com o nome sendo apagado; ícone mulher" },
+    { "id": "poder", "texto": "Em 2021, o Talibã voltou ao poder.", "destaques": ["2021", "Talibã"], "visual": "Foto real: talibãs em Cabul, ago/2021 (VOA)" },
+    { "id": "escola", "texto": "Primeiro, meninas foram proibidas de estudar depois do sexto ano.", "destaques": ["sexto"], "vermelhos": ["proibidas"], "visual": "Ícone escola + cadeado vermelho" },
+    { "id": "milhoes", "texto": "Hoje, são mais de 2,6 milhões fora da escola.", "vermelhos": ["2,6", "milhões"], "visual": "Contador 2,6 milhões + grade de meninas acendendo em vermelho" },
+    { "id": "universidade", "texto": "Depois, as universidades fecharam para elas.", "destaques": ["universidades"], "visual": "Ícone capelo + X vermelho" },
+    { "id": "enfermagem", "texto": "Em 2024, até cursos de enfermagem e parteira foram proibidos.", "destaques": ["enfermagem", "parteira"], "vermelhos": ["proibidos"], "visual": "Ícone cruz médica + cadeado" },
+    { "id": "voz", "texto": "Uma lei passou a proibir a voz da mulher em público.", "vermelhos": ["voz"], "visual": "Ícone microfone riscado vermelho + texto circular 'silêncio'" },
+    { "id": "medicos", "texto": "Agora, médicos homens não podem atender mulheres sem um homem da família junto.", "destaques": ["médicos", "homens", "família"], "vermelhos": ["não"], "visual": "Estetoscópio + card de vidro 'atendimento negado'" },
+    { "id": "balkh", "texto": "Na província de Balkh, hospitais receberam ordem de não chamar mulheres pelo nome.", "destaques": ["Balkh"], "vermelhos": ["nome"], "visual": "Receita médica: 'Paciente: Fatima' sendo riscado (cena clara, quebra de ritmo)" },
+    { "id": "bibi", "texto": "No lugar, só uma palavra: Bibi, que quer dizer senhora.", "destaques": ["senhora"], "vermelhos": ["Bibi"], "visual": "Receita com 'Paciente: Bibi' em vermelho" },
+    { "id": "russia", "texto": "Mesmo assim, a Rússia já reconheceu o governo deles.", "destaques": ["Rússia"], "visual": "Ícone globo + bandeira com check; foto humvee pequena" },
+    { "id": "virada1", "texto": "Não foi uma lei só.", "destaques": ["Não", "foi", "uma", "lei", "só"], "visual": "Ícone documento + um alerta" },
+    { "id": "virada2", "texto": "Foi uma de cada vez, até apagar metade do país.", "destaques": ["metade"], "vermelhos": ["apagar"], "visual": "Recapitulação: mulher no centro com todos os ícones em volta, que ficam vermelhos" },
+    { "id": "pergunta", "texto": "Qual dessas regras te chocou mais? Comenta.", "destaques": ["Comenta."], "visual": "Balão 'você: qual regra te chocou mais?'" },
+    { "id": "final", "texto": "E segue o @quebra.padrao.", "destaques": ["@quebra.padrao"], "visual": "Card final; Seguir vira Seguindo" }
+  ]
+}

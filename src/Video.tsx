@@ -1,0 +1,58 @@
+import React from 'react';
+import { AbsoluteFill, Audio, CalculateMetadataFunction, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { Fundo } from './componentes/base';
+import { Legenda } from './componentes/Legenda';
+import { calcularCenas, duracaoTotal, estimarTiming, Roteiro, Timing } from './roteiro';
+
+export type DefCena = { C: React.FC; claro?: boolean };
+
+export type VideoProps = {
+  roteiro: Roteiro;
+  /** null → tempos estimados (storyboard antes da narração). */
+  timing: Timing | null;
+  /** Caminho do áudio relativo a videos/ (ou null). */
+  audio: string | null;
+};
+
+const timingDe = (p: VideoProps) => p.timing ?? estimarTiming(p.roteiro);
+
+export const calcularMetadata: CalculateMetadataFunction<VideoProps> = ({ props }) => {
+  const cenas = calcularCenas(props.roteiro, timingDe(props), 30);
+  return { durationInFrames: duracaoTotal(cenas), fps: 30, width: 1080, height: 1920 };
+};
+
+export const criarVideo = (defs: Record<string, DefCena>): React.FC<VideoProps> => {
+  const VideoComp: React.FC<VideoProps> = (props) => {
+    const frame = useCurrentFrame();
+    const { fps } = useVideoConfig();
+    const timing = timingDe(props);
+    const cenas = calcularCenas(props.roteiro, timing, fps);
+    const t = frame / fps;
+    const atual = cenas.findLast((c) => frame >= c.inicioFrame) ?? cenas[0];
+    const cenaR = props.roteiro.cenas.find((c) => c.id === atual.id)!;
+    const claro = defs[atual.id]?.claro;
+    return (
+      <AbsoluteFill style={{ background: '#000' }}>
+        {cenas.map((c) => {
+          const def = defs[c.id];
+          if (!def) throw new Error(`Cena sem visual: ${c.id}`);
+          return (
+            <Sequence key={c.id} from={c.inicioFrame} durationInFrames={c.duracaoFrames} name={c.id}>
+              <Fundo claro={def.claro} />
+              <def.C />
+            </Sequence>
+          );
+        })}
+        <Legenda
+          palavras={timing.palavras.slice(atual.palavraInicio, atual.palavraFim)}
+          destaques={cenaR.destaques ?? []}
+          vermelhos={cenaR.vermelhos ?? []}
+          t={t}
+          claro={claro}
+        />
+        {props.audio ? <Audio src={staticFile(props.audio)} /> : null}
+      </AbsoluteFill>
+    );
+  };
+  return VideoComp;
+};
