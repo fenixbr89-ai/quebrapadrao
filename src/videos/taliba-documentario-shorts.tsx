@@ -3,7 +3,7 @@
 // contadores; mapas em linha; de vez em quando um vídeo em tela cheia "para respirar".
 import React from 'react';
 import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } from 'remotion';
-import { Aneis, CardVidro, Contador, FotoMoldura, GradePessoas, Icone3D } from '../componentes/elementos';
+import { Aneis, AnelPct, CardAviso, Contador, FileiraAcende, GradePessoas, Icone3D } from '../componentes/elementos';
 import { Camera, Em, FONTE, Surge } from '../componentes/base';
 import { CenaDoc } from '../componentes/CenaDoc';
 import { Documento } from '../componentes/Documento';
@@ -58,13 +58,7 @@ const aviso = (src: string, icone: NomeGlifo, data: string, texto: string, pos =
         <CenaDoc src={src} pb={false} posicaoH={pos} zoomDe={1.02} zoomPara={1.12} />
         <Em x={1380} y={560}>
           <Surge atraso={Math.round(d * 0.22)} de={0.85} subida={60}>
-            <CardVidro largura={640} style={{ display: 'flex', alignItems: 'center', gap: 30, background: 'linear-gradient(160deg, rgba(30,30,30,0.9), rgba(12,12,12,0.9))' }}>
-              <Icone3D nome={icone} tamanho={120} />
-              <div>
-                <div style={{ fontSize: 26, fontWeight: 700, letterSpacing: 4, color: '#9a9a9a' }}>{data}</div>
-                <div style={{ fontSize: 40, fontWeight: 800, lineHeight: 1.15, marginTop: 6 }}>{texto}</div>
-              </div>
-            </CardVidro>
+            <CardAviso icone={icone} data={data} texto={texto} />
           </Surge>
         </Em>
       </>

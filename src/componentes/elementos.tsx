@@ -267,3 +267,67 @@ export const GradePessoas: React.FC<{
     </div>
   );
 };
+
+/** Card de aviso (data + frase) no tamanho do conteúdo — não esticado. Dono gostou: "como uma legendazinha". */
+export const CardAviso: React.FC<{ icone: NomeGlifo; data: string; texto: string }> = ({ icone, data, texto }) => (
+  <div
+    style={{
+      display: 'inline-flex',
+      alignItems: 'center',
+      gap: 24,
+      padding: '22px 34px 22px 22px',
+      borderRadius: 30,
+      background: 'linear-gradient(160deg, rgba(34,34,34,0.92), rgba(14,14,14,0.92))',
+      border: '1.5px solid rgba(255,255,255,0.16)',
+      boxShadow: '0 30px 70px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.18)',
+      backdropFilter: 'blur(14px)',
+      fontFamily: FONTE,
+      color: '#fff',
+      maxWidth: 560,
+    }}
+  >
+    <Icone3D nome={icone} tamanho={96} />
+    <div style={{ maxWidth: 400 }}>
+      <div style={{ fontSize: 21, fontWeight: 700, letterSpacing: 4, color: '#9a9a9a' }}>{data}</div>
+      <div style={{ fontSize: 34, fontWeight: 800, lineHeight: 1.15, marginTop: 4 }}>{texto}</div>
+    </div>
+  </div>
+);
+
+/** Anel que enche até `pct` (0–100) com número no meio. */
+export const AnelPct: React.FC<{ pct: number; inicio?: number; fim?: number; centro: string; rotulo: string; tamanho?: number }> = ({ pct, inicio = 4, fim = 34, centro, rotulo, tamanho = 360 }) => {
+  const frame = useCurrentFrame();
+  const p = interpolate(frame, [inicio, fim], [0, pct / 100], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: (x) => 1 - Math.pow(1 - x, 3) });
+  const r = tamanho / 2 - 14;
+  const c = 2 * Math.PI * r;
+  return (
+    <div style={{ display: 'flex', alignItems: 'center', gap: 60, fontFamily: FONTE }}>
+      <div style={{ position: 'relative', width: tamanho, height: tamanho }}>
+        <svg width={tamanho} height={tamanho} style={{ transform: 'rotate(-90deg)' }}>
+          <circle cx={tamanho / 2} cy={tamanho / 2} r={r} fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth={22} />
+          <circle cx={tamanho / 2} cy={tamanho / 2} r={r} fill="none" stroke="#fff" strokeWidth={22} strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - p)} />
+        </svg>
+        <div style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 900, fontSize: tamanho * 0.26 }}>{centro}</div>
+      </div>
+      <div style={{ color: '#fff', fontWeight: 800, fontSize: 56, maxWidth: 620, lineHeight: 1.1 }}>{rotulo}</div>
+    </div>
+  );
+};
+
+/** Fileira de ícones com nome embaixo, acendendo um por um. */
+export const FileiraAcende: React.FC<{ itens: { icone: NomeGlifo; nome: string }[]; passo?: number }> = ({ itens, passo = 8 }) => {
+  const frame = useCurrentFrame();
+  return (
+    <div style={{ display: 'flex', gap: 70, fontFamily: FONTE }}>
+      {itens.map((it, i) => {
+        const k = interpolate(frame, [i * passo, i * passo + 10], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+        return (
+          <div key={it.nome} style={{ textAlign: 'center', opacity: k, transform: `translateY(${(1 - k) * 30}px) scale(${0.85 + 0.15 * k})` }}>
+            <Icone3D nome={it.icone} tamanho={170} />
+            <div style={{ marginTop: 28, color: '#fff', fontWeight: 800, fontSize: 36 }}>{it.nome}</div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
