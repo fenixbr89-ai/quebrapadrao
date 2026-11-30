@@ -11,6 +11,8 @@ type Props = {
   t: number;
   /** Fundo claro: inverte as cores. */
   claro?: boolean;
+  /** 'minimal': só branco (sem vermelho), letra mais fina, destaque por peso. */
+  tema?: 'padrao' | 'minimal';
 };
 
 
@@ -39,7 +41,8 @@ const blocos = (palavras: PalavraTempo[], MAX_BLOCO: number): number[][] => {
 };
 
 /** Legenda karaokê: palavra futura quase invisível, falada em branco, destaques em negrito (branco/vermelho). */
-export const Legenda: React.FC<Props> = ({ palavras, destaques, vermelhos, t, claro }) => {
+export const Legenda: React.FC<Props> = ({ palavras, destaques, vermelhos, t, claro, tema = 'padrao' }) => {
+  const min = tema === 'minimal';
   const { width, height } = useVideoConfig();
   const horizontal = width > height;
   if (!palavras.length) return null;
@@ -62,7 +65,7 @@ export const Legenda: React.FC<Props> = ({ palavras, destaques, vermelhos, t, cl
         width: horizontal ? 1400 : 864,
         textAlign: 'center',
         fontFamily: FONTE,
-        fontSize: horizontal ? 56 : 48,
+        fontSize: min ? (horizontal ? 46 : 44) : horizontal ? 56 : 48,
         lineHeight: 1.3,
         letterSpacing: -0.3,
       }}
@@ -70,21 +73,21 @@ export const Legenda: React.FC<Props> = ({ palavras, destaques, vermelhos, t, cl
       {bloco.map((i) => {
         const p = palavras[i];
         const n = normalizar(p.palavra);
-        const verm = nv.includes(n);
-        const dest = verm || nd.includes(n);
+        const verm = !min && nv.includes(n);
+        const dest = verm || nd.includes(n) || (min && nv.includes(n));
         const k = interpolate(t, [p.inicio - 0.04, p.inicio + 0.1], [0, 1], {
           extrapolateLeft: 'clamp',
           extrapolateRight: 'clamp',
         });
         const corFalada = verm ? VERMELHO : claro ? '#111' : '#fff';
-        const corFutura = verm ? 'rgba(229,57,53,0.22)' : claro ? 'rgba(0,0,0,0.16)' : 'rgba(255,255,255,0.17)';
+        const corFutura = verm ? 'rgba(229,57,53,0.22)' : claro ? 'rgba(0,0,0,0.16)' : min ? 'rgba(255,255,255,0.32)' : 'rgba(255,255,255,0.17)';
         return (
           <span
             key={i}
             style={{
               display: 'inline-block',
               marginRight: 13,
-              fontWeight: dest ? 800 : 600,
+              fontWeight: min ? (dest ? 600 : 400) : dest ? 800 : 600,
               color: k > 0.5 ? corFalada : corFutura,
               transform: `translateY(${(1 - k) * 6}px)`,
               textShadow: k > 0.5 && !claro ? '0 2px 18px rgba(0,0,0,0.8)' : undefined,

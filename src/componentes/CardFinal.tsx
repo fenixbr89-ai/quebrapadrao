@@ -85,8 +85,8 @@ export const CardSeguir: React.FC<{ trocaEm?: number; antes?: string; depois?: s
           fontWeight: 800,
           fontSize: 42,
           transform: `scale(${1 - 0.08 * Math.sin(Math.min(1, clique) * Math.PI)})`,
-          background: seguindo ? '#2c2c2c' : antes === 'Seguir' ? '#f2f2f2' : '#E53935',
-          color: seguindo || antes !== 'Seguir' ? '#fff' : '#111',
+          background: seguindo ? '#2c2c2c' : '#f2f2f2',
+          color: seguindo ? '#fff' : '#111',
           border: seguindo ? '2px solid #444' : '2px solid #fff',
         }}
       >

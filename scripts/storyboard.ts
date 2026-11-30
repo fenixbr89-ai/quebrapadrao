@@ -23,7 +23,7 @@ const roteiro: Roteiro = JSON.parse(fs.readFileSync(path.join(dir, 'roteiro.json
 const timingPath = path.join(dir, 'timing.json');
 const timing: Timing | null = fs.existsSync(timingPath) ? JSON.parse(fs.readFileSync(timingPath, 'utf8')) : null;
 const horizontal = args.includes('--horizontal');
-const props = { roteiro, timing, audio: null, formato: horizontal ? 'horizontal' : 'vertical' };
+const props = { roteiro, timing, audio: null, formato: horizontal ? 'horizontal' : 'vertical', tema: args.includes('--minimal') ? 'minimal' : 'padrao' };
 const cenas = calcularCenas(roteiro, timing ?? estimarTiming(roteiro));
 const saida = path.join(dir, 'storyboard');
 fs.mkdirSync(saida, { recursive: true });

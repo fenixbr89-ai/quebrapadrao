@@ -5,7 +5,7 @@ import { AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig } fr
 import { geoMercator, geoPath, GeoPermissibleObjects } from 'd3-geo';
 import { feature } from 'topojson-client';
 import mundo from 'world-atlas/countries-50m.json';
-import { FONTE, VERMELHO } from './base';
+import { FONTE } from './base';
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
@@ -38,18 +38,19 @@ export const Mapa: React.FC<{
   const zoom = interpolate(frame, [0, durationInFrames], [1, zoomPara]);
   const entra = interpolate(frame, [0, 8], [0, 1], clamp);
   return (
-    <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 40%, #161616 0%, #050505 70%, #000 100%)', opacity: entra }}>
+    <AbsoluteFill style={{ background: '#000', opacity: entra }}>
       <svg width={width} height={height} style={{ transform: `scale(${zoom})`, transformOrigin: '50% 40%' }}>
         {paises.map((f) => {
           const d = caminho(f) ?? '';
           const dest = destaques.find((x) => x.id === f.id);
-          if (!dest) return <path key={f.id} d={d} fill="#1d1d1d" stroke="#3a3a3a" strokeWidth={1.2} />;
+          if (!dest) return <path key={f.id} d={d} fill="none" stroke="rgba(255,255,255,0.16)" strokeWidth={1} />;
           const p = interpolate(frame, [dest.inicio ?? 2, (dest.inicio ?? 2) + 26], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
-          const cor = dest.cor === 'vermelho' ? VERMELHO : '#ffffff';
+          // destaque "vermelho" (ênfase) = preenchimento branco suave; o normal = só contorno
+          const enf = dest.cor === 'vermelho';
           return (
             <g key={f.id}>
-              <path d={d} fill={dest.cor === 'vermelho' ? `rgba(229,57,53,${0.35 * p})` : `rgba(255,255,255,${0.12 * p})`} stroke="none" />
-              <path d={d} fill="none" stroke={cor} strokeWidth={4} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} style={{ filter: `drop-shadow(0 0 12px ${cor})` }} />
+              <path d={d} fill={`rgba(255,255,255,${(enf ? 0.22 : 0.05) * p})`} stroke="none" />
+              <path d={d} fill="none" stroke="#fff" strokeWidth={1.6} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
             </g>
           );
         })}
@@ -61,21 +62,21 @@ export const Mapa: React.FC<{
               const my = Math.min(a[1], b[1]) - Math.abs(b[0] - a[0]) * 0.35;
               const p = interpolate(frame, [arco.inicio ?? 6, arco.fim ?? 34], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
               return (
-                <path d={`M${a[0]},${a[1]} Q${mx},${my} ${b[0]},${b[1]}`} fill="none" stroke={VERMELHO} strokeWidth={5} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} style={{ filter: `drop-shadow(0 0 10px ${VERMELHO})` }} />
+                <path d={`M${a[0]},${a[1]} Q${mx},${my} ${b[0]},${b[1]}`} fill="none" stroke="#fff" strokeWidth={1.6} strokeDasharray="6 8" pathLength={undefined} style={{ clipPath: `inset(0 ${(1 - p) * 100}% 0 0)` }} />
               );
             })()
           : null}
         {pinos.map((pn, i) => {
           const [x, y] = proj([pn.lon, pn.lat])!;
           const ini = pn.inicio ?? 10;
-          const s = interpolate(frame, [ini, ini + 8], [0, 1], { ...clamp, easing: Easing.out(Easing.back(2)) });
+          const s = interpolate(frame, [ini, ini + 14], [0, 1], { ...clamp, easing: Easing.bezier(0.22, 1, 0.36, 1) });
           const pulso = ((frame - ini) % 30) / 30;
-          const cor = pn.vermelho ? VERMELHO : '#fff';
           return (
             <g key={i} opacity={s > 0 ? 1 : 0}>
-              <circle cx={x} cy={y} r={14 + pulso * 40} fill="none" stroke={cor} strokeWidth={3} opacity={(1 - pulso) * s} />
-              <circle cx={x} cy={y} r={12 * s} fill={cor} style={{ filter: `drop-shadow(0 0 10px ${cor})` }} />
-              <text x={x + 26} y={y + 12} fill="#fff" fontFamily={FONTE} fontWeight={800} fontSize={38} letterSpacing={3} opacity={s} style={{ textTransform: 'uppercase', paintOrder: 'stroke', stroke: '#000', strokeWidth: 6 }}>
+              <circle cx={x} cy={y} r={8 + pulso * 26} fill="none" stroke="#fff" strokeWidth={1} opacity={(1 - pulso) * s * 0.8} />
+              <circle cx={x} cy={y} r={5 * s} fill="#fff" />
+              <line x1={x + 10} y1={y} x2={x + 10 + 40 * s} y2={y} stroke="#fff" strokeWidth={1} />
+              <text x={x + 60} y={y + 9} fill="#fff" fontFamily={FONTE} fontWeight={400} fontSize={26} letterSpacing={6} opacity={s} style={{ textTransform: 'uppercase' }}>
                 {pn.nome}
               </text>
             </g>

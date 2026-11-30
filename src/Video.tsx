@@ -14,6 +14,8 @@ export type VideoProps = {
   audio: string | null;
   /** 'horizontal' = 1920×1080 (YouTube); padrão vertical 1080×1920 (Reels). */
   formato?: 'vertical' | 'horizontal';
+  /** estilo da legenda */
+  tema?: 'padrao' | 'minimal';
 };
 
 const timingDe = (p: VideoProps) => p.timing ?? estimarTiming(p.roteiro);
@@ -52,6 +54,7 @@ export const criarVideo = (defs: Record<string, DefCena>): React.FC<VideoProps> 
           vermelhos={cenaR.vermelhos ?? []}
           t={t}
           claro={claro}
+          tema={props.tema}
         />
         {props.audio ? <Audio src={staticFile(props.audio)} /> : null}
       </AbsoluteFill>

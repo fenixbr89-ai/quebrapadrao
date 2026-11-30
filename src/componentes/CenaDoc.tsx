@@ -41,7 +41,7 @@ export const CenaDoc: React.FC<{
     objectFit: 'cover',
     objectPosition: horizontal ? posicaoH ?? posicao : posicao,
     transform: `scale(${zoom}) translateX(${pan * p}px) rotate(${rot * p}deg)`,
-    filter: `${pb ? 'grayscale(1) ' : ''}contrast(1.12) brightness(${0.92 - escuro * 0.6}) blur(${(1 - entra) * 10}px)`,
+    filter: `${pb ? 'grayscale(1) contrast(1.12) ' : 'contrast(1.04) saturate(0.92) '}brightness(${0.95 - escuro * 0.6}) blur(${(1 - entra) * 10}px)`,
   };
   return (
     <AbsoluteFill style={{ background: '#000', opacity: entra * sai }}>

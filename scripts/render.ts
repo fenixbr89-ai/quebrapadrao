@@ -20,7 +20,8 @@ if (audioRel && !fs.existsSync(path.join(dir, audioRel))) throw new Error(`Áudi
 const audio = audioRel ? `${slug}/${audioRel}` : null;
 const final = Boolean(timing && audio);
 const formato = args.includes('--horizontal') ? 'horizontal' : 'vertical';
-const props = { roteiro, timing, audio, formato };
+const tema = args.includes('--minimal') ? 'minimal' : 'padrao';
+const props = { roteiro, timing, audio, formato, tema };
 const iq = args.indexOf('--frames');
 const frameRange = iq >= 0 ? (args[iq + 1].split('-').map(Number) as [number, number]) : undefined;
 const saida = path.join(dir, (final ? 'final' : 'previa') + (formato === 'horizontal' ? '-youtube' : '') + (frameRange ? '-trecho' : '') + '.mp4');

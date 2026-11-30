@@ -7,7 +7,7 @@ import { CenaDoc } from '../componentes/CenaDoc';
 import { CardSeguir } from '../componentes/CardFinal';
 import { Camera, Em } from '../componentes/base';
 import { Mapa, PAIS } from '../componentes/Mapa';
-import { AnoContando, Capitulo, Carimbo, Escurecer, Grao, ItemLinha, LinhaDoTempo, ListaRiscada, LowerThird, NumeroGrande, OndaSilenciada, TextoCinetico } from '../componentes/motion';
+import { Abertura, AnoContando, Capitulo, Carimbo, ItemLinha, LinhaDoTempo, ListaRiscada, LowerThird, NumeroGrande, OndaSilenciada, TextoCinetico } from '../componentes/motion';
 import { DefCena } from '../Video';
 
 const S = '2026-11-29-taliba-mulheres/';
@@ -19,14 +19,16 @@ const VL = (a: string) => L + 'videos/' + a;
 
 type Midia = React.ComponentProps<typeof CenaDoc>;
 
-/** Uma cena = mídia em tela cheia + (opcional) animação por cima + (opcional) cartão de capítulo no começo. */
-const cena = (m: Midia, extra?: React.ReactNode, cap?: [string, string]): DefCena => {
+/** Uma cena = mídia em tela cheia (cores reais) + (opcional) animação por cima + (opcional) capítulo no começo.
+ *  `cortina`: a imagem abre de uma faixa fina no meio. */
+const cena = (m: Midia, extra?: React.ReactNode, cap?: [string, string], cortina?: boolean): DefCena => {
   const C: React.FC = () => {
     const { durationInFrames } = useVideoConfig();
     const capDur = cap ? Math.min(48, Math.floor(durationInFrames * 0.45)) : 0;
+    const midia = <CenaDoc pb={false} {...m} />;
     return (
-      <AbsoluteFill>
-        <CenaDoc {...m} />
+      <AbsoluteFill style={{ background: '#000' }}>
+        {cortina || cap ? <Sequence from={capDur} layout="none"><Abertura>{midia}</Abertura></Sequence> : midia}
         {extra ? (
           <Sequence from={capDur} layout="none">
             {extra}
@@ -38,7 +40,6 @@ const cena = (m: Midia, extra?: React.ReactNode, cap?: [string, string]): DefCen
             <Capitulo numero={cap[0]} titulo={cap[1]} />
           </Sequence>
         ) : null}
-        <Grao />
       </AbsoluteFill>
     );
   };
@@ -50,7 +51,6 @@ const anim = (no: React.ReactNode): DefCena => {
   const C: React.FC = () => (
     <AbsoluteFill style={{ background: '#000' }}>
       {no}
-      <Grao />
     </AbsoluteFill>
   );
   return { C };
@@ -93,7 +93,7 @@ const Final: React.FC = () => {
 
 export const cenasTalibaDocumentario: Record<string, DefCena> = {
   // ABERTURA
-  'a-01': cena({ src: FS('meninas-janela.jpg'), posicaoH: 'center 40%', zoomDe: 1.25, zoomPara: 1.05 }, <LowerThird titulo="Mazar-i-Sharif" sub="Província de Balkh · Afeganistão" inicio={10} />),
+  'a-01': cena({ src: FS('meninas-janela.jpg'), posicaoH: 'center 40%', zoomDe: 1.25, zoomPara: 1.05 }, <LowerThird titulo="Mazar-i-Sharif" sub="Província de Balkh · Afeganistão" inicio={10} />, undefined, true),
   'a-02': cena({ src: FS('rosto-coberto.jpg'), posicaoH: 'center 62%', escuro: 0.6, zoomDe: 1.1, zoomPara: 1.2 }, <TextoCinetico texto="“BIBI”" vermelhas={['“BIBI”']} tamanho={260} y={38} />),
   'a-03': cena({ src: VS('hospital-corredor.mp4'), video: true, punchEm: 0.55 }, <Carimbo texto="Ordem" inicio={22} tamanho={190} />),
   'a-04': anim(<Mapa area={AFEG} destaques={[{ id: PAIS.afeganistao }]} pinos={[{ ...MAZAR, nome: 'Balkh', vermelho: true, inicio: 22 }, { ...CABUL, nome: 'Cabul', inicio: 34 }]} />),
@@ -108,7 +108,7 @@ export const cenasTalibaDocumentario: Record<string, DefCena> = {
   // PARTE 2
   'p2-01': anim(<><Mapa area={[[47, 22], [76, 40]]} destaques={[{ id: PAIS.catar, inicio: 2 }, { id: PAIS.afeganistao, inicio: 10 }]} pinos={[{ lon: 51.53, lat: 25.29, nome: 'Doha', inicio: 8 }, { ...CABUL, nome: 'Cabul', inicio: 30, vermelho: true }]} arco={{ de: [51.53, 25.29], para: [CABUL.lon, CABUL.lat], inicio: 12, fim: 40 }} /><LowerThird titulo="Acordo de Doha" sub="29 de fevereiro de 2020" inicio={6} /></>),
   'p2-02': cena({ src: FS('humvee-cabul.jpg'), zoomDe: 1.0, zoomPara: 1.15, pan: 60 }, <LowerThird titulo="Agosto de 2021" sub="As tropas dos EUA saem" inicio={8} />, ['PARTE 2', 'A volta']),
-  'p2-03': cena({ src: VS('aeroporto-talibas.mp4'), video: true, punchEm: 0.4 }, <LowerThird titulo="Cabul" sub="15 de agosto de 2021" inicio={6} />),
+  'p2-03': cena({ src: VS('aeroporto-talibas.mp4'), video: true, punchEm: 0.4 }, <LowerThird titulo="Cabul" sub="15 de agosto de 2021" inicio={6} />, undefined, true),
   'p2-04': cena({ src: VL('evacuacao.mp4'), video: true, zoomDe: 1.0, zoomPara: 1.1 }),
   'p2-05': cena({ src: VS('talibas-mercado.mp4'), video: true, escuro: 0.45 }, <TextoCinetico texto="“Dessa vez vai ser diferente”" tamanho={110} y={38} peso={800} />),
   'p2-06': cena({ src: FS('talibas-cabul.jpg'), escuro: 0.5, zoomDe: 1.15, zoomPara: 1.25 }, <Carimbo texto="Durou menos de 1 mês" inicio={14} tamanho={110} />),
@@ -133,7 +133,7 @@ export const cenasTalibaDocumentario: Record<string, DefCena> = {
   'p4-02': anim(<><Mapa area={AFEG} destaques={[{ id: PAIS.afeganistao }]} pinos={[{ lon: 70.9, lat: 34.9, nome: 'Kunar', vermelho: true, inicio: 16 }]} zoomPara={1.25} /><LowerThird titulo="Terremoto" sub="31 de agosto de 2025 · +2.000 mortos" inicio={6} /></>),
   'p4-03': cena({ src: FS('rosto-coberto.jpg'), posicaoH: 'center 60%', zoomDe: 1.3, zoomPara: 1.5, escuro: 0.2 }),
   'p4-04': cena({ src: FS('talibas-cabul.jpg'), escuro: 0.5 }, <TextoCinetico texto="O Talibã nega" vermelhas={['nega']} tamanho={140} y={38} />),
-  'p4-05': cena({ src: VL('pobreza.mp4'), video: true, zoomDe: 1.0, zoomPara: 1.08 }),
+  'p4-05': cena({ src: VL('pobreza.mp4'), video: true, zoomDe: 1.0, zoomPara: 1.08 }, undefined, undefined, true),
   'p4-06': cena({ src: VS('rua-cabul.mp4'), video: true, escuro: 0.5 }, <NumeroGrande para={21.9} casas={1} sufixo="milhões" rotulo="Precisam de ajuda para sobreviver" y={36} fim={40} />),
   'p4-07': anim(<><Mapa area={[[44, 23], [76, 40]]} destaques={[{ id: PAIS.ira, cor: 'vermelho', inicio: 2 }, { id: PAIS.paquistao, cor: 'vermelho', inicio: 8 }, { id: PAIS.afeganistao, inicio: 14 }]} arco={{ de: [51.4, 35.7], para: [CABUL.lon, CABUL.lat], inicio: 20, fim: 46 }} /><LowerThird titulo="Quase 3 milhões" sub="voltaram ou foram expulsos em 2025" inicio={10} /></>),
   // PARTE 5
@@ -152,7 +152,7 @@ export const cenasTalibaDocumentario: Record<string, DefCena> = {
   'p6-06': cena({ src: FL('mulher-eleicao.jpg'), posicaoH: '75% 20%', zoomDe: 1.1, zoomPara: 1.3, punchEm: 0.6 }),
   'p6-07': cena({ src: FS('rosto-coberto.jpg'), posicaoH: 'center 62%', escuro: 0.55 }, <TextoCinetico texto="Existir em público" vermelhas={['público']} tamanho={140} y={38} inicio={36} />),
   // FECHAMENTO
-  'f-01': cena({ src: FL('rua-soldados.jpg'), posicaoH: '15% center', zoomDe: 1.0, zoomPara: 1.15 }),
+  'f-01': cena({ src: FL('rua-soldados.jpg'), posicaoH: '15% center', zoomDe: 1.0, zoomPara: 1.15 }, undefined, undefined, true),
   'f-02': anim(<ListaRiscada palavras={['Escola', 'Faculdade', 'Trabalho', 'Rosto', 'Voz']} inicio={14} intervalo={20} y={40} />),
   'f-03': cena({ src: FS('meninas-janela.jpg'), posicaoH: 'center 40%', escuro: 0.5, zoomDe: 1.2, zoomPara: 1.3 }, <Carimbo texto="O nome" inicio={20} tamanho={180} />),
   'f-04': cena({ src: FS('rosto-coberto.jpg'), posicaoH: 'center 62%', escuro: 0.5, fadeFinal: true, zoomDe: 1.0, zoomPara: 1.2 }, <TextoCinetico texto="O que ainda falta tirar?" vermelhas={['tirar?']} tamanho={120} y={38} inicio={10} />),

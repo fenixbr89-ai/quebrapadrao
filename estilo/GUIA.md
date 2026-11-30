@@ -25,6 +25,13 @@ Alternativa ao estilo Titanic: **só vídeos e fotos em tela cheia** (P&B, zoom 
 - Fotos em tela cheia: baixar em 1920 px (miniatura de 960 px fica borrada).
 - **YouTube horizontal** (1920×1080): `npm run render -- <slug> --audio ... --horizontal` → `final-youtube.mp4`. Fotos em pé precisam de `posicaoH` para não cortar o rosto.
 
+## MINIMALISTA (dono, 30/11/2026) — vale para o documentário longo
+- **Sem vermelho.** Textos, legenda e gráficos só em branco/preto/cinza. **Fotos e vídeos em cores reais.**
+- Tipografia fina (Inter 200–400), destaque só por peso. Nada de carimbo com borda, brilho/glow, grão, caixas pesadas.
+- **Sem linha/traço embaixo das palavras** ("ficou horrível"). Movimento suave: desfoque→foco, letras se aproximando, cortina, zoom lento.
+- Legenda: `tema: 'minimal'`; render/storyboard com `--minimal`.
+- A versão anterior (vermelho, carimbos, grão) foi rejeitada: "muita cara de IA".
+
 ## Documentário LONGO (YouTube, 5+ min) — "tem que prender o público" (dono, 30/11/2026)
 Base documentário (tela cheia + legenda), mas com **edição animada o tempo todo**, uma animação por vez:
 anos contando (`AnoContando`), carimbo vermelho (`Carimbo`), mapa em linha com pinos e arcos (`Mapa`), linha do tempo deslizante (`LinhaDoTempo`),

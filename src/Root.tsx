@@ -8,14 +8,14 @@ import { cenasTalibaDocumentario } from './videos/taliba-documentario';
 import roteiroDoc from '../videos/2026-11-30-taliba-documentario/roteiro.json';
 
 // Um vídeo = roteiro.json (texto) + mapa de cenas (visual). Registre cada novo vídeo aqui.
-const VIDEOS: { roteiro: Roteiro; cenas: Record<string, DefCena>; formato?: 'vertical' | 'horizontal' }[] = [
+const VIDEOS: { roteiro: Roteiro; cenas: Record<string, DefCena>; formato?: 'vertical' | 'horizontal'; tema?: 'padrao' | 'minimal' }[] = [
   { roteiro: roteiroTaliba as Roteiro, cenas: cenasTalibaMulheresDoc },
-  { roteiro: roteiroDoc as Roteiro, cenas: cenasTalibaDocumentario, formato: 'horizontal' },
+  { roteiro: roteiroDoc as Roteiro, cenas: cenasTalibaDocumentario, formato: 'horizontal', tema: 'minimal' },
 ];
 
 export const Root: React.FC = () => (
   <>
-    {VIDEOS.map(({ roteiro, cenas, formato }) => (
+    {VIDEOS.map(({ roteiro, cenas, formato, tema }) => (
       <Composition
         key={roteiro.slug}
         id={roteiro.slug}
@@ -24,7 +24,7 @@ export const Root: React.FC = () => (
         height={1920}
         fps={30}
         durationInFrames={1}
-        defaultProps={{ roteiro, timing: null, audio: null, formato }}
+        defaultProps={{ roteiro, timing: null, audio: null, formato, tema }}
         calculateMetadata={calcularMetadata as any}
       />
     ))}
