@@ -15,7 +15,7 @@ export const monaLisa: Roteiro = {
 		{texto: 'Em **agosto de 1911,** numa segunda-feira, o museu estava fechado.', visual: [sat('calendar'), num('1911', {y: 700, s: 230, unidade: 'agosto'})]},
 		{texto: 'Um ex-funcionário passou a noite escondido num **armário.**', visual: [sat('door-closed'), ic('door-closed', {y: 720, s: 300})]},
 		{texto: 'De manhã, tirou o quadro da parede e saiu com ele debaixo do ==casaco.==', visual: [foto(`${S}/imagens/peruggia.jpg`, {y: 660, w: 560, h: 700, pb: true}), icV('shirt', {x: 840, y: 960, s: 140, atraso: 0.25})]},
-		{texto: 'Ninguém notou por mais de **um dia.**', visual: [{t: 'anel', valor: '+24h', progresso: 1, x: 540, y: 720, s: 500}]},
+		{texto: 'Ninguém notou por mais de **um dia.**', visual: [{t: 'anel', valor: '24h', unidade: 'sem ninguém notar', progresso: 1, x: 540, y: 720, s: 560}]},
 		{texto: 'Quando notaram, virou ==escândalo== mundial.', visual: [sat('newspaper'), F('jornal', {y: 680, pb: true, alt: 'newspaper'}), {t: 'alertas', n: 4, raio: 420, x: 540, y: 680, s: 110}]},
 		{texto: 'O rosto dela apareceu em jornais do mundo **inteiro.**', visual: [{t: 'grade', total: 20, vermelhos: 0, g: 'newspaper', cols: 5, x: 540, y: 720, s: 90}]},
 		{texto: 'Até o **Picasso** foi interrogado pela polícia.', visual: [card('Pablo Picasso', {texto: 'interrogado como suspeito', g: 'search', cor: 'vermelho', y: 720})]},

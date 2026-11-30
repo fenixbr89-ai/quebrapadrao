@@ -18,6 +18,6 @@
 | 12 | Engenheiros tiraram terra de baixo do lado **mais alto.** | gráfico solo |
 | 13 | E ela voltou uns **45 centímetros.** | numero (cena clara) |
 | 14 | O suficiente para ficar segura por pelo menos **200 anos.** | anel |
-| 15 | O erro que quase derrubou a torre virou o motivo da ==fama== dela. | foto pisa.jpg |
+| 15 | O erro que quase derrubou a torre virou o motivo da ==fama== dela. | foto turistas.jpg |
 | 16 | Você já tirou aquela foto segurando a torre? **Comenta.** | final |
 | 17 | E segue o **@quebra.padrao.** | final |

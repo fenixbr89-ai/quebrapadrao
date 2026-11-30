@@ -14,7 +14,7 @@
 | 8 | Em **2007,** foram levados para o **espaço** sem proteção nenhuma. | foto foguete.jpg + numero |
 | 9 | E muitos voltaram ==vivos.== | ícone rocket + ícone heart-pulse (cena clara) |
 | 10 | O segredo: quando o ambiente fica ruim, ele **seca.** | ícone droplet + ícone arrow-down (vermelho) |
-| 11 | Perde quase toda a água do corpo e vira uma bolinha chamada **tun.** | foto tun.jpg + gráfico tun |
+| 11 | Perde quase toda a água do corpo e vira uma bolinha chamada **tun.** | gráfico tun |
 | 12 | O metabolismo cai para quase **zero.** | anel |
 | 13 | Cientistas já reviveram tardígrados que ficaram **30 anos** congelados. | linhaTempo |
 | 14 | Com uma gota d’água, ele **acorda** e volta a andar. | gráfico tun |

@@ -10,11 +10,11 @@ export const apollo13: Roteiro = {
 	titulo: 'Como a Apollo 13 voltou para a Terra?',
 	pergunta: 'você teria coragem de ir?',
 	cenas: [
-		{texto: 'A **Apollo 13** voltou para casa graças a ==fita adesiva.==', visual: [sat('rocket', 'moon'), foto(`${S}/imagens/apollo13.jpg`, {y: 680, pb: true})]},
+		{texto: 'A **Apollo 13** voltou para casa graças a ==fita adesiva.==', visual: [sat('rocket', 'moon'), F('filtro', {y: 680, pb: true, alt: 'rocket'})]},
 		{texto: 'Em **1970,** três astronautas iam para a **Lua.**', visual: [sat('moon'), F('apollo13', {y: 640, w: 560, h: 720, alt: 'rocket'}), num('1970', {x: 860, y: 1060, s: 80})]},
 		{texto: 'No terceiro dia, um tanque de oxigênio ==explodiu.==', visual: [foto(`${S}/imagens/modulo-danificado.jpg`, {y: 660, pb: true}), {t: 'alertas', n: 4, raio: 470, x: 540, y: 660}]},
 		{texto: '"**Houston,** tivemos um ==problema.=="', visual: [F('controle', {y: 560, w: 700, h: 440, pb: true, alt: 'radio'}), card('Houston', {texto: 'tivemos um problema.', g: 'radio', cor: 'vermelho', y: 1000, atraso: 0.2})]},
-		{texto: 'Eles estavam a mais de **300 mil** quilômetros da Terra.', visual: [ic('earth', {x: 260, y: 720, s: 200}), num('320 mil km', {x: 600, y: 720, s: 100}), ic('rocket', {x: 900, y: 720, s: 140})]},
+		{texto: 'Eles estavam a mais de **300 mil** quilômetros da Terra.', visual: [sat('earth'), ic('earth', {y: 560, s: 260}), num('320 mil km', {y: 920, s: 130, unidade: 'da Terra'})]},
 		{texto: 'A nave principal começou a perder **energia** e **ar.**', visual: [sat('battery-low'), {t: 'medidor', progresso: 0.08, x: 540, y: 720, s: 560, rotulo: 'energia'}]},
 		{texto: 'Então eles se mudaram para o **módulo lunar,**', visual: [F('tripulacao', {y: 560, w: 700, h: 440, alt: 'users'}), des('moduloBote', {y: 1010, w: 600, h: 600})]},
 		{texto: 'feito para **duas** pessoas por ==dois dias.==', visual: [{t: 'grade', total: 3, vermelhos: 1, cols: 3, x: 540, y: 720, s: 140}]},
