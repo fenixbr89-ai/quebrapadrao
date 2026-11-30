@@ -1,0 +1,520 @@
+{
+ "slug": "2026-11-30-taliba-documentario",
+ "titulo": "Como o Talibã apagou as mulheres do Afeganistão",
+ "pergunta": "qual regra te chocou mais?",
+ "cenas": [
+  {
+   "id": "a-01",
+   "texto": "No norte do Afeganistão, uma mulher chega ao hospital. Na receita, no lugar do nome dela, está escrito só uma palavra: Bibi.",
+   "destaques": [],
+   "vermelhos": [
+    "nome",
+    "Bibi."
+   ]
+  },
+  {
+   "id": "a-02",
+   "texto": "Senhora.",
+   "destaques": [
+    "Senhora."
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "a-03",
+   "texto": "Não é apelido. É ordem.",
+   "destaques": [],
+   "vermelhos": [
+    "ordem."
+   ]
+  },
+  {
+   "id": "a-04",
+   "texto": "Em 2026, hospitais da província de Balkh receberam ordem de não chamar mulheres pelo nome.",
+   "destaques": [
+    "2026,",
+    "Balkh"
+   ],
+   "vermelhos": [
+    "ordem",
+    "nome."
+   ]
+  },
+  {
+   "id": "a-05",
+   "texto": "Parece absurdo. Mas isso não aconteceu de uma vez. Foi uma regra de cada vez, durante cinco anos.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "a-06",
+   "texto": "E pra entender como se chega nesse ponto, a gente precisa voltar um pouco.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "p1-01",
+   "texto": "O Talibã já governou o Afeganistão antes, entre 1996 e 2001.",
+   "destaques": [
+    "Talibã",
+    "1996",
+    "2001."
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p1-02",
+   "texto": "Naquela época, mulheres não podiam estudar, quase não podiam trabalhar e só saíam de casa cobertas da cabeça aos pés.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "p1-03",
+   "texto": "Em 2001, depois do 11 de setembro, os Estados Unidos invadiram o país e o Talibã caiu.",
+   "destaques": [
+    "2001,",
+    "Talibã"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p1-04",
+   "texto": "Por vinte anos, as meninas voltaram pra escola. Mulheres viraram médicas, juízas, jornalistas, deputadas.",
+   "destaques": [
+    "vinte",
+    "escola.",
+    "médicas,",
+    "juízas,",
+    "jornalistas,",
+    "deputadas."
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p1-05",
+   "texto": "Mas o Talibã nunca desapareceu. Ele só esperou.",
+   "destaques": [
+    "Talibã",
+    "esperou."
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p2-01",
+   "texto": "Em fevereiro de 2020, os Estados Unidos assinaram um acordo com o Talibã no Catar e prometeram ir embora.",
+   "destaques": [
+    "2020,",
+    "Talibã",
+    "Catar"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p2-02",
+   "texto": "Em agosto de 2021, enquanto as tropas saíam, o Talibã avançou cidade por cidade.",
+   "destaques": [
+    "2021,",
+    "Talibã"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p2-03",
+   "texto": "No dia 15 de agosto, entrou em Cabul quase sem resistência.",
+   "destaques": [
+    "Cabul"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p2-04",
+   "texto": "O mundo viu as imagens: multidões no aeroporto, pessoas tentando subir em aviões que já estavam decolando.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "p2-05",
+   "texto": "E o Talibã fez uma promessa: dessa vez seria diferente. As mulheres teriam seus direitos.",
+   "destaques": [
+    "Talibã"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p2-06",
+   "texto": "Essa promessa durou menos de um mês.",
+   "destaques": [
+    "mês."
+   ],
+   "vermelhos": [
+    "menos"
+   ]
+  },
+  {
+   "id": "p3-01",
+   "texto": "Em setembro de 2021, as escolas reabriram. Só pros meninos.",
+   "destaques": [
+    "2021,"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p3-02",
+   "texto": "As meninas acima do sexto ano foram mandadas pra casa.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "p3-03",
+   "texto": "Em dezembro, veio outra regra: mulher não pode viajar mais de setenta e dois quilômetros sem um homem da família.",
+   "destaques": [
+    "setenta",
+    "dois"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p3-04",
+   "texto": "Em março de 2022, o governo anunciou que as escolas das meninas iam reabrir. Elas foram de uniforme, de mochila.",
+   "destaques": [
+    "2022,"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p3-05",
+   "texto": "Poucas horas depois, a ordem foi cancelada. Muitas saíram da sala chorando.",
+   "destaques": [],
+   "vermelhos": [
+    "ordem",
+    "cancelada.",
+    "chorando."
+   ]
+  },
+  {
+   "id": "p3-06",
+   "texto": "Em maio, o rosto passou a ter que ficar coberto em público.",
+   "destaques": [
+    "rosto"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p3-07",
+   "texto": "Em novembro, mulheres foram proibidas de entrar em parques e academias.",
+   "destaques": [],
+   "vermelhos": [
+    "proibidas"
+   ]
+  },
+  {
+   "id": "p3-08",
+   "texto": "Em dezembro de 2022, as universidades fecharam pra elas. Na mesma semana, foram proibidas de trabalhar em ONGs.",
+   "destaques": [
+    "2022,",
+    "universidades"
+   ],
+   "vermelhos": [
+    "proibidas"
+   ]
+  },
+  {
+   "id": "p3-09",
+   "texto": "Em 2023, foi a vez dos salões de beleza. Cerca de sessenta mil mulheres perderam o emprego.",
+   "destaques": [
+    "2023,",
+    "sessenta"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p3-10",
+   "texto": "Em agosto de 2024, tudo isso virou lei. Uma lei de trinta e cinco artigos, chamada lei do vício e da virtude.",
+   "destaques": [
+    "2024,",
+    "lei.",
+    "lei",
+    "trinta",
+    "lei"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p3-11",
+   "texto": "Ela diz que a voz da mulher não pode ser ouvida em público. Nem cantando, nem lendo em voz alta.",
+   "destaques": [],
+   "vermelhos": [
+    "voz",
+    "voz"
+   ]
+  },
+  {
+   "id": "p3-12",
+   "texto": "Em dezembro de 2024, fecharam até os cursos de enfermagem e de parteira, uma das últimas formas de uma mulher estudar.",
+   "destaques": [
+    "2024,",
+    "enfermagem",
+    "parteira,"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p3-13",
+   "texto": "No mesmo mês, prédios novos foram proibidos de ter janelas de onde se possa ver mulheres em casa.",
+   "destaques": [
+    "mês,",
+    "janelas"
+   ],
+   "vermelhos": [
+    "proibidos"
+   ]
+  },
+  {
+   "id": "p3-14",
+   "texto": "E em 2026, médicos homens foram proibidos de atender mulheres sem um homem da família junto.",
+   "destaques": [
+    "2026,",
+    "médicos",
+    "homens"
+   ],
+   "vermelhos": [
+    "proibidos"
+   ]
+  },
+  {
+   "id": "p3-15",
+   "texto": "Agora pensa nisso: se mulher não pode estudar medicina, e homem não pode atender mulher, quem vai cuidar delas?",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "p4-01",
+   "texto": "Hoje, mais de dois milhões e seiscentas mil meninas estão fora da escola, segundo a ONU.",
+   "destaques": [
+    "dois",
+    "milhões",
+    "escola,",
+    "ONU."
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p4-02",
+   "texto": "No fim de agosto de 2025, um terremoto matou mais de duas mil pessoas no leste do país.",
+   "destaques": [
+    "2025,"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p4-03",
+   "texto": "Houve relatos de mulheres que ficaram mais tempo sob os escombros, porque homens de fora da família evitavam tocar nelas.",
+   "destaques": [
+    "homens"
+   ],
+   "vermelhos": [
+    "escombros,"
+   ]
+  },
+  {
+   "id": "p4-04",
+   "texto": "O Talibã nega. Mas faltavam mulheres socorristas, e faltavam porque elas foram proibidas de se formar.",
+   "destaques": [
+    "Talibã"
+   ],
+   "vermelhos": [
+    "nega.",
+    "proibidas"
+   ]
+  },
+  {
+   "id": "p4-05",
+   "texto": "E o país inteiro está mais pobre.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "p4-06",
+   "texto": "Em 2026, quase metade da população, cerca de vinte e dois milhões de pessoas, precisa de ajuda humanitária pra sobreviver.",
+   "destaques": [
+    "2026,",
+    "metade",
+    "vinte",
+    "dois",
+    "milhões"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p4-07",
+   "texto": "Só em 2025, quase três milhões de afegãos voltaram ou foram expulsos do Irã e do Paquistão, pra um país que não tem como recebê-los.",
+   "destaques": [
+    "2025,",
+    "três",
+    "milhões"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p5-01",
+   "texto": "Em julho de 2025, o Tribunal Penal Internacional emitiu um mandado de prisão contra o líder supremo do Talibã, Hibatullah Akhundzada.",
+   "destaques": [
+    "2025,",
+    "Tribunal",
+    "Talibã,",
+    "Akhundzada."
+   ],
+   "vermelhos": [
+    "mandado",
+    "prisão"
+   ]
+  },
+  {
+   "id": "p5-02",
+   "texto": "A acusação: perseguição de gênero. Foi a primeira vez na história que o tribunal acusou alguém por isso.",
+   "destaques": [
+    "tribunal"
+   ],
+   "vermelhos": [
+    "perseguição"
+   ]
+  },
+  {
+   "id": "p5-03",
+   "texto": "Na mesma semana, a Rússia virou o primeiro país do mundo a reconhecer oficialmente o governo do Talibã.",
+   "destaques": [
+    "Rússia",
+    "Talibã."
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p5-04",
+   "texto": "Até hoje, é o único.",
+   "destaques": [],
+   "vermelhos": [
+    "único."
+   ]
+  },
+  {
+   "id": "p5-05",
+   "texto": "Mas muitos outros países já negociam, fazem comércio e recebem diplomatas deles.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "p5-06",
+   "texto": "Ou seja: o mundo condena, mas continua conversando.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "p6-01",
+   "texto": "Mas tem uma parte dessa história que quase ninguém mostra.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "p6-02",
+   "texto": "Dentro do Afeganistão, professoras dão aula escondidas, na sala de casa, pra meninas que não podem mais ir à escola.",
+   "destaques": [
+    "escondidas,",
+    "escola."
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p6-03",
+   "texto": "Se forem descobertas, podem ser presas.",
+   "destaques": [],
+   "vermelhos": [
+    "presas."
+   ]
+  },
+  {
+   "id": "p6-04",
+   "texto": "Outras estudam pela internet, de madrugada, com o celular escondido.",
+   "destaques": [
+    "internet,"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "p6-05",
+   "texto": "Em 2023, quando os salões fecharam, um grupo de mulheres foi pra rua protestar em Cabul. Foram dispersadas com mangueiras de água e tiros pro alto.",
+   "destaques": [
+    "2023,",
+    "Cabul."
+   ],
+   "vermelhos": [
+    "tiros"
+   ]
+  },
+  {
+   "id": "p6-06",
+   "texto": "Elas sabiam o risco. Foram mesmo assim.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "p6-07",
+   "texto": "Porque o que está em jogo não é só uma escola ou um emprego. É existir em público.",
+   "destaques": [
+    "escola",
+    "existir"
+   ],
+   "vermelhos": []
+  },
+  {
+   "id": "f-01",
+   "texto": "Nenhuma dessas regras, sozinha, apagou as mulheres do Afeganistão.",
+   "destaques": [],
+   "vermelhos": [
+    "apagou"
+   ]
+  },
+  {
+   "id": "f-02",
+   "texto": "Foi a soma. Primeiro a escola. Depois a faculdade. O trabalho. O rosto. A voz.",
+   "destaques": [
+    "soma.",
+    "escola.",
+    "faculdade.",
+    "trabalho.",
+    "rosto."
+   ],
+   "vermelhos": [
+    "voz."
+   ]
+  },
+  {
+   "id": "f-03",
+   "texto": "E agora, em uma província, o nome.",
+   "destaques": [],
+   "vermelhos": [
+    "nome."
+   ]
+  },
+  {
+   "id": "f-04",
+   "texto": "A pergunta é: o que ainda falta tirar?",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "f-05",
+   "texto": "Me conta nos comentários qual dessas regras te chocou mais.",
+   "destaques": [],
+   "vermelhos": []
+  },
+  {
+   "id": "f-06",
+   "texto": "E se inscreve no canal pra entender o mundo em poucos minutos. Eu sou o Quebra Padrão.",
+   "destaques": [
+    "Quebra",
+    "Padrão."
+   ],
+   "vermelhos": []
+  }
+ ]
+}

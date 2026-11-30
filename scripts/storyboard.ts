@@ -1,4 +1,4 @@
-// Uso: npm run storyboard -- <slug> [--cenas id1,id2] [--pos 0.7]
+// Uso: npm run storyboard -- <slug> [--cenas id1,id2] [--pos 0.7] [--horizontal]
 // Renderiza um quadro de cada cena (com a legenda) em videos/<slug>/storyboard/NN-<id>.png
 // e monta videos/<slug>/storyboard/prancha.jpg (5 colunas).
 import { bundle } from '@remotion/bundler';
@@ -22,7 +22,8 @@ const dir = path.resolve('videos', slug);
 const roteiro: Roteiro = JSON.parse(fs.readFileSync(path.join(dir, 'roteiro.json'), 'utf8'));
 const timingPath = path.join(dir, 'timing.json');
 const timing: Timing | null = fs.existsSync(timingPath) ? JSON.parse(fs.readFileSync(timingPath, 'utf8')) : null;
-const props = { roteiro, timing, audio: null };
+const horizontal = args.includes('--horizontal');
+const props = { roteiro, timing, audio: null, formato: horizontal ? 'horizontal' : 'vertical' };
 const cenas = calcularCenas(roteiro, timing ?? estimarTiming(roteiro));
 const saida = path.join(dir, 'storyboard');
 fs.mkdirSync(saida, { recursive: true });
@@ -41,10 +42,11 @@ for (const [i, c] of cenas.entries()) {
 const pngs = fs.readdirSync(saida).filter((f) => f.endsWith('.png')).sort();
 const lista = pngs.flatMap((f) => ['-i', path.join(saida, f)]);
 const n = pngs.length;
-const cols = 5;
+const cols = horizontal ? 4 : 5;
+const [tw, th] = horizontal ? [480, 270] : [360, 640];
 const linhas = Math.ceil(n / cols);
-const filtros = pngs.map((_, i) => `[${i}:v]scale=360:640[s${i}]`).join(';');
-const layout = pngs.map((_, i) => `${(i % cols) * 360}_${Math.floor(i / cols) * 640}`).join('|');
+const filtros = pngs.map((_, i) => `[${i}:v]scale=${tw}:${th}[s${i}]`).join(';');
+const layout = pngs.map((_, i) => `${(i % cols) * tw}_${Math.floor(i / cols) * th}`).join('|');
 execFileSync('ffmpeg', [
   '-v', 'error', '-y', ...lista,
   '-filter_complex', `${filtros};${pngs.map((_, i) => `[s${i}]`).join('')}xstack=inputs=${n}:layout=${layout}:fill=black[out]`,

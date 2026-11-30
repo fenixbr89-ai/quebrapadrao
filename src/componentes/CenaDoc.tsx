@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 
 /**
  * Estilo DOCUMENTÁRIO: vídeo ou foto em tela cheia, zoom lento (Ken Burns), sem nenhum outro elemento.
@@ -20,12 +20,19 @@ export const CenaDoc: React.FC<{
   pb?: boolean;
   /** escurece até o preto no fim da cena */
   fadeFinal?: boolean;
-}> = ({ src, video, inicio = 0, posicao = 'center', posicaoH, zoomDe = 1.04, zoomPara = 1.14, pan = 0, pb = true, fadeFinal }) => {
+  /** rotação lenta (graus ao longo da cena) */
+  rot?: number;
+  /** "soco" de zoom neste ponto da cena (0–1) */
+  punchEm?: number;
+  /** escurecimento extra da imagem (0–1), para texto grande por cima */
+  escuro?: number;
+}> = ({ src, video, inicio = 0, posicao = 'center', posicaoH, zoomDe = 1.04, zoomPara = 1.14, pan = 0, pb = true, fadeFinal, rot = 0, punchEm, escuro = 0 }) => {
   const frame = useCurrentFrame();
   const { durationInFrames, fps, width, height } = useVideoConfig();
   const horizontal = width > height;
   const p = frame / Math.max(1, durationInFrames);
-  const zoom = interpolate(p, [0, 1], [zoomDe, zoomPara], { easing: Easing.inOut(Easing.sin) });
+  const punch = punchEm === undefined ? 0 : spring({ frame: frame - Math.round(punchEm * durationInFrames), fps, config: { damping: 12, stiffness: 180 } });
+  const zoom = interpolate(p, [0, 1], [zoomDe, zoomPara], { easing: Easing.inOut(Easing.sin) }) + punch * 0.08;
   const entra = interpolate(frame, [0, 6], [0, 1], { extrapolateRight: 'clamp' });
   const sai = fadeFinal ? interpolate(frame, [durationInFrames - 12, durationInFrames], [1, 0], { extrapolateLeft: 'clamp' }) : 1;
   const estilo: React.CSSProperties = {
@@ -33,8 +40,8 @@ export const CenaDoc: React.FC<{
     height: '100%',
     objectFit: 'cover',
     objectPosition: horizontal ? posicaoH ?? posicao : posicao,
-    transform: `scale(${zoom}) translateX(${pan * p}px)`,
-    filter: `${pb ? 'grayscale(1) ' : ''}contrast(1.12) brightness(0.92) blur(${(1 - entra) * 10}px)`,
+    transform: `scale(${zoom}) translateX(${pan * p}px) rotate(${rot * p}deg)`,
+    filter: `${pb ? 'grayscale(1) ' : ''}contrast(1.12) brightness(${0.92 - escuro * 0.6}) blur(${(1 - entra) * 10}px)`,
   };
   return (
     <AbsoluteFill style={{ background: '#000', opacity: entra * sai }}>

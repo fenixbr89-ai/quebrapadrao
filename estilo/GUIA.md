@@ -25,6 +25,12 @@ Alternativa ao estilo Titanic: **só vídeos e fotos em tela cheia** (P&B, zoom 
 - Fotos em tela cheia: baixar em 1920 px (miniatura de 960 px fica borrada).
 - **YouTube horizontal** (1920×1080): `npm run render -- <slug> --audio ... --horizontal` → `final-youtube.mp4`. Fotos em pé precisam de `posicaoH` para não cortar o rosto.
 
+## Documentário LONGO (YouTube, 5+ min) — "tem que prender o público" (dono, 30/11/2026)
+Base documentário (tela cheia + legenda), mas com **edição animada o tempo todo**, uma animação por vez:
+anos contando (`AnoContando`), carimbo vermelho (`Carimbo`), mapa em linha com pinos e arcos (`Mapa`), linha do tempo deslizante (`LinhaDoTempo`),
+contadores (`NumeroGrande`), tarja de local/data (`LowerThird`), texto cinético (`TextoCinetico`), lista riscada (`ListaRiscada`), onda de voz silenciada (`OndaSilenciada`),
+cartão de capítulo (`Capitulo`), grão de filme (`Grao`), soco de zoom/rotação na câmera (`CenaDoc punchEm/rot`). **Sem transições chamativas.** Exemplo: `src/videos/taliba-documentario.tsx`.
+
 ## Elementos visuais
 > **Preferências do dono (fixas, 29/11/2026):**
 > 1. **Um elemento só e grande por cena**, no centro. Nada de ícones pequenos espalhados/flutuando nos cantos ("satélites") nem vários elementos dividindo a tela.

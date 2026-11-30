@@ -21,7 +21,9 @@ const audio = audioRel ? `${slug}/${audioRel}` : null;
 const final = Boolean(timing && audio);
 const formato = args.includes('--horizontal') ? 'horizontal' : 'vertical';
 const props = { roteiro, timing, audio, formato };
-const saida = path.join(dir, (final ? 'final' : 'previa') + (formato === 'horizontal' ? '-youtube' : '') + '.mp4');
+const iq = args.indexOf('--frames');
+const frameRange = iq >= 0 ? (args[iq + 1].split('-').map(Number) as [number, number]) : undefined;
+const saida = path.join(dir, (final ? 'final' : 'previa') + (formato === 'horizontal' ? '-youtube' : '') + (frameRange ? '-trecho' : '') + '.mp4');
 
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts'), publicDir: path.resolve('videos') });
 const composition = await selectComposition({ serveUrl, id: slug, inputProps: props });
@@ -33,6 +35,7 @@ await renderMedia({
   outputLocation: saida,
   inputProps: props,
   crf: 18,
+  frameRange,
   muted: !audio,
   chromiumOptions: { gl: 'angle' },
   onProgress: ({ progress }) => {

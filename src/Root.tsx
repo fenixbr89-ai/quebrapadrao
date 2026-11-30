@@ -4,15 +4,18 @@ import { calcularMetadata, criarVideo, DefCena } from './Video';
 import { Roteiro } from './roteiro';
 import { cenasTalibaMulheresDoc } from './videos/taliba-mulheres-doc'; // estilo documentário (o estilo Titanic fica em ./videos/taliba-mulheres)
 import roteiroTaliba from '../videos/2026-11-29-taliba-mulheres/roteiro.json';
+import { cenasTalibaDocumentario } from './videos/taliba-documentario';
+import roteiroDoc from '../videos/2026-11-30-taliba-documentario/roteiro.json';
 
 // Um vídeo = roteiro.json (texto) + mapa de cenas (visual). Registre cada novo vídeo aqui.
-const VIDEOS: { roteiro: Roteiro; cenas: Record<string, DefCena> }[] = [
+const VIDEOS: { roteiro: Roteiro; cenas: Record<string, DefCena>; formato?: 'vertical' | 'horizontal' }[] = [
   { roteiro: roteiroTaliba as Roteiro, cenas: cenasTalibaMulheresDoc },
+  { roteiro: roteiroDoc as Roteiro, cenas: cenasTalibaDocumentario, formato: 'horizontal' },
 ];
 
 export const Root: React.FC = () => (
   <>
-    {VIDEOS.map(({ roteiro, cenas }) => (
+    {VIDEOS.map(({ roteiro, cenas, formato }) => (
       <Composition
         key={roteiro.slug}
         id={roteiro.slug}
@@ -21,7 +24,7 @@ export const Root: React.FC = () => (
         height={1920}
         fps={30}
         durationInFrames={1}
-        defaultProps={{ roteiro, timing: null, audio: null }}
+        defaultProps={{ roteiro, timing: null, audio: null, formato }}
         calculateMetadata={calcularMetadata as any}
       />
     ))}
