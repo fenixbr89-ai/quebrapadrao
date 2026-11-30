@@ -43,6 +43,8 @@ Alternativa ao estilo Titanic: **só vídeos e fotos em tela cheia** (P&B, zoom 
 - **Fotos e vídeos SEMPRE EM TELA CHEIA** (cores reais, zoom lento) — "não quero no quadradinho pequeno".
 - Por cima/entre elas: ícone 3D branco como selo, card de vidro de aviso (data + regra), contador branco grande, receita/documento, mapa em linha, ano rolando, fileira de ícones com X, balão de pergunta, card final.
 - Legenda `tema: 'mono'` (branca, destaque em negrito). Música de fundo baixa. Sem efeitos sonoros.
+- **Gráficos ficam pouco na tela (~2 s, `curto()`)** e a frase continua sobre foto/vídeo em tela cheia — "não quero que fique muito tempo".
+- **Nada de card pequeno** (ex.: receita "Bibi"): o nome aparece GRANDE sobre a foto em tela cheia (`nome()`).
 - Rejeitados: só imagem o tempo todo ("cara de telejornal"); animações finas/tarjas/linha do tempo ("cara de jornal/IA"); foto pequena em moldura.
 - Exemplo: `src/videos/taliba-documentario-shorts.tsx`. Render: `--horizontal --mono --musica _som/musica/lightless-dawn.ogg`.
 
