@@ -24,7 +24,7 @@ export const torrePisa: Roteiro = {
 		{texto: 'Engenheiros tiraram terra de baixo do lado **mais alto.**', visual: [des('solo', {y: 720, p: 0.5})]},
 		{texto: 'E ela voltou uns **45 centímetros.**', visual: [num('45 cm', {y: 720, s: 230})], clara: true},
 		{texto: 'O suficiente para ficar segura por pelo menos **200 anos.**', visual: [{t: 'anel', valor: '200', unidade: 'anos', progresso: 1, x: 540, y: 720, s: 500}]},
-		{texto: 'O erro que quase derrubou a torre virou o motivo da ==fama== dela.', visual: [foto(`${S}/imagens/pisa.jpg`, {y: 700, w: 520, h: 720})]},
+		{texto: 'O erro que quase derrubou a torre virou o motivo da ==fama== dela.', visual: [F('turistas', {y: 680, w: 560, h: 760, alt: 'camera'})]},
 		...fechamento('Você já tirou aquela foto segurando a torre? **Comenta.**', 'já tirou a foto segurando a torre?'),
 	],
 };

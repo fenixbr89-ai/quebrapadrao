@@ -23,7 +23,7 @@ export const apollo13: Roteiro = {
 		{texto: 'Os filtros da nave eram **quadrados.** Os do módulo, ==redondos.==', visual: [des('quadradoRedondo', {y: 720})]},
 		{texto: 'Engenheiros criaram uma gambiarra com **saco,** papelão e **fita.**', visual: [foto(`${S}/imagens/filtro.jpg`, {y: 680, pb: true}), ic('scissors', {x: 860, y: 960, s: 130, atraso: 0.25})]},
 		{texto: 'E ensinaram os astronautas a fazer igual, ==pelo rádio.==', visual: [sat('radio'), F('controle', {y: 680, pb: true, alt: 'radio'}), ic('radio', {x: 860, y: 950, s: 140, atraso: 0.2})]},
-		{texto: 'Com frio perto de **3 graus,** eles deram a volta na Lua.', visual: [des('voltaLua', {y: 720})], clara: true},
+		{texto: 'Com frio perto de **3 graus,** eles deram a volta na Lua.', visual: [F('lua', {y: 560, w: 520, h: 520, alt: 'moon'}), num('3 °C', {y: 1020, s: 130, unidade: 'dentro da nave'})], clara: true},
 		{texto: 'E caíram no mar, **vivos,** seis dias depois da partida.', visual: [foto(`${S}/imagens/resgate.jpg`, {y: 680, pb: true}), ic('check', {x: 860, y: 960, s: 140, atraso: 0.25})]},
 		{texto: 'A NASA chamou isso de **fracasso bem-sucedido.**', visual: [F('tripulacao', {y: 680, alt: 'trophy'}), ic('trophy', {x: 860, y: 950, s: 150, atraso: 0.2})]},
 		...fechamento('Você teria coragem de ir? **Comenta.**', 'você teria coragem de ir?'),
