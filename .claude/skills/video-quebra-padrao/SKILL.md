@@ -28,7 +28,7 @@ Antes de tudo, leia `estilo/GUIA.md` e olhe `estilo/referencias/titanic-prancha.
 - Compare cada storyboard com `estilo/referencias/titanic/` antes de enviar: se não parece o Titanic, ajuste.
 
 ## Transcrição
-**Preferido:** `python3 scripts/transcrever_whisper.py <audio> videos/<slug>/palavras.json` (faster-whisper; Hugging Face está liberado) → `npm run sincronizar -- <slug>` → `npm run render -- <slug> --audio audio/<arquivo>`.
+**Preferido:** (1) `python3 scripts/apertar_pausas.py <slug> videos/<slug>/audio/<arquivo>` — o dono não gosta de "respiro": pausas de no máximo 0,2 s; (2) `python3 scripts/transcrever_whisper.py videos/<slug>/audio/narracao-apertada.wav videos/<slug>/palavras.json` (faster-whisper; Hugging Face está liberado) → `npm run sincronizar -- <slug>` → `npm run render -- <slug> --audio audio/narracao-apertada.wav`.
 Alternativa: `python3 scripts/transcrever.py <audio> <saida.json>` → lista `{palavra, inicio, fim}` em segundos (Vosk, modelo pt; instruções no próprio script). O Whisper via Hugging Face foi bloqueado pela rede do ambiente; o Vosk (alphacephei.com) funciona.
 
 ## Estado e retomada

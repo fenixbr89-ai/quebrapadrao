@@ -5,6 +5,7 @@
 - [x] Prévia muda (`previa.mp4`, tempos estimados) enviada ao dono
 - [x] Narração recebida (`audio/narracao.wav`, 59,2 s)
 - [x] Transcrição (faster-whisper, `scripts/transcrever_whisper.py`) → `palavras.json` → `npm run sincronizar` → `timing.json` (divergência 3%)
-- [x] `final.mp4` (60,7 s) + `post.md` entregues ao dono — **CONCLUÍDO**
+- [x] Pausas encurtadas a pedido do dono ("muito respiro"): `scripts/apertar_pausas.py` → `audio/narracao-apertada.wav` (59,2 → 50,8 s), retranscrito
+- [x] `final.mp4` (52,3 s) + `post.md` entregues ao dono — **CONCLUÍDO**
 
 Comandos: `npm run storyboard -- 2026-11-29-taliba-mulheres [--cenas id1,id2]` · `npm run studio`

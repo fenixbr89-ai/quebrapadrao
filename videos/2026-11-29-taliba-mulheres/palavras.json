@@ -3,678 +3,678 @@
   {
    "palavra": "No",
    "inicio": 0.0,
-   "fim": 0.4
+   "fim": 0.24
   },
   {
    "palavra": "Afganistão,",
-   "inicio": 0.4,
-   "fim": 1.16
+   "inicio": 0.24,
+   "fim": 1.0
   },
   {
    "palavra": "mulheres",
-   "inicio": 1.5,
-   "fim": 1.94
+   "inicio": 1.26,
+   "fim": 1.68
   },
   {
    "palavra": "já",
-   "inicio": 1.94,
-   "fim": 2.22
+   "inicio": 1.68,
+   "fim": 2.04
   },
   {
    "palavra": "perderam",
-   "inicio": 2.22,
-   "fim": 2.76
+   "inicio": 2.04,
+   "fim": 2.58
   },
   {
    "palavra": "até",
-   "inicio": 2.76,
-   "fim": 3.16
+   "inicio": 2.58,
+   "fim": 2.98
   },
   {
    "palavra": "o",
-   "inicio": 3.16,
-   "fim": 3.36
+   "inicio": 2.98,
+   "fim": 3.2
   },
   {
    "palavra": "próprio",
-   "inicio": 3.36,
-   "fim": 3.74
+   "inicio": 3.2,
+   "fim": 3.56
   },
   {
    "palavra": "nome.",
-   "inicio": 3.74,
-   "fim": 4.06
+   "inicio": 3.56,
+   "fim": 3.88
   },
   {
    "palavra": "Em",
-   "inicio": 4.68,
-   "fim": 4.98
+   "inicio": 4.16,
+   "fim": 4.32
   },
   {
    "palavra": "2021,",
-   "inicio": 4.98,
+   "inicio": 4.32,
+   "fim": 5.08
+  },
+  {
+   "palavra": "o",
+   "inicio": 5.6,
    "fim": 5.72
   },
   {
-   "palavra": "o",
-   "inicio": 6.32,
-   "fim": 6.42
-  },
-  {
    "palavra": "talibã",
-   "inicio": 6.42,
-   "fim": 6.88
+   "inicio": 5.72,
+   "fim": 6.2
   },
   {
    "palavra": "voltou",
-   "inicio": 6.88,
-   "fim": 7.44
+   "inicio": 6.2,
+   "fim": 6.76
   },
   {
    "palavra": "ao",
-   "inicio": 7.44,
-   "fim": 7.58
+   "inicio": 6.76,
+   "fim": 6.9
   },
   {
    "palavra": "poder.",
-   "inicio": 7.58,
-   "fim": 7.86
+   "inicio": 6.9,
+   "fim": 7.16
   },
   {
    "palavra": "Primeiro,",
-   "inicio": 8.48,
-   "fim": 8.98
+   "inicio": 7.44,
+   "fim": 7.88
   },
   {
    "palavra": "meninas",
-   "inicio": 9.24,
-   "fim": 9.54
+   "inicio": 8.12,
+   "fim": 8.44
   },
   {
    "palavra": "foram",
-   "inicio": 9.54,
-   "fim": 9.82
+   "inicio": 8.44,
+   "fim": 8.72
   },
   {
    "palavra": "proibidas",
-   "inicio": 9.82,
-   "fim": 10.58
+   "inicio": 8.72,
+   "fim": 9.48
   },
   {
    "palavra": "de",
-   "inicio": 10.58,
-   "fim": 10.76
+   "inicio": 9.48,
+   "fim": 9.66
   },
   {
    "palavra": "estudar",
-   "inicio": 10.76,
-   "fim": 11.16
+   "inicio": 9.66,
+   "fim": 10.04
   },
   {
    "palavra": "depois",
-   "inicio": 11.16,
-   "fim": 11.6
+   "inicio": 10.04,
+   "fim": 10.5
   },
   {
    "palavra": "do",
-   "inicio": 11.6,
-   "fim": 11.76
+   "inicio": 10.5,
+   "fim": 10.66
   },
   {
    "palavra": "sexto",
-   "inicio": 11.76,
-   "fim": 12.1
+   "inicio": 10.66,
+   "fim": 11.02
   },
   {
    "palavra": "ano.",
-   "inicio": 12.1,
-   "fim": 12.34
+   "inicio": 11.02,
+   "fim": 11.22
   },
   {
    "palavra": "Hoje,",
-   "inicio": 12.84,
-   "fim": 13.14
+   "inicio": 11.44,
+   "fim": 11.74
   },
   {
    "palavra": "são",
-   "inicio": 13.28,
-   "fim": 13.48
+   "inicio": 11.88,
+   "fim": 12.1
   },
   {
    "palavra": "mais",
-   "inicio": 13.48,
-   "fim": 13.66
+   "inicio": 12.1,
+   "fim": 12.28
   },
   {
    "palavra": "de",
-   "inicio": 13.66,
-   "fim": 13.82
+   "inicio": 12.28,
+   "fim": 12.42
   },
   {
    "palavra": "2",
-   "inicio": 13.82,
-   "fim": 14.12
+   "inicio": 12.42,
+   "fim": 12.72
   },
   {
    "palavra": ",6",
-   "inicio": 14.12,
-   "fim": 14.8
+   "inicio": 12.72,
+   "fim": 13.4
   },
   {
    "palavra": "milhões",
-   "inicio": 14.8,
-   "fim": 15.26
+   "inicio": 13.4,
+   "fim": 13.86
   },
   {
    "palavra": "fora",
-   "inicio": 15.26,
-   "fim": 15.74
+   "inicio": 13.86,
+   "fim": 14.34
   },
   {
    "palavra": "da",
-   "inicio": 15.74,
-   "fim": 15.92
+   "inicio": 14.34,
+   "fim": 14.52
   },
   {
    "palavra": "escola.",
-   "inicio": 15.92,
-   "fim": 16.22
+   "inicio": 14.52,
+   "fim": 14.8
   },
   {
    "palavra": "Depois,",
-   "inicio": 17.1,
-   "fim": 17.46
+   "inicio": 15.1,
+   "fim": 15.4
   },
   {
    "palavra": "as",
-   "inicio": 18.0,
-   "fim": 18.08
+   "inicio": 15.84,
+   "fim": 15.94
   },
   {
    "palavra": "universidades",
-   "inicio": 18.08,
-   "fim": 18.72
+   "inicio": 15.94,
+   "fim": 16.58
   },
   {
    "palavra": "fecharam",
-   "inicio": 18.72,
-   "fim": 19.4
+   "inicio": 16.58,
+   "fim": 17.28
   },
   {
    "palavra": "para",
-   "inicio": 19.4,
-   "fim": 19.56
+   "inicio": 17.28,
+   "fim": 17.44
   },
   {
    "palavra": "elas.",
-   "inicio": 19.56,
-   "fim": 19.8
+   "inicio": 17.44,
+   "fim": 17.68
   },
   {
    "palavra": "Em",
-   "inicio": 20.4,
-   "fim": 20.62
+   "inicio": 17.98,
+   "fim": 18.14
   },
   {
    "palavra": "2024,",
-   "inicio": 20.62,
-   "fim": 21.4
+   "inicio": 18.14,
+   "fim": 18.92
   },
   {
    "palavra": "até",
-   "inicio": 22.02,
-   "fim": 22.3
+   "inicio": 19.54,
+   "fim": 19.78
   },
   {
    "palavra": "cursos",
-   "inicio": 22.3,
-   "fim": 22.82
+   "inicio": 19.78,
+   "fim": 20.3
   },
   {
    "palavra": "de",
-   "inicio": 22.82,
-   "fim": 22.94
+   "inicio": 20.3,
+   "fim": 20.42
   },
   {
    "palavra": "enfermagem",
-   "inicio": 22.94,
-   "fim": 23.52
+   "inicio": 20.42,
+   "fim": 21.0
   },
   {
    "palavra": "e",
-   "inicio": 23.52,
-   "fim": 23.68
+   "inicio": 21.0,
+   "fim": 21.16
   },
   {
    "palavra": "parteira",
-   "inicio": 23.68,
-   "fim": 24.1
+   "inicio": 21.16,
+   "fim": 21.58
   },
   {
    "palavra": "foram",
-   "inicio": 24.1,
-   "fim": 24.32
+   "inicio": 21.58,
+   "fim": 21.8
   },
   {
    "palavra": "proibidos.",
-   "inicio": 24.32,
-   "fim": 24.86
+   "inicio": 21.8,
+   "fim": 22.34
   },
   {
    "palavra": "Uma",
-   "inicio": 25.62,
-   "fim": 25.96
+   "inicio": 22.62,
+   "fim": 22.86
   },
   {
    "palavra": "lei",
-   "inicio": 25.96,
-   "fim": 26.26
+   "inicio": 22.86,
+   "fim": 23.14
   },
   {
    "palavra": "passou",
-   "inicio": 26.26,
-   "fim": 26.56
+   "inicio": 23.14,
+   "fim": 23.44
   },
   {
    "palavra": "a",
-   "inicio": 26.56,
-   "fim": 26.76
+   "inicio": 23.44,
+   "fim": 23.64
   },
   {
    "palavra": "proibir",
-   "inicio": 26.76,
-   "fim": 27.22
+   "inicio": 23.64,
+   "fim": 24.1
   },
   {
    "palavra": "a",
-   "inicio": 27.22,
-   "fim": 27.34
+   "inicio": 24.1,
+   "fim": 24.24
   },
   {
    "palavra": "voz",
-   "inicio": 27.34,
-   "fim": 27.7
+   "inicio": 24.24,
+   "fim": 24.6
   },
   {
    "palavra": "da",
-   "inicio": 27.7,
-   "fim": 27.9
+   "inicio": 24.6,
+   "fim": 24.78
   },
   {
    "palavra": "mulher",
-   "inicio": 27.9,
-   "fim": 28.14
+   "inicio": 24.78,
+   "fim": 25.04
   },
   {
    "palavra": "em",
-   "inicio": 28.14,
-   "fim": 28.32
+   "inicio": 25.04,
+   "fim": 25.22
   },
   {
    "palavra": "público.",
-   "inicio": 28.32,
-   "fim": 28.64
+   "inicio": 25.22,
+   "fim": 25.52
   },
   {
    "palavra": "Agora,",
-   "inicio": 28.64,
-   "fim": 29.58
+   "inicio": 25.52,
+   "fim": 26.08
   },
   {
    "palavra": "médicos,",
-   "inicio": 30.0,
-   "fim": 30.44
+   "inicio": 26.42,
+   "fim": 26.9
   },
   {
    "palavra": "homens,",
-   "inicio": 30.6,
-   "fim": 30.86
+   "inicio": 27.02,
+   "fim": 27.34
   },
   {
    "palavra": "não",
-   "inicio": 31.02,
-   "fim": 31.08
+   "inicio": 27.44,
+   "fim": 27.52
   },
   {
    "palavra": "podem",
-   "inicio": 31.08,
-   "fim": 31.48
+   "inicio": 27.52,
+   "fim": 27.92
   },
   {
    "palavra": "atender",
-   "inicio": 31.48,
-   "fim": 31.82
+   "inicio": 27.92,
+   "fim": 28.28
   },
   {
    "palavra": "mulheres",
-   "inicio": 31.82,
-   "fim": 32.26
+   "inicio": 28.28,
+   "fim": 28.66
   },
   {
    "palavra": "sem",
-   "inicio": 32.26,
-   "fim": 32.6
+   "inicio": 28.66,
+   "fim": 29.04
   },
   {
    "palavra": "um",
-   "inicio": 32.6,
-   "fim": 32.8
+   "inicio": 29.04,
+   "fim": 29.24
   },
   {
    "palavra": "homem",
-   "inicio": 32.8,
-   "fim": 33.06
+   "inicio": 29.24,
+   "fim": 29.48
   },
   {
    "palavra": "da",
-   "inicio": 33.06,
-   "fim": 33.2
+   "inicio": 29.48,
+   "fim": 29.62
   },
   {
    "palavra": "família",
-   "inicio": 33.2,
-   "fim": 33.58
+   "inicio": 29.62,
+   "fim": 30.02
   },
   {
    "palavra": "junto.",
-   "inicio": 33.58,
-   "fim": 33.88
+   "inicio": 30.02,
+   "fim": 30.3
   },
   {
    "palavra": "Na",
-   "inicio": 34.5,
-   "fim": 34.82
+   "inicio": 30.56,
+   "fim": 30.68
   },
   {
    "palavra": "província",
-   "inicio": 34.82,
-   "fim": 35.32
+   "inicio": 30.68,
+   "fim": 31.18
   },
   {
    "palavra": "de",
-   "inicio": 35.32,
-   "fim": 35.44
+   "inicio": 31.18,
+   "fim": 31.28
   },
   {
-   "palavra": "Balkh,",
-   "inicio": 35.44,
-   "fim": 35.88
+   "palavra": "Baalck,",
+   "inicio": 31.28,
+   "fim": 31.68
   },
   {
    "palavra": "hospitais",
-   "inicio": 36.14,
-   "fim": 36.74
+   "inicio": 31.86,
+   "fim": 32.48
   },
   {
    "palavra": "receberam",
-   "inicio": 36.74,
-   "fim": 37.26
+   "inicio": 32.48,
+   "fim": 32.98
   },
   {
    "palavra": "ordem",
-   "inicio": 37.26,
-   "fim": 37.62
+   "inicio": 32.98,
+   "fim": 33.36
   },
   {
    "palavra": "de",
-   "inicio": 37.62,
-   "fim": 37.74
+   "inicio": 33.36,
+   "fim": 33.46
   },
   {
    "palavra": "não",
-   "inicio": 37.74,
-   "fim": 37.98
+   "inicio": 33.46,
+   "fim": 33.7
   },
   {
    "palavra": "chamar",
-   "inicio": 37.98,
-   "fim": 38.32
+   "inicio": 33.7,
+   "fim": 34.06
   },
   {
    "palavra": "mulheres",
-   "inicio": 38.32,
-   "fim": 38.6
+   "inicio": 34.06,
+   "fim": 34.34
   },
   {
    "palavra": "pelo",
-   "inicio": 38.6,
-   "fim": 38.86
+   "inicio": 34.34,
+   "fim": 34.58
   },
   {
    "palavra": "nome.",
-   "inicio": 38.86,
-   "fim": 39.18
+   "inicio": 34.58,
+   "fim": 34.9
   },
   {
-   "palavra": "Num",
-   "inicio": 39.6,
-   "fim": 39.76
+   "palavra": "No",
+   "inicio": 35.12,
+   "fim": 35.24
   },
   {
    "palavra": "lugar,",
-   "inicio": 39.76,
-   "fim": 40.06
+   "inicio": 35.24,
+   "fim": 35.52
   },
   {
    "palavra": "só",
-   "inicio": 40.32,
-   "fim": 40.5
+   "inicio": 35.8,
+   "fim": 35.96
   },
   {
    "palavra": "uma",
-   "inicio": 40.5,
-   "fim": 40.74
+   "inicio": 35.96,
+   "fim": 36.2
   },
   {
    "palavra": "palavra,",
-   "inicio": 40.74,
-   "fim": 41.16
+   "inicio": 36.2,
+   "fim": 36.6
   },
   {
    "palavra": "bibi,",
-   "inicio": 41.66,
-   "fim": 42.02
+   "inicio": 36.96,
+   "fim": 37.34
   },
   {
    "palavra": "que",
-   "inicio": 42.4,
-   "fim": 42.54
+   "inicio": 37.56,
+   "fim": 37.62
   },
   {
    "palavra": "quer",
-   "inicio": 42.54,
-   "fim": 42.68
+   "inicio": 37.62,
+   "fim": 37.76
   },
   {
    "palavra": "dizer",
-   "inicio": 42.68,
-   "fim": 42.96
+   "inicio": 37.76,
+   "fim": 38.04
   },
   {
    "palavra": "senhora.",
-   "inicio": 42.96,
-   "fim": 43.48
+   "inicio": 38.04,
+   "fim": 38.6
   },
   {
    "palavra": "Mesmo",
-   "inicio": 44.32,
-   "fim": 44.7
+   "inicio": 38.82,
+   "fim": 39.16
   },
   {
    "palavra": "assim,",
-   "inicio": 44.7,
-   "fim": 44.96
+   "inicio": 39.16,
+   "fim": 39.4
   },
   {
    "palavra": "a",
-   "inicio": 45.32,
-   "fim": 45.44
+   "inicio": 39.72,
+   "fim": 39.82
   },
   {
    "palavra": "Rússia",
-   "inicio": 45.44,
-   "fim": 45.88
+   "inicio": 39.82,
+   "fim": 40.28
   },
   {
    "palavra": "já",
-   "inicio": 45.88,
-   "fim": 46.04
+   "inicio": 40.28,
+   "fim": 40.42
   },
   {
    "palavra": "reconheceu",
-   "inicio": 46.04,
-   "fim": 46.64
+   "inicio": 40.42,
+   "fim": 41.04
   },
   {
    "palavra": "o",
-   "inicio": 46.64,
-   "fim": 46.78
+   "inicio": 41.04,
+   "fim": 41.16
   },
   {
    "palavra": "governo",
-   "inicio": 46.78,
-   "fim": 47.04
+   "inicio": 41.16,
+   "fim": 41.42
   },
   {
    "palavra": "deles.",
-   "inicio": 47.04,
-   "fim": 47.36
+   "inicio": 41.42,
+   "fim": 41.76
   },
   {
    "palavra": "Não",
-   "inicio": 48.08,
-   "fim": 48.56
+   "inicio": 42.04,
+   "fim": 42.26
   },
   {
    "palavra": "foi",
-   "inicio": 48.56,
-   "fim": 48.84
+   "inicio": 42.26,
+   "fim": 42.52
   },
   {
    "palavra": "uma",
-   "inicio": 48.84,
-   "fim": 49.08
+   "inicio": 42.52,
+   "fim": 42.76
   },
   {
    "palavra": "lei",
-   "inicio": 49.08,
-   "fim": 49.28
+   "inicio": 42.76,
+   "fim": 42.96
   },
   {
    "palavra": "só,",
-   "inicio": 49.28,
-   "fim": 49.5
+   "inicio": 42.96,
+   "fim": 43.18
   },
   {
    "palavra": "foi",
-   "inicio": 50.0,
-   "fim": 50.28
+   "inicio": 43.4,
+   "fim": 43.6
   },
   {
    "palavra": "uma",
-   "inicio": 50.28,
-   "fim": 50.6
+   "inicio": 43.6,
+   "fim": 43.94
   },
   {
    "palavra": "de",
-   "inicio": 50.6,
-   "fim": 50.72
+   "inicio": 43.94,
+   "fim": 44.06
   },
   {
    "palavra": "cada",
-   "inicio": 50.72,
-   "fim": 50.9
+   "inicio": 44.06,
+   "fim": 44.24
   },
   {
    "palavra": "vez,",
-   "inicio": 50.9,
-   "fim": 51.26
+   "inicio": 44.24,
+   "fim": 44.6
   },
   {
    "palavra": "até",
-   "inicio": 51.62,
-   "fim": 51.96
+   "inicio": 44.86,
+   "fim": 45.16
   },
   {
    "palavra": "apagar",
-   "inicio": 51.96,
-   "fim": 52.26
+   "inicio": 45.16,
+   "fim": 45.52
   },
   {
    "palavra": "metade",
-   "inicio": 52.26,
-   "fim": 52.8
+   "inicio": 45.52,
+   "fim": 46.06
   },
   {
    "palavra": "do",
-   "inicio": 52.8,
-   "fim": 52.96
+   "inicio": 46.06,
+   "fim": 46.18
   },
   {
    "palavra": "país.",
-   "inicio": 52.96,
-   "fim": 53.22
+   "inicio": 46.18,
+   "fim": 46.42
   },
   {
    "palavra": "Qual",
-   "inicio": 54.14,
-   "fim": 54.34
+   "inicio": 46.78,
+   "fim": 46.94
   },
   {
    "palavra": "dessas",
-   "inicio": 54.34,
-   "fim": 54.72
+   "inicio": 46.94,
+   "fim": 47.3
   },
   {
    "palavra": "regras",
-   "inicio": 54.72,
-   "fim": 55.2
+   "inicio": 47.3,
+   "fim": 47.82
   },
   {
    "palavra": "te",
-   "inicio": 55.2,
-   "fim": 55.34
+   "inicio": 47.82,
+   "fim": 47.94
   },
   {
    "palavra": "chocou",
-   "inicio": 55.34,
-   "fim": 55.6
+   "inicio": 47.94,
+   "fim": 48.22
   },
   {
    "palavra": "mais?",
-   "inicio": 55.6,
-   "fim": 55.84
+   "inicio": 48.22,
+   "fim": 48.44
   },
   {
    "palavra": "Comenta",
-   "inicio": 55.84,
-   "fim": 57.04
+   "inicio": 48.76,
+   "fim": 49.14
   },
   {
    "palavra": "e",
-   "inicio": 57.04,
-   "fim": 57.78
+   "inicio": 49.14,
+   "fim": 49.48
   },
   {
    "palavra": "segue",
-   "inicio": 57.78,
-   "fim": 58.1
+   "inicio": 49.48,
+   "fim": 49.78
   },
   {
    "palavra": "o",
-   "inicio": 58.1,
-   "fim": 58.24
+   "inicio": 49.78,
+   "fim": 49.92
   },
   {
    "palavra": "Quebra",
-   "inicio": 58.24,
-   "fim": 58.48
+   "inicio": 49.92,
+   "fim": 50.16
   },
   {
    "palavra": "Padrão.",
-   "inicio": 58.48,
-   "fim": 58.84
+   "inicio": 50.16,
+   "fim": 50.52
   }
  ],
- "duracao": 59.2
+ "duracao": 50.773
 }

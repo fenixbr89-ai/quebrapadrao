@@ -41,6 +41,9 @@ Wizebot e Cervello (`referencias/movimento-*`) são só referência de **técnic
 - Texto girando em círculo em volta de um ícone; anéis pulsando e raios de luz atrás do elemento principal.
 - Contadores animados para números (37 segundos, 1.500 pessoas).
 
+## Ritmo da narração
+- **Sem "respiro"** (preferência do dono, 30/11/2026): pausas entre frases de no máximo ~0,2 s. Sempre rodar `scripts/apertar_pausas.py` no áudio antes de sincronizar.
+
 ## Roteiro
 - ~150 palavras por minuto (Titanic: ~150 palavras em 61 s).
 - Estrutura: **gancho que quebra o padrão** ("O Titanic não afundou só por causa de um iceberg.") → contexto em 1 frase → fatos curtos em sequência, um por cena → número de impacto → **virada** ("Não foi um erro só. Foram vários, ao mesmo tempo.") → **pergunta** ("Qual foi o pior? Comenta.") → "E segue o @quebra.padrao."
