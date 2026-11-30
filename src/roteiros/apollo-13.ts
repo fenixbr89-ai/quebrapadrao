@@ -1,0 +1,31 @@
+import type {Roteiro} from '../tipos';
+import {card, des, fechamento, foto, ic, icV, num, sat, fotoDe} from './_ajuda';
+
+const S = '2026-11-30-apollo-13';
+
+const F = fotoDe(S);
+
+export const apollo13: Roteiro = {
+	slug: S,
+	titulo: 'Como a Apollo 13 voltou para a Terra?',
+	pergunta: 'você teria coragem de ir?',
+	cenas: [
+		{texto: 'A **Apollo 13** voltou para casa graças a ==fita adesiva.==', visual: [sat('rocket', 'moon'), foto(`${S}/imagens/apollo13.jpg`, {y: 680, pb: true})]},
+		{texto: 'Em **1970,** três astronautas iam para a **Lua.**', visual: [sat('moon'), F('apollo13', {y: 640, w: 560, h: 720, alt: 'rocket'}), num('1970', {x: 860, y: 1060, s: 80})]},
+		{texto: 'No terceiro dia, um tanque de oxigênio ==explodiu.==', visual: [foto(`${S}/imagens/modulo-danificado.jpg`, {y: 660, pb: true}), {t: 'alertas', n: 4, raio: 470, x: 540, y: 660}]},
+		{texto: '"**Houston,** tivemos um ==problema.=="', visual: [F('controle', {y: 560, w: 700, h: 440, pb: true, alt: 'radio'}), card('Houston', {texto: 'tivemos um problema.', g: 'radio', cor: 'vermelho', y: 1000, atraso: 0.2})]},
+		{texto: 'Eles estavam a mais de **300 mil** quilômetros da Terra.', visual: [ic('earth', {x: 260, y: 720, s: 200}), num('320 mil km', {x: 600, y: 720, s: 100}), ic('rocket', {x: 900, y: 720, s: 140})]},
+		{texto: 'A nave principal começou a perder **energia** e **ar.**', visual: [sat('battery-low'), {t: 'medidor', progresso: 0.08, x: 540, y: 720, s: 560, rotulo: 'energia'}]},
+		{texto: 'Então eles se mudaram para o **módulo lunar,**', visual: [F('tripulacao', {y: 560, w: 700, h: 440, alt: 'users'}), des('moduloBote', {y: 1010, w: 600, h: 600})]},
+		{texto: 'feito para **duas** pessoas por ==dois dias.==', visual: [{t: 'grade', total: 3, vermelhos: 1, cols: 3, x: 540, y: 720, s: 140}]},
+		{texto: 'Eles ficaram **quatro** dias. Em **três.**', visual: [{t: 'barras', itens: [{rotulo: 'Projetado para', valor: 2, texto: '2 dias'}, {rotulo: 'Usado por', valor: 4, texto: '4 dias', cor: 'vermelho'}], x: 540, y: 720}]},
+		{texto: 'O pior problema foi o **gás carbônico** que eles mesmos respiravam.', visual: [sat('wind'), icV('wind', {y: 720, s: 300})]},
+		{texto: 'Os filtros da nave eram **quadrados.** Os do módulo, ==redondos.==', visual: [des('quadradoRedondo', {y: 720})]},
+		{texto: 'Engenheiros criaram uma gambiarra com **saco,** papelão e **fita.**', visual: [foto(`${S}/imagens/filtro.jpg`, {y: 680, pb: true}), ic('scissors', {x: 860, y: 960, s: 130, atraso: 0.25})]},
+		{texto: 'E ensinaram os astronautas a fazer igual, ==pelo rádio.==', visual: [sat('radio'), F('controle', {y: 680, pb: true, alt: 'radio'}), ic('radio', {x: 860, y: 950, s: 140, atraso: 0.2})]},
+		{texto: 'Com frio perto de **3 graus,** eles deram a volta na Lua.', visual: [des('voltaLua', {y: 720})], clara: true},
+		{texto: 'E caíram no mar, **vivos,** seis dias depois da partida.', visual: [foto(`${S}/imagens/resgate.jpg`, {y: 680, pb: true}), ic('check', {x: 860, y: 960, s: 140, atraso: 0.25})]},
+		{texto: 'A NASA chamou isso de **fracasso bem-sucedido.**', visual: [F('tripulacao', {y: 680, alt: 'trophy'}), ic('trophy', {x: 860, y: 950, s: 150, atraso: 0.2})]},
+		...fechamento('Você teria coragem de ir? **Comenta.**', 'você teria coragem de ir?'),
+	],
+};

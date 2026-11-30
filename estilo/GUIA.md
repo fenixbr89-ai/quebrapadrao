@@ -26,12 +26,12 @@ Wizebot e Cervello (`referencias/movimento-*`) são só referência de **técnic
 - **Foto recortada sem moldura** para o momento de maior impacto (Titanic: jornaleiro com "TITANIC DISASTER", quadro 26).
 - **Grade de ícones** para proporção (botes: pessoas, metade em vermelho, quadro 23).
 - **Repetição de alertas**: vários ícones vermelhos em volta de uma foto = "muitos avisos".
-- **Final fixo** (ver `titanic/quadro-29.jpg` a `31`; o botão "Seguir" vira "Seguindo"): balão "você: <pergunta>?" + card com avatar "?", **@quebra.padrao**, "Te explicando coisas em 1 minuto" e botão **Seguir**. Legenda: "E segue o @quebra.padrao."
+- **Final fixo (decisão do dono, 30/11/2026)**: **sem balão "você: …?"**. Só o card com a **logo real** (`estilo/marca/logo.jpg`, recorte em `videos/_marca/logo.jpg`), **@quebra.padrao**, "Te explicando coisas em 1 minuto" e botão **Seguir** → **Seguindo**. A cena da pergunta ("…? Comenta.") já mostra o card com "Seguir"; a última ("E segue o @quebra.padrao.") mostra "Seguindo".
 - Penúltima cena: "recapitulação" — foto central com os ícones das causas em volta.
 
 ## Movimento (técnicas a aplicar, vindas de Wizebot/Cervello)
-- Câmera com leve deriva/zoom contínuo em toda cena; nada fica parado.
-- Inclinação 3D (perspectiva) em fotos e cards ao entrar/sair.
+- **Tudo reto e centralizado (decisão do dono)**: sem inclinação 3D, sem rotação de fotos/ícones, sem câmera balançando de lado. Só um zoom lento e reto.
+- **Imagem real sempre que existir uma livre**; ícone/gráfico só quando não houver foto.
 - Profundidade de campo: elementos em primeiro plano desfocados cruzando a tela.
 - Motion blur em entradas rápidas; transições por zoom/blur, não por corte seco.
 - Cards de vidro (translúcidos, borda clara) para "notificações"/avisos.

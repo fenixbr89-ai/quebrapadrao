@@ -26,6 +26,14 @@ Antes de tudo, leia `estilo/GUIA.md` e olhe `estilo/referencias/titanic-prancha.
 - **Não usar Higgsfield** nem geração de imagem paga.
 - Compare cada storyboard com `estilo/referencias/titanic/` antes de enviar: se não parece o Titanic, ajuste.
 
+## Comandos prontos
+- Roteiro de cada vídeo = um arquivo em `src/roteiros/<slug>.ts` (texto da cena com `**branco**`/`==vermelho==` + elementos visuais), registrado em `src/roteiros/index.ts`.
+- `npx tsx scripts/storyboard.ts [parte-do-slug] [--cenas 3,7]` → `videos/<slug>/storyboard/cena-NN.jpg` + `prancha.jpg` (refazer só algumas telas com `--cenas`).
+- `npx tsx scripts/textos.ts` → `narracao.txt`, `roteiro.md` e `STATUS.md` de cada vídeo.
+- Fotos livres: `python3 scripts/commons.py buscar "termo"` / `baixar <slug> <nome> "File:X.jpg"`, ou em lote `python3 scripts/fotos_lote.py <lista.tsv>` (confira o resultado — a busca automática pode errar). A API do Commons costuma bloquear (429); o script usa as páginas HTML.
+- Foto com `alt: '<ícone>'` vira esse ícone se o arquivo não existir.
+- **Decisões do dono (30/11/2026)**: imagem real sempre que houver; tudo reto e centralizado (sem inclinação 3D/rotação/câmera de lado); final sem balão "você: …?", só o card com a logo real (`videos/_marca/logo.jpg`) e Seguir → Seguindo.
+
 ## Transcrição
 `python3 scripts/transcrever.py <audio> <saida.json>` → lista `{palavra, inicio, fim}` em segundos (Vosk, modelo pt; instruções no próprio script). O Whisper via Hugging Face foi bloqueado pela rede do ambiente; o Vosk (alphacephei.com) funciona.
 
