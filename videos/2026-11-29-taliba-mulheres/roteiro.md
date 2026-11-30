@@ -4,7 +4,7 @@ Fonte da verdade do texto e dos destaques: `roteiro.json`. Visual de cada cena: 
 
 | # | Narração | Visual |
 |---|---|---|
-| 1 | No **Afeganistão**, uma mulher pode perder até o próprio ==nome==. | Documento de identidade; nome "Mariam Ahmadi" some |
+| 1 | No **Afeganistão**, mulheres ==já perderam== até o próprio ==nome==. | Foto: menina de rosto coberto; etiqueta "Nome: Mariam" se apaga e vira "?" |
 | 2 | Em **2021**, o **Talibã** voltou ao poder. | Foto real: talibãs em Cabul (VOA, domínio público) |
 | 3 | Primeiro, meninas foram ==proibidas== de estudar depois do **sexto** ano. | Ícone escola em armário + cadeado vermelho |
 | 4 | Hoje, são mais de ==2,6 milhões== fora da escola. | Contador 2,6 milhões + grade de meninas acendendo em vermelho |
@@ -27,3 +27,4 @@ Fonte da verdade do texto e dos destaques: `roteiro.json`. Visual de cada cena: 
 - Médicos homens proibidos de atender mulheres sem mahram (homem da família): relatado em nov/2026 — https://radio.gov.pk/16-11-2026/taliban-restrictions-deprive-afghan-women-of-basic-healthcare , https://zamin.uz/en/world/227326-in-afghanistan-male-doctors-are-being-banned-from-treating-women-even-in-emergency-cases.html
 - Balkh / "Bibi": investigação Zan Times + The Guardian, repercutida por El País e imprensa brasileira em 28–29/nov/2026 — https://www.newarab.com/news/taliban-bans-womens-names-official-documents-province , https://terrabrasilnoticias.com/2026/11/taliba-determina-que-mulheres-sejam-identificadas-como-bibi-em-documentos-oficiais-no-afeganistao/ . **Atenção:** só na província de Balkh; ainda sem confirmação independente — por isso o texto diz "receberam ordem" e cita a província.
 - Rússia reconheceu o governo do Talibã: julho/2025 (primeiro país a fazer isso).
+- Atualização 30/11: a ordem de Balkh **já está em vigor** (não é ameaça) — por isso o gancho diz "já perderam". Reportagens de 23–28/nov (Público, Gazeta do Povo, Fox News, Daily Caller, Le Temps) citam também mulheres sendo chamadas de "cabra" e "gado". Ainda é só Balkh; ativistas temem que vire regra nacional.
