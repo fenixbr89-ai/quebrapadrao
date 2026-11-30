@@ -38,7 +38,11 @@ Alternativa ao estilo Titanic: **só vídeos e fotos em tela cheia** (P&B, zoom 
 
 - Dono achou a edição do documentário longo com "cara de jornal" (tarjas de local/data, linha do tempo, mapas) — evitar esse visual de telejornal.
 
-## Documentário LONGO (YouTube, 5+ min) — "tem que prender o público" (dono, 30/11/2026)
+## Vídeo LONGO = visual dos shorts (dono, 30/11/2026 — vale mais que a seção seguinte)
+Depois de ver as animações ("cara de jornal"), o dono escolheu: **longo na horizontal, mas só foto/vídeo em tela cheia (cores reais) + legenda branca + música de fundo.**
+Sem tarja, mapa, linha do tempo, número animado, frase grande, capítulo ou efeito sonoro. Só zoom/deslize lento na imagem.
+
+## Documentário LONGO (YouTube, 5+ min) — versão com animações (REJEITADA, guardada só como referência) — "tem que prender o público" (dono, 30/11/2026)
 Base documentário (tela cheia + legenda), mas com **edição animada o tempo todo**, uma animação por vez:
 anos contando (`AnoContando`), carimbo vermelho (`Carimbo`), mapa em linha com pinos e arcos (`Mapa`), linha do tempo deslizante (`LinhaDoTempo`),
 contadores (`NumeroGrande`), tarja de local/data (`LowerThird`), texto cinético (`TextoCinetico`), lista riscada (`ListaRiscada`), onda de voz silenciada (`OndaSilenciada`),

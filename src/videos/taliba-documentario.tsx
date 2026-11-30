@@ -22,7 +22,13 @@ type Midia = React.ComponentProps<typeof CenaDoc>;
 
 /** Uma cena = mídia em tela cheia (cores reais) + (opcional) animação por cima + (opcional) capítulo no começo.
  *  `cortina`: a imagem abre de uma faixa fina no meio. */
-const cena = (m: Midia, extra?: React.ReactNode, cap?: [string, string], cortina?: boolean): DefCena => {
+const cena = (m: Midia, _extra?: React.ReactNode, _cap?: [string, string], _cortina?: boolean): DefCena => {
+  // Dono (30/11/2026): "longo, visual dos shorts" — só foto/vídeo em tela cheia + legenda + música.
+  // As animações passadas aqui ficam registradas no código, mas NÃO aparecem.
+  const C: React.FC = () => <CenaDoc pb={false} {...m} escuro={0} />;
+  return { C };
+};
+const cenaComEdicao = (m: Midia, extra?: React.ReactNode, cap?: [string, string], cortina?: boolean): DefCena => {
   const C: React.FC = () => {
     const { durationInFrames } = useVideoConfig();
     const capDur = cap ? Math.min(48, Math.floor(durationInFrames * 0.45)) : 0;
@@ -97,7 +103,7 @@ const cenasBase: Record<string, DefCena> = {
   'a-01': cena({ src: FS('meninas-janela.jpg'), posicaoH: 'center 40%', zoomDe: 1.25, zoomPara: 1.05 }, <LowerThird titulo="Mazar-i-Sharif" sub="Província de Balkh · Afeganistão" inicio={10} />, undefined, true),
   'a-02': cena({ src: FS('rosto-coberto.jpg'), posicaoH: 'center 62%', escuro: 0.6, zoomDe: 1.1, zoomPara: 1.2 }, <TextoCinetico texto="“BIBI”" vermelhas={['“BIBI”']} tamanho={260} y={38} />),
   'a-03': cena({ src: VS('hospital-corredor.mp4'), video: true, punchEm: 0.55 }, <Carimbo texto="Ordem" inicio={22} tamanho={190} />),
-  'a-04': anim(<Mapa area={AFEG} destaques={[{ id: PAIS.afeganistao }]} pinos={[{ ...MAZAR, nome: 'Balkh', vermelho: true, inicio: 22 }, { ...CABUL, nome: 'Cabul', inicio: 34 }]} />),
+  'a-04': cena({ src: VS('hospital-corredor.mp4'), video: true, inicio: 2, zoomDe: 1.05, zoomPara: 1.15 }),
   'a-05': cena({ src: VS('rua-cabul.mp4'), video: true, escuro: 0.45 }, <AnoContando de={2021} para={2026} rotulo="Uma regra de cada vez" inicio={6} fim={60} />),
   'a-06': cena({ src: FS('talibas-cabul.jpg'), zoomDe: 1.2, zoomPara: 1.0, rot: -2, escuro: 0.5 }, <AnoContando de={2026} para={1996} rotulo="Voltando no tempo" inicio={4} fim={50} />),
   // PARTE 1
@@ -107,7 +113,7 @@ const cenasBase: Record<string, DefCena> = {
   'p1-04': cena({ src: FL('mulher-eleicao.jpg'), posicaoH: '75% 20%', escuro: 0.35, zoomDe: 1.0, zoomPara: 1.12 }, <NumeroGrande para={20} sufixo="anos" rotulo="Médicas · juízas · jornalistas · deputadas" cor="#fff" y={36} fim={30} />),
   'p1-05': cena({ src: FS('talibas-cabul.jpg'), posicaoH: 'center 40%', zoomDe: 1.0, zoomPara: 1.15, punchEm: 0.62 }),
   // PARTE 2
-  'p2-01': anim(<><Mapa area={[[47, 22], [76, 40]]} destaques={[{ id: PAIS.catar, inicio: 2 }, { id: PAIS.afeganistao, inicio: 10 }]} pinos={[{ lon: 51.53, lat: 25.29, nome: 'Doha', inicio: 8 }, { ...CABUL, nome: 'Cabul', inicio: 30, vermelho: true }]} arco={{ de: [51.53, 25.29], para: [CABUL.lon, CABUL.lat], inicio: 12, fim: 40 }} /><LowerThird titulo="Acordo de Doha" sub="29 de fevereiro de 2020" inicio={6} /></>),
+  'p2-01': cena({ src: FS('humvee-cabul.jpg'), zoomDe: 1.2, zoomPara: 1.05 }),
   'p2-02': cena({ src: FS('humvee-cabul.jpg'), zoomDe: 1.0, zoomPara: 1.15, pan: 60 }, <LowerThird titulo="Agosto de 2021" sub="As tropas dos EUA saem" inicio={8} />, ['PARTE 2', 'A volta']),
   'p2-03': cena({ src: VS('aeroporto-talibas.mp4'), video: true, punchEm: 0.4 }, <LowerThird titulo="Cabul" sub="15 de agosto de 2021" inicio={6} />, undefined, true),
   'p2-04': cena({ src: VL('evacuacao.mp4'), video: true, zoomDe: 1.0, zoomPara: 1.1 }),
@@ -131,17 +137,17 @@ const cenasBase: Record<string, DefCena> = {
   'p3-15': cena({ src: VS('hospital-corredor.mp4'), video: true, escuro: 0.55 }, <TextoCinetico texto="Quem vai cuidar delas?" vermelhas={['delas?']} tamanho={130} y={38} inicio={30} />),
   // PARTE 4
   'p4-01': cena({ src: FS('sala-cheia.jpg'), escuro: 0.5, zoomDe: 1.0, zoomPara: 1.15 }, <NumeroGrande para={2600000} rotulo="Meninas fora da escola" y={36} fim={50} />, ['PARTE 4', 'O preço']),
-  'p4-02': anim(<><Mapa area={AFEG} destaques={[{ id: PAIS.afeganistao }]} pinos={[{ lon: 70.9, lat: 34.9, nome: 'Kunar', vermelho: true, inicio: 16 }]} zoomPara={1.25} /><LowerThird titulo="Terremoto" sub="31 de agosto de 2025 · +2.000 mortos" inicio={6} /></>),
+  'p4-02': cena({ src: VL('pobreza.mp4'), video: true, inicio: 3 }),
   'p4-03': cena({ src: FS('rosto-coberto.jpg'), posicaoH: 'center 60%', zoomDe: 1.3, zoomPara: 1.5, escuro: 0.2 }),
   'p4-04': cena({ src: FS('talibas-cabul.jpg'), escuro: 0.5 }, <TextoCinetico texto="O Talibã nega" vermelhas={['nega']} tamanho={140} y={38} />),
   'p4-05': cena({ src: VL('pobreza.mp4'), video: true, zoomDe: 1.0, zoomPara: 1.08 }, undefined, undefined, true),
   'p4-06': cena({ src: VS('rua-cabul.mp4'), video: true, escuro: 0.5 }, <NumeroGrande para={21.9} casas={1} sufixo="milhões" rotulo="Precisam de ajuda para sobreviver" y={36} fim={40} />),
-  'p4-07': anim(<><Mapa area={[[44, 23], [76, 40]]} destaques={[{ id: PAIS.ira, cor: 'vermelho', inicio: 2 }, { id: PAIS.paquistao, cor: 'vermelho', inicio: 8 }, { id: PAIS.afeganistao, inicio: 14 }]} arco={{ de: [51.4, 35.7], para: [CABUL.lon, CABUL.lat], inicio: 20, fim: 46 }} /><LowerThird titulo="Quase 3 milhões" sub="voltaram ou foram expulsos em 2025" inicio={10} /></>),
+  'p4-07': cena({ src: VS('aeroporto-multidao.mp4'), video: true, zoomDe: 1.0, zoomPara: 1.1 }),
   // PARTE 5
   'p5-01': cena({ src: FL('tpi-haia.jpg'), zoomDe: 1.0, zoomPara: 1.12 }, <LowerThird titulo="Tribunal Penal Internacional" sub="Haia · 8 de julho de 2025" inicio={6} />, ['PARTE 5', 'E o mundo?']),
   'p5-02': cena({ src: FL('tpi-haia.jpg'), escuro: 0.5, zoomDe: 1.15, zoomPara: 1.25 }, <Carimbo texto="Perseguição de gênero" inicio={10} tamanho={100} />),
-  'p5-03': anim(<Mapa area={[[25, 22], [150, 72]]} destaques={[{ id: PAIS.russia, cor: 'vermelho', inicio: 4 }, { id: PAIS.afeganistao, inicio: 18 }]} pinos={[{ lon: 37.6, lat: 55.75, nome: 'Moscou', inicio: 16 }, { ...CABUL, nome: 'Cabul', inicio: 28 }]} />),
-  'p5-04': anim(<NumeroGrande para={1} rotulo="País reconheceu o Talibã" y={40} fim={20} />),
+  'p5-03': cena({ src: VS('talibas-mercado.mp4'), video: true, inicio: 1, zoomDe: 1.1, zoomPara: 1.0 }),
+  'p5-04': cena({ src: FS('humvee-cabul.jpg'), posicaoH: '30% center', zoomDe: 1.3, zoomPara: 1.45 }),
   'p5-05': cena({ src: VS('talibas-mercado.mp4'), video: true }),
   'p5-06': cena({ src: FS('humvee-cabul.jpg'), escuro: 0.5 }, <TextoCinetico texto="Condena. Mas conversa." vermelhas={['conversa.']} tamanho={130} y={38} />),
   // PARTE 6
@@ -154,7 +160,7 @@ const cenasBase: Record<string, DefCena> = {
   'p6-07': cena({ src: FS('rosto-coberto.jpg'), posicaoH: 'center 62%', escuro: 0.55 }, <TextoCinetico texto="Existir em público" vermelhas={['público']} tamanho={140} y={38} inicio={36} />),
   // FECHAMENTO
   'f-01': cena({ src: FL('rua-soldados.jpg'), posicaoH: '15% center', zoomDe: 1.0, zoomPara: 1.15 }, undefined, undefined, true),
-  'f-02': anim(<ListaRiscada palavras={['Escola', 'Faculdade', 'Trabalho', 'Rosto', 'Voz']} inicio={14} intervalo={20} y={40} />),
+  'f-02': cena({ src: FS('meninas-aula.jpg'), posicaoH: 'center 45%', zoomDe: 1.0, zoomPara: 1.25 }),
   'f-03': cena({ src: FS('meninas-janela.jpg'), posicaoH: 'center 40%', escuro: 0.5, zoomDe: 1.2, zoomPara: 1.3 }, <Carimbo texto="O nome" inicio={20} tamanho={180} />),
   'f-04': cena({ src: FS('rosto-coberto.jpg'), posicaoH: 'center 62%', escuro: 0.5, fadeFinal: true, zoomDe: 1.0, zoomPara: 1.2 }, <TextoCinetico texto="O que ainda falta tirar?" vermelhas={['tirar?']} tamanho={120} y={38} inicio={10} />),
   'f-05': cena({ src: VS('rua-cabul.mp4'), video: true }),
@@ -204,4 +210,4 @@ const CORTINA = new Set(['a-01', 'p2-03', 'p4-05', 'f-01']);
 
 // Dono (30/11/2026): "os efeitos sonoros pode tirar tudo" — só a música de fundo fica. O mapa SONS acima fica sem uso.
 export const cenasTalibaDocumentario: Record<string, DefCena> = cenasBase;
-void SONS; void CAPITULOS; void CORTINA; void Sons;
+void SONS; void CAPITULOS; void CORTINA; void Sons; void cenaComEdicao; void anim;
