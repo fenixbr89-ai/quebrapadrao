@@ -20,7 +20,7 @@ export const tardigrado: Roteiro = {
 		{texto: 'Em **2007,** foram levados para o **espaço** sem proteção nenhuma.', visual: [sat('rocket', 'star'), F('foguete', {y: 640, w: 560, h: 720, alt: 'rocket'}), num('2007', {x: 860, y: 1060, s: 80})]},
 		{texto: 'E muitos voltaram ==vivos.==', visual: [ic('rocket', {x: 380, y: 720, s: 220, opacidade: 0.5}), ic('heart-pulse', {x: 680, y: 720, s: 300, atraso: 0.15})], clara: true},
 		{texto: 'O segredo: quando o ambiente fica ruim, ele **seca.**', visual: [sat('sun'), ic('droplet', {x: 400, y: 720, s: 250}), icV('arrow-down', {x: 680, y: 720, s: 200, atraso: 0.2})]},
-		{texto: 'Perde quase toda a água do corpo e vira uma bolinha chamada **tun.**', visual: [F('tun', {y: 600, w: 640, h: 460, pb: true, alt: 'circle'}), des('tun', {y: 1000, w: 500, h: 500})]},
+		{texto: 'Perde quase toda a água do corpo e vira uma bolinha chamada **tun.**', visual: [des('tun', {y: 720})]},
 		{texto: 'O metabolismo cai para quase **zero.**', visual: [sat('activity'), {t: 'anel', valor: '0,01%', progresso: 0.02, cor: 'vermelho', x: 540, y: 720, s: 520, rotulo: 'metabolismo'}]},
 		{texto: 'Cientistas já reviveram tardígrados que ficaram **30 anos** congelados.', visual: [sat('snowflake', 'calendar'), {t: 'linhaTempo', marcos: [{ano: '1983', texto: 'congelados'}, {ano: '30 anos', texto: 'no gelo', cor: 'vermelho'}, {ano: '2014', texto: 'acordaram'}], x: 540, y: 720}]},
 		{texto: 'Com uma gota d’água, ele **acorda** e volta a andar.', visual: [des('tun', {y: 720, p: 0})]},
