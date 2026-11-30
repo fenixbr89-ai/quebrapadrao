@@ -57,7 +57,7 @@ export const card = (titulo: string, o: Partial<{texto: string; g: string; cor: 
 /** Penúltima e última cenas fixas: pergunta (card com a logo, botão "Seguir") + "E segue o @quebra.padrao." ("Seguindo"). */
 export const fechamento = (textoPergunta: string, _pergunta?: string): Cena[] => [
 	{texto: textoPergunta, visual: [{t: 'final', pergunta: '', seguindo: false, x: 540, y: 700}], progressoStoryboard: 1},
-	{texto: 'E segue o **@quebra.padrao.**', visual: [{t: 'final', pergunta: '', seguindo: true, x: 540, y: 700}], progressoStoryboard: 1},
+	{texto: 'E segue o **@quebra.padrao**', visual: [{t: 'final', pergunta: '', seguindo: true, x: 540, y: 700}], progressoStoryboard: 1},
 ];
 
 /** Atalho: foto do próprio vídeo (videos/<slug>/imagens/<nome>.jpg). */

@@ -12,7 +12,7 @@ Antes de tudo, leia `estilo/GUIA.md` e olhe `estilo/referencias/titanic-prancha.
 
 1. **Temas da semana** (se ele pedir): 14 temas = 2 por dia × 7 dias, no formato de `temas/MODELO.md`, salvos em `temas/AAAA-semana-NN.md`. Regras de escolha na skill `crescimento-instagram`.
 2. **Ele escolhe o tema** (ou já chega pedindo um tema direto).
-3. **Pesquisa + roteiro**: pesquise o tema na web (fatos verificáveis, números exatos). Escreva o roteiro no modelo do Titanic (~150 palavras/min, uma frase por cena, gancho que quebra o padrão, virada, pergunta, "E segue o @quebra.padrao.").
+3. **Pesquisa + roteiro**: pesquise o tema na web (fatos verificáveis, números exatos). Escreva o roteiro no modelo do Titanic (~150 palavras/min, **190–220 palavras = 1min10–1min30**, sempre fundo preto, uma frase por cena, gancho que quebra o padrão, virada, pergunta, "E segue o @quebra.padrao" (sem ponto final)).
 4. **Storyboard + texto juntos**: crie o projeto em `videos/AAAA-MM-DD-<slug>/` (Remotion, ver abaixo), renderize **um quadro de cada cena** com a legenda daquela cena e monte uma prancha. Envie ao dono **a prancha + o texto da narração (`narracao.txt`) na mesma mensagem**, para ele já poder gravar.
 5. **Aprovação**: ele aprova ou pede para refazer telas específicas → refaça **só essas** e reenvie.
 6. **Narração**: ele grava e envia o áudio. Salve em `videos/<slug>/audio/`.

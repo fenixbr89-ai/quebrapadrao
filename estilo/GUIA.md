@@ -4,13 +4,13 @@
 Wizebot e Cervello (`referencias/movimento-*`) são só referência de **técnica de movimento** — nunca copiar marca, logo ou a paleta azul/verde.
 
 ## Formato
-- Vertical 1080×1920, 30 fps, 45–75 s (Titanic: 61 s).
+- Vertical 1080×1920, 30 fps, **entre 1min10 e 1min30** (decisão do dono; ~190–220 palavras).
 - Só a narração no áudio. **Sem música e sem efeitos** — o dono adiciona depois no editor dele.
 
 ## Cores
 - Fundo **preto** com vinheta radial suave (centro ~#1a1a1a → bordas #000).
 - Branco, cinzas e **vermelho `#E53935`** — o vermelho é só para alerta, perigo, erro ou a palavra mais forte da frase.
-- Uma cena "clara" (fundo cinza) pode aparecer uma vez como quebra de ritmo (no Titanic: contagem "5" com iceberg).
+- **Sempre fundo preto** (decisão do dono): nada de cena com fundo cinza.
 
 ## Legenda (o elemento mais importante)
 - Inferior-central (~72% da altura), centralizada, sans-serif estilo **Inter**, ~44–48 px, no máximo 2 linhas.
@@ -26,7 +26,7 @@ Wizebot e Cervello (`referencias/movimento-*`) são só referência de **técnic
 - **Foto recortada sem moldura** para o momento de maior impacto (Titanic: jornaleiro com "TITANIC DISASTER", quadro 26).
 - **Grade de ícones** para proporção (botes: pessoas, metade em vermelho, quadro 23).
 - **Repetição de alertas**: vários ícones vermelhos em volta de uma foto = "muitos avisos".
-- **Final fixo (decisão do dono, 30/11/2026)**: **sem balão "você: …?"**. Só o card com a **logo real** (`estilo/marca/logo.jpg`, recorte em `videos/_marca/logo.jpg`), **@quebra.padrao**, "Te explicando coisas em 1 minuto" e botão **Seguir** → **Seguindo**. A cena da pergunta ("…? Comenta.") já mostra o card com "Seguir"; a última ("E segue o @quebra.padrao.") mostra "Seguindo".
+- **Final fixo (decisão do dono, 30/11/2026)**: **sem balão "você: …?"**. Só o card com a **logo real** (`estilo/marca/logo.jpg`, recorte em `videos/_marca/logo.jpg`), **@quebra.padrao**, "Te explicando coisas em 1 minuto" e botão **Seguir** → **Seguindo**. A cena da pergunta ("…? Comenta.") já mostra o card com "Seguir"; a última ("E segue o @quebra.padrao", sem ponto final) mostra "Seguindo".
 - Penúltima cena: "recapitulação" — foto central com os ícones das causas em volta.
 
 ## Movimento (técnicas a aplicar, vindas de Wizebot/Cervello)
@@ -39,7 +39,7 @@ Wizebot e Cervello (`referencias/movimento-*`) são só referência de **técnic
 - Contadores animados para números (37 segundos, 1.500 pessoas).
 
 ## Roteiro
-- ~150 palavras por minuto (Titanic: ~150 palavras em 61 s).
+- ~150 palavras por minuto → roteiro de **~190–220 palavras** para dar 1min10–1min30.
 - Estrutura: **gancho que quebra o padrão** ("O Titanic não afundou só por causa de um iceberg.") → contexto em 1 frase → fatos curtos em sequência, um por cena → número de impacto → **virada** ("Não foi um erro só. Foram vários, ao mesmo tempo.") → **pergunta** ("Qual foi o pior? Comenta.") → "E segue o @quebra.padrao."
 - Frases curtas, uma ideia por frase, cada frase vira uma cena.
 - Modelo completo: `roteiro-modelo-titanic.md`.

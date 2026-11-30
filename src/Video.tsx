@@ -7,7 +7,7 @@ import {contarPalavras} from './componentes/Legenda';
 export const FPS = 30;
 
 /** Duração estimada (antes do áudio): ~150 palavras/min + respiro. Depois da narração, vem dos tempos reais. */
-export const duracaoCena = (c: TCena) => Math.round((contarPalavras(c.texto) * 0.4 + 0.5) * FPS);
+export const duracaoCena = (c: TCena) => Math.round((contarPalavras(c.texto) * 0.4 + 0.4) * FPS);
 
 export const tempos = (r: Roteiro) => {
 	let ini = 0;

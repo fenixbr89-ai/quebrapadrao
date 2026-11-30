@@ -1,16 +1,22 @@
 A tomada de três pinos não foi inventada para te irritar.
 Antes dela, o Brasil tinha mais de dez tipos de tomada.
+Tinha pino chato, pino redondo, três pinos em linha.
 Nada encaixava em nada.
 Muita gente usava adaptador em cima de adaptador.
 Em 2011, o padrão novo virou obrigatório nos aparelhos.
+A norma se chama NBR 14136.
+E foi criada em 2002, depois de anos de discussão.
 Ele tem três ideias de segurança.
 Primeira: a tomada é funda.
 O pino entra antes de você conseguir encostar no metal.
 Segunda: o pino do meio é o terra.
 Ele leva para o chão a energia que vazaria para o seu corpo.
+Mas só funciona se a casa tiver o fio terra ligado.
+Muita casa antiga tem o buraco do terra, mas nenhum fio atrás.
 Terceira: tem dois tamanhos de pino.
 O mais grosso é para aparelhos que puxam mais energia.
 O modelo segue uma norma internacional que quase ninguém adotou.
+Só o Brasil e a África do Sul usam algo parecido.
 Por isso, a nossa tomada parece única no mundo.
 Você ainda usa adaptador? Comenta.
-E segue o @quebra.padrao.
+E segue o @quebra.padrao
