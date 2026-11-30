@@ -6,7 +6,8 @@
     "studio": "remotion studio",
     "typecheck": "tsc --noEmit",
     "storyboard": "tsx scripts/storyboard.ts",
-    "render": "tsx scripts/render.ts"
+    "render": "tsx scripts/render.ts",
+    "sincronizar": "tsx scripts/sincronizar.ts"
   },
   "dependencies": {
     "@remotion/bundler": "^4.0.300",

@@ -87,3 +87,76 @@ export const duracaoTotal = (cenas: CenaTempo[]): number => {
   const u = cenas[cenas.length - 1];
   return u.inicioFrame + u.duracaoFrames;
 };
+
+/**
+ * Alinha as palavras do texto (grafia da legenda) com as transcritas (tempos da voz).
+ * Saída tem exatamente textoPalavras.length itens. Palavras sem par recebem tempo
+ * repartido no intervalo entre as vizinhas casadas (usando palavras transcritas que caiam ali).
+ */
+export const alinhar = (
+  textoPalavras: string[],
+  transcritas: PalavraTempo[],
+): { palavras: PalavraTempo[]; divergencia: number; semPar: string[] } => {
+  const a = textoPalavras.map(normalizar);
+  const b = transcritas.map((p) => normalizar(p.palavra));
+  const n = a.length;
+  const m = b.length;
+  const dp: number[][] = Array.from({ length: n + 1 }, (_, i) => Array.from({ length: m + 1 }, (_, j) => (i === 0 ? j : j === 0 ? i : 0)));
+  for (let i = 1; i <= n; i++)
+    for (let j = 1; j <= m; j++)
+      dp[i][j] = Math.min(dp[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1.5), dp[i - 1][j] + 1, dp[i][j - 1] + 1);
+  const par: (number | null)[] = Array(n).fill(null);
+  let i = n;
+  let j = m;
+  while (i > 0 && j > 0) {
+    if (a[i - 1] === b[j - 1] && dp[i][j] === dp[i - 1][j - 1]) {
+      par[i - 1] = j - 1;
+      i--;
+      j--;
+    } else if (dp[i][j] === dp[i - 1][j - 1] + 1.5) {
+      i--;
+      j--;
+    } else if (dp[i][j] === dp[i - 1][j] + 1) i--;
+    else j--;
+  }
+  const out: PalavraTempo[] = textoPalavras.map((p) => ({ palavra: p, inicio: 0, fim: 0 }));
+  const semPar: string[] = [];
+  let k = 0;
+  while (k < n) {
+    const pj = par[k];
+    if (pj !== null) {
+      out[k].inicio = transcritas[pj].inicio;
+      out[k].fim = transcritas[pj].fim;
+      k++;
+      continue;
+    }
+    // trecho [k, f) sem par
+    let f = k;
+    while (f < n && par[f] === null) f++;
+    const jAnt = k > 0 ? par[k - 1] : null;
+    const jProx = f < n ? par[f] : null;
+    const jIni = jAnt === null ? 0 : jAnt + 1;
+    const jFim = jProx === null ? m : jProx; // exclusivo
+    let t0: number;
+    let t1: number;
+    if (jFim > jIni) {
+      t0 = transcritas[jIni].inicio;
+      t1 = transcritas[jFim - 1].fim;
+    } else {
+      t0 = jAnt === null ? 0 : transcritas[jAnt].fim;
+      t1 = jProx === null ? t0 + 0.4 * (f - k) : transcritas[jProx].inicio;
+    }
+    const lens = textoPalavras.slice(k, f).map((p) => p.length + 1);
+    const tot = lens.reduce((x, y) => x + y, 0);
+    let t = t0;
+    for (let q = k; q < f; q++) {
+      const dur = ((t1 - t0) * lens[q - k]) / tot;
+      out[q].inicio = t;
+      out[q].fim = t + dur;
+      t += dur;
+      semPar.push(textoPalavras[q]);
+    }
+    k = f;
+  }
+  return { palavras: out, divergencia: semPar.length / Math.max(1, n), semPar };
+};

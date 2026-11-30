@@ -28,7 +28,8 @@ Antes de tudo, leia `estilo/GUIA.md` e olhe `estilo/referencias/titanic-prancha.
 - Compare cada storyboard com `estilo/referencias/titanic/` antes de enviar: se não parece o Titanic, ajuste.
 
 ## Transcrição
-`python3 scripts/transcrever.py <audio> <saida.json>` → lista `{palavra, inicio, fim}` em segundos (Vosk, modelo pt; instruções no próprio script). O Whisper via Hugging Face foi bloqueado pela rede do ambiente; o Vosk (alphacephei.com) funciona.
+**Preferido:** `python3 scripts/transcrever_whisper.py <audio> videos/<slug>/palavras.json` (faster-whisper; Hugging Face está liberado) → `npm run sincronizar -- <slug>` → `npm run render -- <slug> --audio audio/<arquivo>`.
+Alternativa: `python3 scripts/transcrever.py <audio> <saida.json>` → lista `{palavra, inicio, fim}` em segundos (Vosk, modelo pt; instruções no próprio script). O Whisper via Hugging Face foi bloqueado pela rede do ambiente; o Vosk (alphacephei.com) funciona.
 
 ## Estado e retomada
 Cada vídeo em `videos/<slug>/`: `roteiro.md`, `narracao.txt`, `imagens/`, `storyboard/`, `audio/`, `palavras.json`, `post.md`, `STATUS.md` (em qual passo está). Ao abrir uma sessão, leia `STATUS.md` dos vídeos em andamento e continue de onde parou. `final.mp4` e áudio ficam fora do git; entregue o MP4 ao dono pelo chat.
