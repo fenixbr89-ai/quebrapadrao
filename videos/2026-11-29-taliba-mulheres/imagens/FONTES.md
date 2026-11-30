@@ -15,3 +15,11 @@
 
 **Créditos para a legenda do post** (obrigatórios pelas licenças CC BY / CC BY-SA / OGL):
 Fotos: Afghanistan Matters (CC BY 2.0), NATO Training Mission-Afghanistan (CC BY-SA 2.0), MOD UK/Sean Clee (OGL v1.0), via Wikimedia Commons.
+
+# Fontes dos vídeos (pasta `videos/`, trechos recortados, sem som)
+
+| Arquivo | Arquivo no Commons | Autor | Licença |
+|---|---|---|---|
+| aeroporto-talibas.mp4, aeroporto-multidao.mp4 | [Crowds in front of Kabul International Airport.webm](https://commons.wikimedia.org/wiki/File:Crowds_in_front_of_Kabul_International_Airport.webm) | VOA | Domínio público |
+| hospital-corredor.mp4 | [Kunduz Aftermath- Community Without Access.webm](https://commons.wikimedia.org/wiki/File:Kunduz_Aftermath-_Community_Without_Access.webm) (1:16–1:23) | Médicos Sem Fronteiras / MSF-USA | **CC BY 3.0**: precisa de crédito |
+| talibas-mercado.mp4, rua-cabul.mp4 | [Life in Afghanistan You Won’t Expect to See!.webm](https://commons.wikimedia.org/wiki/File:Life_in_Afghanistan_You_Won%E2%80%99t_Expect_to_See!.webm) (8:16–8:20, 11:53–11:57) | Peace Travels | **CC BY 3.0**: precisa de crédito |

@@ -18,6 +18,12 @@ Wizebot e Cervello (`referencias/movimento-*`) são só referência de **técnic
 - Palavras-chave em **negrito branco** ("**Titanic**", "**maior navio**", "**40**", "**iceberg**"); palavra de perigo em **negrito vermelho** ("**seis alertas**", "**aguentava.**").
 - A legenda mostra só o trecho da frase atual, não o texto todo.
 
+## Estilo DOCUMENTÁRIO (pedido do dono, 30/11/2026)
+Alternativa ao estilo Titanic: **só vídeos e fotos em tela cheia** (P&B, zoom lento), **a legenda karaokê por cima e nada mais** — sem moldura, ícone, card ou selo. Só o card final "Seguir" no fim.
+- Componente: `src/componentes/CenaDoc.tsx`. Exemplo: `src/videos/taliba-mulheres-doc.tsx`.
+- Vídeos livres: Wikimedia Commons (VOA, militares dos EUA = domínio público; CC BY com crédito). Nada de YouTube/TikTok/TV. Trechos sem logo, legenda queimada ou apresentador.
+- Fotos em tela cheia: baixar em 1920 px (miniatura de 960 px fica borrada).
+
 ## Elementos visuais
 > **Preferências do dono (fixas, 29/11/2026):**
 > 1. **Um elemento só e grande por cena**, no centro. Nada de ícones pequenos espalhados/flutuando nos cantos ("satélites") nem vários elementos dividindo a tela.

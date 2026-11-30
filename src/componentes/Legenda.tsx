@@ -75,7 +75,7 @@ export const Legenda: React.FC<Props> = ({ palavras, destaques, vermelhos, t, cl
           extrapolateRight: 'clamp',
         });
         const corFalada = verm ? VERMELHO : claro ? '#111' : '#fff';
-        const corFutura = verm ? 'rgba(229,57,53,0.16)' : claro ? 'rgba(0,0,0,0.16)' : '#2b2b2b';
+        const corFutura = verm ? 'rgba(229,57,53,0.22)' : claro ? 'rgba(0,0,0,0.16)' : 'rgba(255,255,255,0.17)';
         return (
           <span
             key={i}

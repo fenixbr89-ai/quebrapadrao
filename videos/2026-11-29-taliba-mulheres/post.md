@@ -11,7 +11,7 @@ Não foi uma lei só. Foi uma de cada vez.
 
 Qual dessas regras te chocou mais? 👇
 
-📸 Fotos: VOA, Forças Armadas dos EUA e WFP (domínio público); Afghanistan Matters (CC BY 2.0); NATO Training Mission-Afghanistan (CC BY-SA 2.0); MOD UK/Sean Clee (OGL v1.0) — via Wikimedia Commons.
+🎥 Imagens: VOA, Forças Armadas dos EUA e WFP (domínio público); Peace Travels e Médicos Sem Fronteiras (CC BY 3.0); Afghanistan Matters (CC BY 2.0); NATO Training Mission-Afghanistan (CC BY-SA 2.0); MOD UK/Sean Clee (OGL v1.0) — via Wikimedia Commons.
 
 #afeganistao #taliba #direitosdasmulheres #geopolitica #curiosidades
 

@@ -1,0 +1,48 @@
+import React from 'react';
+import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+
+/**
+ * Estilo DOCUMENTÁRIO: vídeo ou foto em tela cheia, zoom lento (Ken Burns), sem nenhum outro elemento.
+ * Só a legenda (desenhada pelo Video) fica por cima; aqui entra um degradê escuro embaixo para ela ler bem.
+ */
+export const CenaDoc: React.FC<{
+  src: string; // relativo a videos/
+  video?: boolean;
+  /** segundos de início dentro do clipe */
+  inicio?: number;
+  posicao?: string; // object-position
+  zoomDe?: number;
+  zoomPara?: number;
+  /** deslocamento horizontal em px ao longo da cena (pan) */
+  pan?: number;
+  pb?: boolean;
+  /** escurece até o preto no fim da cena */
+  fadeFinal?: boolean;
+}> = ({ src, video, inicio = 0, posicao = 'center', zoomDe = 1.04, zoomPara = 1.14, pan = 0, pb = true, fadeFinal }) => {
+  const frame = useCurrentFrame();
+  const { durationInFrames, fps } = useVideoConfig();
+  const p = frame / Math.max(1, durationInFrames);
+  const zoom = interpolate(p, [0, 1], [zoomDe, zoomPara], { easing: Easing.inOut(Easing.sin) });
+  const entra = interpolate(frame, [0, 6], [0, 1], { extrapolateRight: 'clamp' });
+  const sai = fadeFinal ? interpolate(frame, [durationInFrames - 12, durationInFrames], [1, 0], { extrapolateLeft: 'clamp' }) : 1;
+  const estilo: React.CSSProperties = {
+    width: '100%',
+    height: '100%',
+    objectFit: 'cover',
+    objectPosition: posicao,
+    transform: `scale(${zoom}) translateX(${pan * p}px)`,
+    filter: `${pb ? 'grayscale(1) ' : ''}contrast(1.12) brightness(0.92) blur(${(1 - entra) * 10}px)`,
+  };
+  return (
+    <AbsoluteFill style={{ background: '#000', opacity: entra * sai }}>
+      {video ? (
+        <OffthreadVideo src={staticFile(src)} startFrom={Math.round(inicio * fps)} muted style={estilo} />
+      ) : (
+        <Img src={staticFile(src)} style={estilo} />
+      )}
+      {/* vinheta + degradê para a legenda */}
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.55) 100%)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(0,0,0,0.82) 66%, rgba(0,0,0,0.92) 100%)' }} />
+    </AbsoluteFill>
+  );
+};
