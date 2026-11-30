@@ -38,7 +38,15 @@ Alternativa ao estilo Titanic: **só vídeos e fotos em tela cheia** (P&B, zoom 
 
 - Dono achou a edição do documentário longo com "cara de jornal" (tarjas de local/data, linha do tempo, mapas) — evitar esse visual de telejornal.
 
-## Vídeo LONGO = visual dos shorts (dono, 30/11/2026 — vale mais que a seção seguinte)
+## Vídeo LONGO — DECISÃO ATUAL (dono, 30/11/2026, vale mais que as seções abaixo)
+"Igual aos meus shorts" = **estilo Titanic na horizontal, SEM VERMELHO**, com elementos aparecendo o tempo todo:
+- **Fotos e vídeos SEMPRE EM TELA CHEIA** (cores reais, zoom lento) — "não quero no quadradinho pequeno".
+- Por cima/entre elas: ícone 3D branco como selo, card de vidro de aviso (data + regra), contador branco grande, receita/documento, mapa em linha, ano rolando, fileira de ícones com X, balão de pergunta, card final.
+- Legenda `tema: 'mono'` (branca, destaque em negrito). Música de fundo baixa. Sem efeitos sonoros.
+- Rejeitados: só imagem o tempo todo ("cara de telejornal"); animações finas/tarjas/linha do tempo ("cara de jornal/IA"); foto pequena em moldura.
+- Exemplo: `src/videos/taliba-documentario-shorts.tsx`. Render: `--horizontal --mono --musica _som/musica/lightless-dawn.ogg`.
+
+## (histórico) Vídeo LONGO só com imagem
 Depois de ver as animações ("cara de jornal"), o dono escolheu: **longo na horizontal, mas só foto/vídeo em tela cheia (cores reais) + legenda branca + música de fundo.**
 Sem tarja, mapa, linha do tempo, número animado, frase grande, capítulo ou efeito sonoro. Só zoom/deslize lento na imagem.
 

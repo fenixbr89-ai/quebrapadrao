@@ -126,6 +126,43 @@ export const glifos = {
       <path d="M56 86 H90" {...traco(cor, 6)} />
     </>
   )) as G,
+  balanca: (({ cor }) => (
+    <>
+      <path d="M50 12 V86 M30 88 H70 M18 26 H82" {...traco(cor, 6)} />
+      <path d="M18 26 L6 56 H30 Z M82 26 L70 56 H94 Z" fill="none" stroke={cor} strokeWidth={5} strokeLinejoin="round" />
+      <path d="M4 56 a14 10 0 0 0 28 0 Z M68 56 a14 10 0 0 0 28 0 Z" fill={cor} />
+    </>
+  )) as G,
+  aviao: (({ cor }) => <path d="M50 6 C55 6 56 14 56 22 V40 L90 60 V68 L56 58 V78 L66 86 V92 L50 87 L34 92 V86 L44 78 V58 L10 68 V60 L44 40 V22 C44 14 45 6 50 6 Z" fill={cor} />) as G,
+  janela: (({ cor }) => (
+    <>
+      <rect x={16} y={12} width={68} height={76} rx={4} {...traco(cor, 7)} />
+      <path d="M50 12 V88 M16 50 H84" {...traco(cor, 6)} />
+    </>
+  )) as G,
+  tesoura: (({ cor }) => (
+    <>
+      <circle cx={28} cy={74} r={12} {...traco(cor, 7)} />
+      <circle cx={72} cy={74} r={12} {...traco(cor, 7)} />
+      <path d="M36 64 L74 12 M64 64 L26 12" {...traco(cor, 7)} />
+    </>
+  )) as G,
+  terremoto: (({ cor }) => <path d="M4 56 H22 L30 30 L42 82 L54 18 L64 70 L72 46 H96" {...traco(cor, 7)} />) as G,
+  carro: (({ cor }) => (
+    <>
+      <path d="M12 60 L20 36 C22 30 26 28 32 28 H68 C74 28 78 30 80 36 L88 60 V76 H12 Z" fill={cor} />
+      <rect x={26} y={36} width={48} height={16} rx={3} fill="var(--fundo-glifo, #eee)" />
+      <circle cx={30} cy={78} r={9} fill={cor} />
+      <circle cx={70} cy={78} r={9} fill={cor} />
+    </>
+  )) as G,
+  casa: (({ cor }) => (
+    <>
+      <path d="M10 48 L50 14 L90 48" {...traco(cor, 8)} />
+      <path d="M22 42 V86 H78 V42" fill={cor} />
+      <rect x={42} y={60} width={16} height={26} fill="var(--fundo-glifo, #eee)" />
+    </>
+  )) as G,
 } satisfies Record<string, G>;
 
 export type NomeGlifo = keyof typeof glifos;

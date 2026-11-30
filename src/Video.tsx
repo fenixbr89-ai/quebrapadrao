@@ -15,7 +15,7 @@ export type VideoProps = {
   /** 'horizontal' = 1920×1080 (YouTube); padrão vertical 1080×1920 (Reels). */
   formato?: 'vertical' | 'horizontal';
   /** estilo da legenda */
-  tema?: 'padrao' | 'minimal';
+  tema?: 'padrao' | 'minimal' | 'mono';
   /** música de fundo (relativa a videos/), tocada baixinho por baixo da voz */
   musica?: string | null;
   /** volume da música (0–1). Padrão 0.18 (~16 dB abaixo da voz) */

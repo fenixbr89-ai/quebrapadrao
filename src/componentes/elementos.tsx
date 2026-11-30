@@ -230,7 +230,7 @@ export const Contador: React.FC<{
         fontSize: tamanho,
         color: cor,
         letterSpacing: -6,
-        textShadow: `0 0 60px ${cor === VERMELHO ? 'rgba(229,57,53,0.45)' : 'rgba(255,255,255,0.25)'}`,
+        textShadow: `0 0 60px ${cor === VERMELHO ? 'rgba(229,57,53,0.45)' : 'rgba(0,0,0,0.5)'}`,
         fontVariantNumeric: 'tabular-nums',
         whiteSpace: 'nowrap',
       }}
@@ -249,7 +249,8 @@ export const GradePessoas: React.FC<{
   fim: number;
   glifo?: NomeGlifo;
   tamanho?: number;
-}> = ({ colunas, linhas, vermelhas, inicio, fim, glifo = 'mulher', tamanho = 70 }) => {
+  corAcesa?: string;
+}> = ({ colunas, linhas, vermelhas, inicio, fim, glifo = 'mulher', tamanho = 70, corAcesa = VERMELHO }) => {
   const frame = useCurrentFrame();
   const total = colunas * linhas;
   const acesas = interpolate(frame, [inicio, fim], [0, vermelhas], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
@@ -258,8 +259,8 @@ export const GradePessoas: React.FC<{
       {Array.from({ length: total }).map((_, i) => {
         const on = i < acesas;
         return (
-          <div key={i} style={{ transform: `scale(${on ? 1.05 : 1})`, filter: on ? 'drop-shadow(0 0 10px rgba(229,57,53,0.6))' : undefined }}>
-            <Glifo nome={glifo} tamanho={tamanho} cor={on ? VERMELHO : '#3c3c3c'} fundo={on ? '#000' : '#111'} />
+          <div key={i} style={{ transform: `scale(${on ? 1.05 : 1})` }}>
+            <Glifo nome={glifo} tamanho={tamanho} cor={on ? corAcesa : '#3c3c3c'} fundo={on ? '#000' : '#111'} />
           </div>
         );
       })}

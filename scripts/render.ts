@@ -20,7 +20,7 @@ if (audioRel && !fs.existsSync(path.join(dir, audioRel))) throw new Error(`Áudi
 const audio = audioRel ? `${slug}/${audioRel}` : null;
 const final = Boolean(timing && audio);
 const formato = args.includes('--horizontal') ? 'horizontal' : 'vertical';
-const tema = args.includes('--minimal') ? 'minimal' : 'padrao';
+const tema = args.includes('--minimal') ? 'minimal' : args.includes('--mono') ? 'mono' : 'padrao';
 const im = args.indexOf('--musica');
 const musica = im >= 0 ? args[im + 1] : null;
 if (musica && !fs.existsSync(path.resolve('videos', musica))) throw new Error(`Música não encontrada: videos/${musica}`);

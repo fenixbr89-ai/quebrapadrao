@@ -20,7 +20,9 @@ export const Documento: React.FC<{
   linhas?: string[];
   /** foto (relativa a videos/) no lugar do ícone */
   foto?: string;
-}> = ({ titulo, rotulo, nome, apagarEm, riscarEm, novoNome, digitarEm = 0, icone = 'mulher', claro, linhas = [], foto }) => {
+  /** cor do risco e do nome novo (padrão vermelho) */
+  destaque?: string;
+}> = ({ titulo, rotulo, nome, apagarEm, riscarEm, novoNome, digitarEm = 0, icone = 'mulher', claro, linhas = [], foto, destaque = VERMELHO }) => {
   const frame = useCurrentFrame();
   const apagado = apagarEm === undefined ? 0 : interpolate(frame, [apagarEm, apagarEm + 20], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const risco = riscarEm === undefined ? 0 : interpolate(frame, [riscarEm, riscarEm + 12], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
@@ -87,12 +89,12 @@ export const Documento: React.FC<{
                   height: 9,
                   borderRadius: 5,
                   width: `${risco * 106}%`,
-                  background: VERMELHO,
+                  background: destaque,
                 }}
               />
             </span>
             {novoNome ? (
-              <span style={{ position: 'absolute', left: 0, top: 0, fontSize: 66, fontWeight: 900, color: VERMELHO, whiteSpace: 'nowrap' }}>
+              <span style={{ position: 'absolute', left: 0, top: 0, fontSize: 66, fontWeight: 900, color: destaque, whiteSpace: 'nowrap' }}>
                 {novoNome.slice(0, letras)}
               </span>
             ) : null}
