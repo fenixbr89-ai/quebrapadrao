@@ -5,4 +5,4 @@
 - [x] Aprovação do dono
 - [x] Narração gravada (`audio/`)
 - [x] Animação sincronizada (timing.json)
-- [ ] final.mp4 + post.md
+- [x] final.mp4 + post.md (MP4 entregue pelo chat; fora do git)
