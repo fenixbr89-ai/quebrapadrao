@@ -9,7 +9,7 @@
 | 3 | Não funciona, ==né?== | ícone x (vermelho) |
 | 4 | Toda vez que você se mexe, o cérebro faz uma **previsão.** | circular |
 | 5 | Ele calcula exatamente o que você vai **sentir.** | gráfico previsao |
-| 6 | Quem faz isso é o **cerebelo,** na parte de trás da cabeça. | foto cerebelo.jpg + gráfico cerebelo |
+| 6 | Quem faz isso é o **cerebelo,** na parte de trás da cabeça. | foto cerebelo.jpg |
 | 7 | Quando o toque é igual ao previsto, o cérebro ==abaixa o volume.== | ícone volume-1 + ícone arrow-down (vermelho) |
 | 8 | Por isso você não sente a própria roupa o dia todo. | ícone shirt |
 | 9 | A cócega precisa de **surpresa.** | foto pena.jpg + ícone zap (vermelho) |

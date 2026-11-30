@@ -8,7 +8,7 @@
 | 2 | Ele foi descoberto ==por acidente,== em **1945.** | numero |
 | 3 | Um engenheiro trabalhava perto de um aparelho de **radar.** | foto magnetron.jpg |
 | 4 | E percebeu que o **chocolate** no bolso dele tinha ==derretido.== | ícone candy + ícone flame (vermelho) |
-| 5 | O primeiro forno tinha quase **2 metros** e pesava **340 quilos.** | foto radarange.jpg + gráfico geladeira |
+| 5 | O primeiro forno tinha quase **2 metros** e pesava **340 quilos.** | gráfico geladeira |
 | 6 | Custava milhares de dólares e ficava só em restaurantes e navios. | ícone banknote + ícone ship |
 | 7 | O micro-ondas de casa só ficou popular nos anos **70.** | numero |
 | 8 | Ele emite ondas que fazem a **água** da comida vibrar. | gráfico ondas |

@@ -18,8 +18,8 @@
 | 12 | A cidade ficou enterrada sob uns **6 metros** de cinzas. | gráfico camadasCinza |
 | 13 | A cidade vizinha, **Herculano,** também foi destruída. | ícone landmark + ícone x (vermelho) |
 | 14 | E foi esquecida por mais de **1.600 anos.** | foto escavacao.jpg + linhaTempo |
-| 15 | Com o tempo, os corpos sumiram e deixaram ==buracos== nas cinzas. | gráfico molde |
-| 16 | Os arqueólogos encheram esses buracos com **gesso.** | gráfico molde |
+| 15 | Com o tempo, os corpos sumiram e deixaram ==buracos== nas cinzas. | foto escavacao.jpg |
+| 16 | Os arqueólogos encheram esses buracos com **gesso.** | foto moldes.jpg |
 | 17 | E reapareceram as **posições exatas** dos últimos segundos. | foto moldes.jpg |
 | 18 | Até **pães** carbonizados foram achados dentro dos fornos. | ícone croissant |
 | 19 | Hoje, Pompeia recebe **milhões** de visitantes por ano. | foto ruinas.jpg |

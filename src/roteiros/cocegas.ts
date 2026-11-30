@@ -15,7 +15,7 @@ export const cocegas: Roteiro = {
 		{texto: 'Não funciona, ==né?==', visual: [icV('x', {y: 720, s: 300})]},
 		{texto: 'Toda vez que você se mexe, o cérebro faz uma **previsão.**', visual: [{t: 'circular', txt: ' PREVISÃO • PREVISÃO • PREVISÃO • PREVISÃO •', g: 'brain', x: 540, y: 720, s: 640}]},
 		{texto: 'Ele calcula exatamente o que você vai **sentir.**', visual: [des('previsao', {y: 720, p: 0.5})]},
-		{texto: 'Quem faz isso é o **cerebelo,** na parte de trás da cabeça.', visual: [F('cerebelo', {y: 560, w: 640, h: 440, pb: true, alt: 'brain'}), des('cerebelo', {y: 1000, w: 460, h: 460})]},
+		{texto: 'Quem faz isso é o **cerebelo,** na parte de trás da cabeça.', visual: [F('cerebelo', {y: 680, w: 820, h: 560, alt: 'brain'})]},
 		{texto: 'Quando o toque é igual ao previsto, o cérebro ==abaixa o volume.==', visual: [sat('volume-x'), ic('volume-1', {x: 420, y: 720, s: 260}), icV('arrow-down', {x: 690, y: 820, s: 170, atraso: 0.2})]},
 		{texto: 'Por isso você não sente a própria roupa o dia todo.', visual: [sat('shirt'), ic('shirt', {y: 720, s: 300})]},
 		{texto: 'A cócega precisa de **surpresa.**', visual: [F('pena', {y: 680, alt: 'zap'}), icV('zap', {x: 860, y: 950, s: 150, atraso: 0.2})]},

@@ -6,6 +6,7 @@ import {Icone3D} from './componentes/Icone3D';
 import {Anel, Aneis, Balao, Barras, CardSeguir, CardVidro, Escala, Foto, Grade, LinhaTempo, Medidor, Numero, Raios, Texto, TextoCircular} from './componentes/Graficos';
 import {DESENHOS} from './componentes/Desenhos';
 import './componentes/Desenhos2';
+import './componentes/Desenhos3';
 
 const POS_SAT = [
 	{x: 130, y: 300, s: 110, blur: 7},

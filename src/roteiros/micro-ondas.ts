@@ -14,7 +14,7 @@ export const microOndas: Roteiro = {
 		{texto: 'Ele foi descoberto ==por acidente,== em **1945.**', visual: [sat('lightbulb'), num('1945', {y: 720, s: 230})]},
 		{texto: 'Um engenheiro trabalhava perto de um aparelho de **radar.**', visual: [sat('radar'), F('magnetron', {y: 680, alt: 'radar'})]},
 		{texto: 'E percebeu que o **chocolate** no bolso dele tinha ==derretido.==', visual: [sat('candy'), ic('candy', {y: 700, s: 300}), icV('flame', {x: 760, y: 880, s: 150, atraso: 0.2})]},
-		{texto: 'O primeiro forno tinha quase **2 metros** e pesava **340 quilos.**', visual: [F('radarange', {x: 380, y: 680, w: 440, h: 640, pb: true, alt: 'microwave'}), des('geladeira', {x: 760, y: 700, w: 420, h: 420})]},
+		{texto: 'O primeiro forno tinha quase **2 metros** e pesava **340 quilos.**', visual: [des('geladeira', {y: 700, w: 900, h: 900})]},
 		{texto: 'Custava milhares de dólares e ficava só em restaurantes e navios.', visual: [ic('banknote', {x: 400, y: 720, s: 260}), ic('ship', {x: 690, y: 820, s: 180, atraso: 0.2})]},
 		{texto: 'O micro-ondas de casa só ficou popular nos anos **70.**', visual: [sat('house'), num('anos 70', {y: 720, s: 200})]},
 		{texto: 'Ele emite ondas que fazem a **água** da comida vibrar.', visual: [des('ondas', {y: 720})]},
