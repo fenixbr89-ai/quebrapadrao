@@ -1,0 +1,1290 @@
+{
+ "duracaoAudio": 83.12,
+ "divergencia": 0.009,
+ "palavras": [
+  {
+   "palavra": "A",
+   "cena": 0,
+   "inicio": 0.19,
+   "fim": 0.19
+  },
+  {
+   "palavra": "Torre",
+   "cena": 0,
+   "inicio": 0.434,
+   "fim": 0.866
+  },
+  {
+   "palavra": "Eiffel",
+   "cena": 0,
+   "inicio": 0.96,
+   "fim": 1.36
+  },
+  {
+   "palavra": "foi",
+   "cena": 0,
+   "inicio": 1.433,
+   "fim": 1.567
+  },
+  {
+   "palavra": "feita",
+   "cena": 0,
+   "inicio": 1.65,
+   "fim": 2.05
+  },
+  {
+   "palavra": "para",
+   "cena": 0,
+   "inicio": 2.123,
+   "fim": 2.257
+  },
+  {
+   "palavra": "ser",
+   "cena": 0,
+   "inicio": 2.333,
+   "fim": 2.547
+  },
+  {
+   "palavra": "desmontada.",
+   "cena": 0,
+   "inicio": 2.652,
+   "fim": 3.588
+  },
+  {
+   "palavra": "Ela",
+   "cena": 1,
+   "inicio": 4.5,
+   "fim": 4.74
+  },
+  {
+   "palavra": "foi",
+   "cena": 1,
+   "inicio": 4.83,
+   "fim": 4.95
+  },
+  {
+   "palavra": "construída",
+   "cena": 1,
+   "inicio": 5.008,
+   "fim": 5.512
+  },
+  {
+   "palavra": "para",
+   "cena": 1,
+   "inicio": 5.567,
+   "fim": 5.732
+  },
+  {
+   "palavra": "a",
+   "cena": 1,
+   "inicio": 5.84,
+   "fim": 5.84
+  },
+  {
+   "palavra": "feira",
+   "cena": 1,
+   "inicio": 5.938,
+   "fim": 6.082
+  },
+  {
+   "palavra": "mundial",
+   "cena": 1,
+   "inicio": 6.129,
+   "fim": 6.471
+  },
+  {
+   "palavra": "de",
+   "cena": 1,
+   "inicio": 6.56,
+   "fim": 6.68
+  },
+  {
+   "palavra": "1889,",
+   "cena": 1,
+   "inicio": 6.88,
+   "fim": 7.72
+  },
+  {
+   "palavra": "em",
+   "cena": 1,
+   "inicio": 8.01,
+   "fim": 8.31
+  },
+  {
+   "palavra": "Paris.",
+   "cena": 1,
+   "inicio": 8.486,
+   "fim": 8.694
+  },
+  {
+   "palavra": "A",
+   "cena": 2,
+   "inicio": 9.62,
+   "fim": 9.62
+  },
+  {
+   "palavra": "obra",
+   "cena": 2,
+   "inicio": 9.727,
+   "fim": 9.893
+  },
+  {
+   "palavra": "levou",
+   "cena": 2,
+   "inicio": 9.952,
+   "fim": 10.208
+  },
+  {
+   "palavra": "só",
+   "cena": 2,
+   "inicio": 10.29,
+   "fim": 10.29
+  },
+  {
+   "palavra": "dois",
+   "cena": 2,
+   "inicio": 10.406,
+   "fim": 10.616
+  },
+  {
+   "palavra": "anos",
+   "cena": 2,
+   "inicio": 10.755,
+   "fim": 10.965
+  },
+  {
+   "palavra": "e",
+   "cena": 2,
+   "inicio": 11.28,
+   "fim": 11.28
+  },
+  {
+   "palavra": "usou",
+   "cena": 2,
+   "inicio": 11.598,
+   "fim": 11.822
+  },
+  {
+   "palavra": "18",
+   "cena": 2,
+   "inicio": 11.955,
+   "fim": 12.145
+  },
+  {
+   "palavra": "mil",
+   "cena": 2,
+   "inicio": 12.313,
+   "fim": 12.607
+  },
+  {
+   "palavra": "peças",
+   "cena": 2,
+   "inicio": 12.722,
+   "fim": 13.058
+  },
+  {
+   "palavra": "de",
+   "cena": 2,
+   "inicio": 13.145,
+   "fim": 13.235
+  },
+  {
+   "palavra": "ferro.",
+   "cena": 2,
+   "inicio": 13.312,
+   "fim": 13.568
+  },
+  {
+   "palavra": "Trabalharam",
+   "cena": 3,
+   "inicio": 14.229,
+   "fim": 14.811
+  },
+  {
+   "palavra": "uns",
+   "cena": 3,
+   "inicio": 14.873,
+   "fim": 15.007
+  },
+  {
+   "palavra": "300",
+   "cena": 3,
+   "inicio": 15.1,
+   "fim": 15.34
+  },
+  {
+   "palavra": "operários,",
+   "cena": 3,
+   "inicio": 15.44,
+   "fim": 16.08
+  },
+  {
+   "palavra": "e",
+   "cena": 3,
+   "inicio": 16.36,
+   "fim": 16.36
+  },
+  {
+   "palavra": "só",
+   "cena": 3,
+   "inicio": 16.625,
+   "fim": 16.675
+  },
+  {
+   "palavra": "um",
+   "cena": 3,
+   "inicio": 16.745,
+   "fim": 16.835
+  },
+  {
+   "palavra": "morreu",
+   "cena": 3,
+   "inicio": 16.905,
+   "fim": 17.155
+  },
+  {
+   "palavra": "na",
+   "cena": 3,
+   "inicio": 17.215,
+   "fim": 17.285
+  },
+  {
+   "palavra": "obra.",
+   "cena": 3,
+   "inicio": 17.348,
+   "fim": 17.512
+  },
+  {
+   "palavra": "Ela",
+   "cena": 4,
+   "inicio": 18.483,
+   "fim": 18.657
+  },
+  {
+   "palavra": "é",
+   "cena": 4,
+   "inicio": 18.75,
+   "fim": 18.75
+  },
+  {
+   "palavra": "pintada",
+   "cena": 4,
+   "inicio": 18.833,
+   "fim": 19.227
+  },
+  {
+   "palavra": "a",
+   "cena": 4,
+   "inicio": 19.33,
+   "fim": 19.33
+  },
+  {
+   "palavra": "cada",
+   "cena": 4,
+   "inicio": 19.422,
+   "fim": 19.557
+  },
+  {
+   "palavra": "7",
+   "cena": 4,
+   "inicio": 19.79,
+   "fim": 19.79
+  },
+  {
+   "palavra": "anos,",
+   "cena": 4,
+   "inicio": 20.04,
+   "fim": 20.28
+  },
+  {
+   "palavra": "com",
+   "cena": 4,
+   "inicio": 20.613,
+   "fim": 20.747
+  },
+  {
+   "palavra": "60",
+   "cena": 4,
+   "inicio": 20.885,
+   "fim": 21.095
+  },
+  {
+   "palavra": "toneladas",
+   "cena": 4,
+   "inicio": 21.238,
+   "fim": 21.842
+  },
+  {
+   "palavra": "de",
+   "cena": 4,
+   "inicio": 21.925,
+   "fim": 22.015
+  },
+  {
+   "palavra": "tinta.",
+   "cena": 4,
+   "inicio": 22.084,
+   "fim": 22.276
+  },
+  {
+   "palavra": "Com",
+   "cena": 5,
+   "inicio": 23.187,
+   "fim": 23.373
+  },
+  {
+   "palavra": "300",
+   "cena": 5,
+   "inicio": 23.48,
+   "fim": 23.72
+  },
+  {
+   "palavra": "metros,",
+   "cena": 5,
+   "inicio": 23.83,
+   "fim": 24.33
+  },
+  {
+   "palavra": "virou",
+   "cena": 5,
+   "inicio": 24.692,
+   "fim": 24.948
+  },
+  {
+   "palavra": "a",
+   "cena": 5,
+   "inicio": 25.02,
+   "fim": 25.02
+  },
+  {
+   "palavra": "construção",
+   "cena": 5,
+   "inicio": 25.083,
+   "fim": 25.497
+  },
+  {
+   "palavra": "mais",
+   "cena": 5,
+   "inicio": 25.55,
+   "fim": 25.73
+  },
+  {
+   "palavra": "alta",
+   "cena": 5,
+   "inicio": 25.808,
+   "fim": 26.093
+  },
+  {
+   "palavra": "do",
+   "cena": 5,
+   "inicio": 26.19,
+   "fim": 26.29
+  },
+  {
+   "palavra": "mundo.",
+   "cena": 5,
+   "inicio": 26.362,
+   "fim": 26.538
+  },
+  {
+   "palavra": "E",
+   "cena": 6,
+   "inicio": 26.9,
+   "fim": 26.9
+  },
+  {
+   "palavra": "foi",
+   "cena": 6,
+   "inicio": 27.27,
+   "fim": 27.39
+  },
+  {
+   "palavra": "a",
+   "cena": 6,
+   "inicio": 27.48,
+   "fim": 27.48
+  },
+  {
+   "palavra": "mais",
+   "cena": 6,
+   "inicio": 27.56,
+   "fim": 27.68
+  },
+  {
+   "palavra": "alta",
+   "cena": 6,
+   "inicio": 27.727,
+   "fim": 27.893
+  },
+  {
+   "palavra": "do",
+   "cena": 6,
+   "inicio": 27.965,
+   "fim": 28.055
+  },
+  {
+   "palavra": "mundo",
+   "cena": 6,
+   "inicio": 28.122,
+   "fim": 28.298
+  },
+  {
+   "palavra": "por",
+   "cena": 6,
+   "inicio": 28.357,
+   "fim": 28.503
+  },
+  {
+   "palavra": "41",
+   "cena": 6,
+   "inicio": 28.695,
+   "fim": 29.005
+  },
+  {
+   "palavra": "anos.",
+   "cena": 6,
+   "inicio": 29.215,
+   "fim": 29.545
+  },
+  {
+   "palavra": "Mas",
+   "cena": 7,
+   "inicio": 30.397,
+   "fim": 30.623
+  },
+  {
+   "palavra": "muita",
+   "cena": 7,
+   "inicio": 30.708,
+   "fim": 30.932
+  },
+  {
+   "palavra": "gente",
+   "cena": 7,
+   "inicio": 30.994,
+   "fim": 31.266
+  },
+  {
+   "palavra": "odiava",
+   "cena": 7,
+   "inicio": 31.362,
+   "fim": 31.978
+  },
+  {
+   "palavra": "a",
+   "cena": 7,
+   "inicio": 32.13,
+   "fim": 32.13
+  },
+  {
+   "palavra": "torre.",
+   "cena": 7,
+   "inicio": 32.246,
+   "fim": 32.454
+  },
+  {
+   "palavra": "Artistas",
+   "cena": 8,
+   "inicio": 33.03,
+   "fim": 33.45
+  },
+  {
+   "palavra": "famosos",
+   "cena": 8,
+   "inicio": 33.527,
+   "fim": 34.093
+  },
+  {
+   "palavra": "assinaram",
+   "cena": 8,
+   "inicio": 34.173,
+   "fim": 34.707
+  },
+  {
+   "palavra": "um",
+   "cena": 8,
+   "inicio": 34.77,
+   "fim": 34.83
+  },
+  {
+   "palavra": "protesto",
+   "cena": 8,
+   "inicio": 34.895,
+   "fim": 35.385
+  },
+  {
+   "palavra": "contra",
+   "cena": 8,
+   "inicio": 35.44,
+   "fim": 35.64
+  },
+  {
+   "palavra": "ela.",
+   "cena": 8,
+   "inicio": 35.703,
+   "fim": 35.877
+  },
+  {
+   "palavra": "E",
+   "cena": 9,
+   "inicio": 36.53,
+   "fim": 36.53
+  },
+  {
+   "palavra": "a",
+   "cena": 9,
+   "inicio": 36.66,
+   "fim": 36.66
+  },
+  {
+   "palavra": "licença",
+   "cena": 9,
+   "inicio": 36.73,
+   "fim": 37.09
+  },
+  {
+   "palavra": "dela",
+   "cena": 9,
+   "inicio": 37.157,
+   "fim": 37.383
+  },
+  {
+   "palavra": "valia",
+   "cena": 9,
+   "inicio": 37.47,
+   "fim": 37.87
+  },
+  {
+   "palavra": "só",
+   "cena": 9,
+   "inicio": 37.97,
+   "fim": 38.07
+  },
+  {
+   "palavra": "20",
+   "cena": 9,
+   "inicio": 38.195,
+   "fim": 38.345
+  },
+  {
+   "palavra": "anos.",
+   "cena": 9,
+   "inicio": 38.462,
+   "fim": 38.718
+  },
+  {
+   "palavra": "Em",
+   "cena": 10,
+   "inicio": 39.555,
+   "fim": 39.665
+  },
+  {
+   "palavra": "1909,",
+   "cena": 10,
+   "inicio": 39.832,
+   "fim": 40.508
+  },
+  {
+   "palavra": "ela",
+   "cena": 10,
+   "inicio": 41.08,
+   "fim": 41.24
+  },
+  {
+   "palavra": "deveria",
+   "cena": 10,
+   "inicio": 41.313,
+   "fim": 41.707
+  },
+  {
+   "palavra": "ser",
+   "cena": 10,
+   "inicio": 41.78,
+   "fim": 41.94
+  },
+  {
+   "palavra": "demolida.",
+   "cena": 10,
+   "inicio": 42.015,
+   "fim": 42.505
+  },
+  {
+   "palavra": "Então",
+   "cena": 11,
+   "inicio": 43.198,
+   "fim": 43.502
+  },
+  {
+   "palavra": "o",
+   "cena": 11,
+   "inicio": 43.81,
+   "fim": 43.81
+  },
+  {
+   "palavra": "Eiffel",
+   "cena": 11,
+   "inicio": 43.848,
+   "fim": 44.132
+  },
+  {
+   "palavra": "teve",
+   "cena": 11,
+   "inicio": 44.19,
+   "fim": 44.37
+  },
+  {
+   "palavra": "uma",
+   "cena": 11,
+   "inicio": 44.43,
+   "fim": 44.55
+  },
+  {
+   "palavra": "ideia:",
+   "cena": 11,
+   "inicio": 44.608,
+   "fim": 44.832
+  },
+  {
+   "palavra": "transformar",
+   "cena": 11,
+   "inicio": 45.445,
+   "fim": 45.955
+  },
+  {
+   "palavra": "a",
+   "cena": 11,
+   "inicio": 46.05,
+   "fim": 46.05
+  },
+  {
+   "palavra": "torre",
+   "cena": 11,
+   "inicio": 46.152,
+   "fim": 46.408
+  },
+  {
+   "palavra": "em",
+   "cena": 11,
+   "inicio": 46.51,
+   "fim": 46.65
+  },
+  {
+   "palavra": "ciência.",
+   "cena": 11,
+   "inicio": 46.757,
+   "fim": 47.203
+  },
+  {
+   "palavra": "Ele",
+   "cena": 12,
+   "inicio": 47.977,
+   "fim": 48.123
+  },
+  {
+   "palavra": "pagou",
+   "cena": 12,
+   "inicio": 48.19,
+   "fim": 48.43
+  },
+  {
+   "palavra": "uma",
+   "cena": 12,
+   "inicio": 48.48,
+   "fim": 48.56
+  },
+  {
+   "palavra": "antena",
+   "cena": 12,
+   "inicio": 48.618,
+   "fim": 49.002
+  },
+  {
+   "palavra": "de",
+   "cena": 12,
+   "inicio": 49.07,
+   "fim": 49.13
+  },
+  {
+   "palavra": "rádio",
+   "cena": 12,
+   "inicio": 49.194,
+   "fim": 49.466
+  },
+  {
+   "palavra": "no",
+   "cena": 12,
+   "inicio": 49.535,
+   "fim": 49.605
+  },
+  {
+   "palavra": "topo.",
+   "cena": 12,
+   "inicio": 49.722,
+   "fim": 50.218
+  },
+  {
+   "palavra": "E",
+   "cena": 13,
+   "inicio": 50.55,
+   "fim": 50.55
+  },
+  {
+   "palavra": "a",
+   "cena": 13,
+   "inicio": 50.69,
+   "fim": 50.69
+  },
+  {
+   "palavra": "torre",
+   "cena": 13,
+   "inicio": 50.766,
+   "fim": 50.974
+  },
+  {
+   "palavra": "virou",
+   "cena": 13,
+   "inicio": 51.028,
+   "fim": 51.252
+  },
+  {
+   "palavra": "uma",
+   "cena": 13,
+   "inicio": 51.3,
+   "fim": 51.38
+  },
+  {
+   "palavra": "antena",
+   "cena": 13,
+   "inicio": 51.428,
+   "fim": 51.712
+  },
+  {
+   "palavra": "militar",
+   "cena": 13,
+   "inicio": 51.773,
+   "fim": 52.167
+  },
+  {
+   "palavra": "valiosa",
+   "cena": 13,
+   "inicio": 52.426,
+   "fim": 52.734
+  },
+  {
+   "palavra": "para",
+   "cena": 13,
+   "inicio": 52.797,
+   "fim": 53.023
+  },
+  {
+   "palavra": "a",
+   "cena": 13,
+   "inicio": 53.09,
+   "fim": 53.09
+  },
+  {
+   "palavra": "França.",
+   "cena": 13,
+   "inicio": 53.147,
+   "fim": 53.413
+  },
+  {
+   "palavra": "O",
+   "cena": 14,
+   "inicio": 54.09,
+   "fim": 54.09
+  },
+  {
+   "palavra": "Exército",
+   "cena": 14,
+   "inicio": 54.244,
+   "fim": 54.576
+  },
+  {
+   "palavra": "não",
+   "cena": 14,
+   "inicio": 54.63,
+   "fim": 54.75
+  },
+  {
+   "palavra": "podia",
+   "cena": 14,
+   "inicio": 54.808,
+   "fim": 55.032
+  },
+  {
+   "palavra": "perder",
+   "cena": 14,
+   "inicio": 55.078,
+   "fim": 55.262
+  },
+  {
+   "palavra": "aquilo.",
+   "cena": 14,
+   "inicio": 55.305,
+   "fim": 55.555
+  },
+  {
+   "palavra": "A",
+   "cena": 15,
+   "inicio": 55.99,
+   "fim": 55.99
+  },
+  {
+   "palavra": "licença",
+   "cena": 15,
+   "inicio": 56.427,
+   "fim": 56.753
+  },
+  {
+   "palavra": "foi",
+   "cena": 15,
+   "inicio": 56.83,
+   "fim": 57.03
+  },
+  {
+   "palavra": "renovada",
+   "cena": 15,
+   "inicio": 57.114,
+   "fim": 57.586
+  },
+  {
+   "palavra": "por",
+   "cena": 15,
+   "inicio": 57.66,
+   "fim": 57.82
+  },
+  {
+   "palavra": "mais",
+   "cena": 15,
+   "inicio": 57.88,
+   "fim": 58
+  },
+  {
+   "palavra": "70",
+   "cena": 15,
+   "inicio": 58.155,
+   "fim": 58.425
+  },
+  {
+   "palavra": "anos.",
+   "cena": 15,
+   "inicio": 58.613,
+   "fim": 58.927
+  },
+  {
+   "palavra": "Na",
+   "cena": 16,
+   "inicio": 59.825,
+   "fim": 59.955
+  },
+  {
+   "palavra": "Primeira",
+   "cena": 16,
+   "inicio": 60.041,
+   "fim": 60.339
+  },
+  {
+   "palavra": "Guerra,",
+   "cena": 16,
+   "inicio": 60.378,
+   "fim": 60.562
+  },
+  {
+   "palavra": "a",
+   "cena": 16,
+   "inicio": 61.04,
+   "fim": 61.04
+  },
+  {
+   "palavra": "antena",
+   "cena": 16,
+   "inicio": 61.092,
+   "fim": 61.408
+  },
+  {
+   "palavra": "dela",
+   "cena": 16,
+   "inicio": 61.465,
+   "fim": 61.615
+  },
+  {
+   "palavra": "interceptou",
+   "cena": 16,
+   "inicio": 61.668,
+   "fim": 62.232
+  },
+  {
+   "palavra": "mensagens",
+   "cena": 16,
+   "inicio": 62.289,
+   "fim": 62.751
+  },
+  {
+   "palavra": "dos",
+   "cena": 16,
+   "inicio": 62.817,
+   "fim": 62.963
+  },
+  {
+   "palavra": "inimigos.",
+   "cena": 16,
+   "inicio": 63.029,
+   "fim": 63.431
+  },
+  {
+   "palavra": "E",
+   "cena": 17,
+   "inicio": 64.25,
+   "fim": 64.25
+  },
+  {
+   "palavra": "no",
+   "cena": 17,
+   "inicio": 64.445,
+   "fim": 64.495
+  },
+  {
+   "palavra": "calor,",
+   "cena": 17,
+   "inicio": 64.554,
+   "fim": 64.826
+  },
+  {
+   "palavra": "o",
+   "cena": 17,
+   "inicio": 65.27,
+   "fim": 65.27
+  },
+  {
+   "palavra": "ferro",
+   "cena": 17,
+   "inicio": 65.33,
+   "fim": 65.57
+  },
+  {
+   "palavra": "dilata:",
+   "cena": 17,
+   "inicio": 65.64,
+   "fim": 65.96
+  },
+  {
+   "palavra": "ela",
+   "cena": 17,
+   "inicio": 66.04,
+   "fim": 66.04
+  },
+  {
+   "palavra": "fica",
+   "cena": 17,
+   "inicio": 66.16,
+   "fim": 66.64
+  },
+  {
+   "palavra": "até",
+   "cena": 17,
+   "inicio": 66.763,
+   "fim": 66.937
+  },
+  {
+   "palavra": "15",
+   "cena": 17,
+   "inicio": 67.065,
+   "fim": 67.235
+  },
+  {
+   "palavra": "centímetros",
+   "cena": 17,
+   "inicio": 67.345,
+   "fim": 67.855
+  },
+  {
+   "palavra": "mais",
+   "cena": 17,
+   "inicio": 67.91,
+   "fim": 68.09
+  },
+  {
+   "palavra": "alta.",
+   "cena": 17,
+   "inicio": 68.155,
+   "fim": 68.365
+  },
+  {
+   "palavra": "Hoje,",
+   "cena": 18,
+   "inicio": 69.317,
+   "fim": 69.543
+  },
+  {
+   "palavra": "ela",
+   "cena": 18,
+   "inicio": 69.72,
+   "fim": 69.88
+  },
+  {
+   "palavra": "recebe",
+   "cena": 18,
+   "inicio": 69.952,
+   "fim": 70.268
+  },
+  {
+   "palavra": "cerca",
+   "cena": 18,
+   "inicio": 70.32,
+   "fim": 70.48
+  },
+  {
+   "palavra": "de",
+   "cena": 18,
+   "inicio": 70.56,
+   "fim": 70.68
+  },
+  {
+   "palavra": "6",
+   "cena": 18,
+   "inicio": 70.89,
+   "fim": 70.89
+  },
+  {
+   "palavra": "milhões",
+   "cena": 18,
+   "inicio": 71.074,
+   "fim": 71.486
+  },
+  {
+   "palavra": "de",
+   "cena": 18,
+   "inicio": 71.585,
+   "fim": 71.715
+  },
+  {
+   "palavra": "visitantes",
+   "cena": 18,
+   "inicio": 71.802,
+   "fim": 72.198
+  },
+  {
+   "palavra": "por",
+   "cena": 18,
+   "inicio": 72.27,
+   "fim": 72.47
+  },
+  {
+   "palavra": "ano.",
+   "cena": 18,
+   "inicio": 72.553,
+   "fim": 72.687
+  },
+  {
+   "palavra": "O",
+   "cena": 19,
+   "inicio": 73.51,
+   "fim": 73.51
+  },
+  {
+   "palavra": "monumento",
+   "cena": 19,
+   "inicio": 73.628,
+   "fim": 74.072
+  },
+  {
+   "palavra": "mais",
+   "cena": 19,
+   "inicio": 74.135,
+   "fim": 74.345
+  },
+  {
+   "palavra": "famoso",
+   "cena": 19,
+   "inicio": 74.413,
+   "fim": 74.747
+  },
+  {
+   "palavra": "de",
+   "cena": 19,
+   "inicio": 74.845,
+   "fim": 74.975
+  },
+  {
+   "palavra": "Paris",
+   "cena": 19,
+   "inicio": 75.066,
+   "fim": 75.274
+  },
+  {
+   "palavra": "foi",
+   "cena": 19,
+   "inicio": 75.417,
+   "fim": 75.883
+  },
+  {
+   "palavra": "salvo",
+   "cena": 19,
+   "inicio": 76.046,
+   "fim": 76.414
+  },
+  {
+   "palavra": "por",
+   "cena": 19,
+   "inicio": 76.527,
+   "fim": 76.793
+  },
+  {
+   "palavra": "uma",
+   "cena": 19,
+   "inicio": 76.887,
+   "fim": 76.993
+  },
+  {
+   "palavra": "antena.",
+   "cena": 19,
+   "inicio": 77.063,
+   "fim": 77.497
+  },
+  {
+   "palavra": "Qual",
+   "cena": 20,
+   "inicio": 78.24,
+   "fim": 78.36
+  },
+  {
+   "palavra": "monumento",
+   "cena": 20,
+   "inicio": 78.407,
+   "fim": 78.833
+  },
+  {
+   "palavra": "você",
+   "cena": 20,
+   "inicio": 78.907,
+   "fim": 79.192
+  },
+  {
+   "palavra": "salvaria?",
+   "cena": 20,
+   "inicio": 79.276,
+   "fim": 79.784
+  },
+  {
+   "palavra": "Comenta.",
+   "cena": 20,
+   "inicio": 80.37,
+   "fim": 80.73
+  },
+  {
+   "palavra": "E",
+   "cena": 21,
+   "inicio": 81.09,
+   "fim": 81.09
+  },
+  {
+   "palavra": "segue",
+   "cena": 21,
+   "inicio": 81.46,
+   "fim": 81.78
+  },
+  {
+   "palavra": "o",
+   "cena": 21,
+   "inicio": 81.96,
+   "fim": 81.96
+  },
+  {
+   "palavra": "@quebra.padrao",
+   "cena": 21,
+   "inicio": 82.128,
+   "fim": 82.733
+  }
+ ],
+ "cenas": [
+  {
+   "inicio": 0,
+   "fim": 4.35
+  },
+  {
+   "inicio": 4.35,
+   "fim": 9.469999999999999
+  },
+  {
+   "inicio": 9.469999999999999,
+   "fim": 14.078999999999999
+  },
+  {
+   "inicio": 14.078999999999999,
+   "fim": 18.333000000000002
+  },
+  {
+   "inicio": 18.333000000000002,
+   "fim": 23.037000000000003
+  },
+  {
+   "inicio": 23.037000000000003,
+   "fim": 26.75
+  },
+  {
+   "inicio": 26.75,
+   "fim": 30.247
+  },
+  {
+   "inicio": 30.247,
+   "fim": 32.88
+  },
+  {
+   "inicio": 32.88,
+   "fim": 36.38
+  },
+  {
+   "inicio": 36.38,
+   "fim": 39.405
+  },
+  {
+   "inicio": 39.405,
+   "fim": 43.048
+  },
+  {
+   "inicio": 43.048,
+   "fim": 47.827
+  },
+  {
+   "inicio": 47.827,
+   "fim": 50.4
+  },
+  {
+   "inicio": 50.4,
+   "fim": 53.940000000000005
+  },
+  {
+   "inicio": 53.940000000000005,
+   "fim": 55.84
+  },
+  {
+   "inicio": 55.84,
+   "fim": 59.675000000000004
+  },
+  {
+   "inicio": 59.675000000000004,
+   "fim": 64.1
+  },
+  {
+   "inicio": 64.1,
+   "fim": 69.16699999999999
+  },
+  {
+   "inicio": 69.16699999999999,
+   "fim": 73.36
+  },
+  {
+   "inicio": 73.36,
+   "fim": 78.08999999999999
+  },
+  {
+   "inicio": 78.08999999999999,
+   "fim": 80.94
+  },
+  {
+   "inicio": 80.94,
+   "fim": 84.32000000000001
+  }
+ ]
+}

@@ -1,0 +1,1332 @@
+{
+ "duracaoAudio": 79.36,
+ "divergencia": 0.011,
+ "palavras": [
+  {
+   "palavra": "O",
+   "cena": 0,
+   "inicio": 0.16,
+   "fim": 0.16
+  },
+  {
+   "palavra": "micro-ondas",
+   "cena": 0,
+   "inicio": 0.342,
+   "fim": 0.99
+  },
+  {
+   "palavra": "não",
+   "cena": 0,
+   "inicio": 1.13,
+   "fim": 1.49
+  },
+  {
+   "palavra": "esquenta",
+   "cena": 0,
+   "inicio": 1.613,
+   "fim": 2.002
+  },
+  {
+   "palavra": "a",
+   "cena": 0,
+   "inicio": 2.067,
+   "fim": 2.067
+  },
+  {
+   "palavra": "comida",
+   "cena": 0,
+   "inicio": 2.127,
+   "fim": 2.393
+  },
+  {
+   "palavra": "de",
+   "cena": 0,
+   "inicio": 2.485,
+   "fim": 2.615
+  },
+  {
+   "palavra": "dentro",
+   "cena": 0,
+   "inicio": 2.708,
+   "fim": 2.992
+  },
+  {
+   "palavra": "para",
+   "cena": 0,
+   "inicio": 3.047,
+   "fim": 3.213
+  },
+  {
+   "palavra": "fora.",
+   "cena": 0,
+   "inicio": 3.28,
+   "fim": 3.52
+  },
+  {
+   "palavra": "Ele",
+   "cena": 1,
+   "inicio": 4.217,
+   "fim": 4.363
+  },
+  {
+   "palavra": "foi",
+   "cena": 1,
+   "inicio": 4.423,
+   "fim": 4.517
+  },
+  {
+   "palavra": "descoberto",
+   "cena": 1,
+   "inicio": 4.571,
+   "fim": 5.129
+  },
+  {
+   "palavra": "por",
+   "cena": 1,
+   "inicio": 5.193,
+   "fim": 5.327
+  },
+  {
+   "palavra": "acidente,",
+   "cena": 1,
+   "inicio": 5.388,
+   "fim": 5.772
+  },
+  {
+   "palavra": "em",
+   "cena": 1,
+   "inicio": 5.93,
+   "fim": 6.19
+  },
+  {
+   "palavra": "1945.",
+   "cena": 1,
+   "inicio": 6.455,
+   "fim": 7.265
+  },
+  {
+   "palavra": "Um",
+   "cena": 2,
+   "inicio": 7.649,
+   "fim": 8.342
+  },
+  {
+   "palavra": "engenheiro",
+   "cena": 2,
+   "inicio": 8.803,
+   "fim": 9.217
+  },
+  {
+   "palavra": "trabalhava",
+   "cena": 2,
+   "inicio": 9.266,
+   "fim": 9.734
+  },
+  {
+   "palavra": "perto",
+   "cena": 2,
+   "inicio": 9.792,
+   "fim": 10.048
+  },
+  {
+   "palavra": "de",
+   "cena": 2,
+   "inicio": 10.13,
+   "fim": 10.23
+  },
+  {
+   "palavra": "um",
+   "cena": 2,
+   "inicio": 10.31,
+   "fim": 10.37
+  },
+  {
+   "palavra": "aparelho",
+   "cena": 2,
+   "inicio": 10.429,
+   "fim": 10.831
+  },
+  {
+   "palavra": "de",
+   "cena": 2,
+   "inicio": 10.895,
+   "fim": 10.965
+  },
+  {
+   "palavra": "radar.",
+   "cena": 2,
+   "inicio": 11.034,
+   "fim": 11.306
+  },
+  {
+   "palavra": "E",
+   "cena": 3,
+   "inicio": 11.61,
+   "fim": 11.61
+  },
+  {
+   "palavra": "percebeu",
+   "cena": 3,
+   "inicio": 11.916,
+   "fim": 12.424
+  },
+  {
+   "palavra": "que",
+   "cena": 3,
+   "inicio": 12.477,
+   "fim": 12.543
+  },
+  {
+   "palavra": "o",
+   "cena": 3,
+   "inicio": 12.62,
+   "fim": 12.62
+  },
+  {
+   "palavra": "chocolate",
+   "cena": 3,
+   "inicio": 12.706,
+   "fim": 13.114
+  },
+  {
+   "palavra": "no",
+   "cena": 3,
+   "inicio": 13.215,
+   "fim": 13.365
+  },
+  {
+   "palavra": "bolso",
+   "cena": 3,
+   "inicio": 13.47,
+   "fim": 13.71
+  },
+  {
+   "palavra": "dele",
+   "cena": 3,
+   "inicio": 13.78,
+   "fim": 14.02
+  },
+  {
+   "palavra": "tinha",
+   "cena": 3,
+   "inicio": 14.092,
+   "fim": 14.348
+  },
+  {
+   "palavra": "derretido.",
+   "cena": 3,
+   "inicio": 14.422,
+   "fim": 15.098
+  },
+  {
+   "palavra": "O",
+   "cena": 4,
+   "inicio": 15.93,
+   "fim": 15.93
+  },
+  {
+   "palavra": "primeiro",
+   "cena": 4,
+   "inicio": 16.038,
+   "fim": 16.282
+  },
+  {
+   "palavra": "forno",
+   "cena": 4,
+   "inicio": 16.348,
+   "fim": 16.732
+  },
+  {
+   "palavra": "tinha",
+   "cena": 4,
+   "inicio": 16.806,
+   "fim": 17.014
+  },
+  {
+   "palavra": "quase",
+   "cena": 4,
+   "inicio": 17.076,
+   "fim": 17.364
+  },
+  {
+   "palavra": "2",
+   "cena": 4,
+   "inicio": 17.61,
+   "fim": 17.61
+  },
+  {
+   "palavra": "metros",
+   "cena": 4,
+   "inicio": 17.853,
+   "fim": 18.187
+  },
+  {
+   "palavra": "e",
+   "cena": 4,
+   "inicio": 18.46,
+   "fim": 18.46
+  },
+  {
+   "palavra": "pesava",
+   "cena": 4,
+   "inicio": 18.738,
+   "fim": 19.122
+  },
+  {
+   "palavra": "340",
+   "cena": 4,
+   "inicio": 19.34,
+   "fim": 20.06
+  },
+  {
+   "palavra": "quilos.",
+   "cena": 4,
+   "inicio": 20.287,
+   "fim": 20.753
+  },
+  {
+   "palavra": "Custava",
+   "cena": 5,
+   "inicio": 21.209,
+   "fim": 21.551
+  },
+  {
+   "palavra": "milhares",
+   "cena": 5,
+   "inicio": 21.611,
+   "fim": 22.049
+  },
+  {
+   "palavra": "de",
+   "cena": 5,
+   "inicio": 22.11,
+   "fim": 22.17
+  },
+  {
+   "palavra": "dólares",
+   "cena": 5,
+   "inicio": 22.227,
+   "fim": 22.553
+  },
+  {
+   "palavra": "e",
+   "cena": 5,
+   "inicio": 22.75,
+   "fim": 22.75
+  },
+  {
+   "palavra": "ficava",
+   "cena": 5,
+   "inicio": 22.953,
+   "fim": 23.287
+  },
+  {
+   "palavra": "só",
+   "cena": 5,
+   "inicio": 23.4,
+   "fim": 23.56
+  },
+  {
+   "palavra": "em",
+   "cena": 5,
+   "inicio": 23.67,
+   "fim": 23.73
+  },
+  {
+   "palavra": "restaurantes",
+   "cena": 5,
+   "inicio": 23.784,
+   "fim": 24.316
+  },
+  {
+   "palavra": "e",
+   "cena": 5,
+   "inicio": 24.39,
+   "fim": 24.39
+  },
+  {
+   "palavra": "navios.",
+   "cena": 5,
+   "inicio": 24.465,
+   "fim": 24.715
+  },
+  {
+   "palavra": "O",
+   "cena": 6,
+   "inicio": 25.59,
+   "fim": 25.59
+  },
+  {
+   "palavra": "micro-ondas",
+   "cena": 6,
+   "inicio": 25.716,
+   "fim": 26.202
+  },
+  {
+   "palavra": "de",
+   "cena": 6,
+   "inicio": 26.275,
+   "fim": 26.345
+  },
+  {
+   "palavra": "casa",
+   "cena": 6,
+   "inicio": 26.422,
+   "fim": 26.677
+  },
+  {
+   "palavra": "só",
+   "cena": 6,
+   "inicio": 26.805,
+   "fim": 26.975
+  },
+  {
+   "palavra": "ficou",
+   "cena": 6,
+   "inicio": 27.086,
+   "fim": 27.294
+  },
+  {
+   "palavra": "popular",
+   "cena": 6,
+   "inicio": 27.353,
+   "fim": 27.747
+  },
+  {
+   "palavra": "nos",
+   "cena": 6,
+   "inicio": 27.817,
+   "fim": 27.963
+  },
+  {
+   "palavra": "anos",
+   "cena": 6,
+   "inicio": 28.017,
+   "fim": 28.123
+  },
+  {
+   "palavra": "70.",
+   "cena": 6,
+   "inicio": 28.23,
+   "fim": 28.41
+  },
+  {
+   "palavra": "Ele",
+   "cena": 7,
+   "inicio": 28.627,
+   "fim": 29.133
+  },
+  {
+   "palavra": "emite",
+   "cena": 7,
+   "inicio": 29.296,
+   "fim": 29.584
+  },
+  {
+   "palavra": "ondas",
+   "cena": 7,
+   "inicio": 29.66,
+   "fim": 29.98
+  },
+  {
+   "palavra": "que",
+   "cena": 7,
+   "inicio": 30.047,
+   "fim": 30.153
+  },
+  {
+   "palavra": "fazem",
+   "cena": 7,
+   "inicio": 30.212,
+   "fim": 30.468
+  },
+  {
+   "palavra": "a",
+   "cena": 7,
+   "inicio": 30.63,
+   "fim": 30.63
+  },
+  {
+   "palavra": "água",
+   "cena": 7,
+   "inicio": 30.795,
+   "fim": 31.005
+  },
+  {
+   "palavra": "da",
+   "cena": 7,
+   "inicio": 31.075,
+   "fim": 31.145
+  },
+  {
+   "palavra": "comida",
+   "cena": 7,
+   "inicio": 31.203,
+   "fim": 31.437
+  },
+  {
+   "palavra": "vibrar.",
+   "cena": 7,
+   "inicio": 31.498,
+   "fim": 31.882
+  },
+  {
+   "palavra": "São",
+   "cena": 8,
+   "inicio": 32.393,
+   "fim": 32.607
+  },
+  {
+   "palavra": "bilhões",
+   "cena": 8,
+   "inicio": 32.694,
+   "fim": 33.106
+  },
+  {
+   "palavra": "de",
+   "cena": 8,
+   "inicio": 33.185,
+   "fim": 33.275
+  },
+  {
+   "palavra": "vibrações",
+   "cena": 8,
+   "inicio": 33.342,
+   "fim": 33.698
+  },
+  {
+   "palavra": "por",
+   "cena": 8,
+   "inicio": 33.753,
+   "fim": 33.887
+  },
+  {
+   "palavra": "segundo.",
+   "cena": 8,
+   "inicio": 33.946,
+   "fim": 34.254
+  },
+  {
+   "palavra": "Essa",
+   "cena": 9,
+   "inicio": 34.81,
+   "fim": 34.99
+  },
+  {
+   "palavra": "agitação",
+   "cena": 9,
+   "inicio": 35.056,
+   "fim": 35.564
+  },
+  {
+   "palavra": "vira",
+   "cena": 9,
+   "inicio": 35.642,
+   "fim": 35.898
+  },
+  {
+   "palavra": "calor.",
+   "cena": 9,
+   "inicio": 35.966,
+   "fim": 36.174
+  },
+  {
+   "palavra": "A",
+   "cena": 10,
+   "inicio": 36.91,
+   "fim": 36.91
+  },
+  {
+   "palavra": "frequência",
+   "cena": 10,
+   "inicio": 36.985,
+   "fim": 37.435
+  },
+  {
+   "palavra": "é",
+   "cena": 10,
+   "inicio": 37.57,
+   "fim": 37.57
+  },
+  {
+   "palavra": "de",
+   "cena": 10,
+   "inicio": 37.71,
+   "fim": 37.77
+  },
+  {
+   "palavra": "2,45",
+   "cena": 10,
+   "inicio": 37.93,
+   "fim": 38.765
+  },
+  {
+   "palavra": "gigahertz,",
+   "cena": 10,
+   "inicio": 39.12,
+   "fim": 39.6
+  },
+  {
+   "palavra": "parecida",
+   "cena": 10,
+   "inicio": 40.014,
+   "fim": 40.486
+  },
+  {
+   "palavra": "com",
+   "cena": 10,
+   "inicio": 40.557,
+   "fim": 40.703
+  },
+  {
+   "palavra": "a",
+   "cena": 10,
+   "inicio": 40.81,
+   "fim": 40.81
+  },
+  {
+   "palavra": "do",
+   "cena": 10,
+   "inicio": 40.895,
+   "fim": 40.925
+  },
+  {
+   "palavra": "Wi-Fi.",
+   "cena": 10,
+   "inicio": 40.97,
+   "fim": 41.225
+  },
+  {
+   "palavra": "E",
+   "cena": 11,
+   "inicio": 41.94,
+   "fim": 41.94
+  },
+  {
+   "palavra": "a",
+   "cena": 11,
+   "inicio": 42.07,
+   "fim": 42.07
+  },
+  {
+   "palavra": "porta",
+   "cena": 11,
+   "inicio": 42.144,
+   "fim": 42.336
+  },
+  {
+   "palavra": "tem",
+   "cena": 11,
+   "inicio": 42.41,
+   "fim": 42.61
+  },
+  {
+   "palavra": "uma",
+   "cena": 11,
+   "inicio": 42.683,
+   "fim": 42.777
+  },
+  {
+   "palavra": "grade",
+   "cena": 11,
+   "inicio": 42.832,
+   "fim": 43.088
+  },
+  {
+   "palavra": "de",
+   "cena": 11,
+   "inicio": 43.165,
+   "fim": 43.255
+  },
+  {
+   "palavra": "metal",
+   "cena": 11,
+   "inicio": 43.334,
+   "fim": 43.606
+  },
+  {
+   "palavra": "que",
+   "cena": 11,
+   "inicio": 43.673,
+   "fim": 43.807
+  },
+  {
+   "palavra": "segura",
+   "cena": 11,
+   "inicio": 43.878,
+   "fim": 44.262
+  },
+  {
+   "palavra": "as",
+   "cena": 11,
+   "inicio": 44.34,
+   "fim": 44.42
+  },
+  {
+   "palavra": "ondas",
+   "cena": 11,
+   "inicio": 44.482,
+   "fim": 44.658
+  },
+  {
+   "palavra": "lá",
+   "cena": 11,
+   "inicio": 44.72,
+   "fim": 44.8
+  },
+  {
+   "palavra": "dentro.",
+   "cena": 11,
+   "inicio": 44.863,
+   "fim": 45.097
+  },
+  {
+   "palavra": "Mas",
+   "cena": 12,
+   "inicio": 45.68,
+   "fim": 45.84
+  },
+  {
+   "palavra": "as",
+   "cena": 12,
+   "inicio": 45.93,
+   "fim": 46.03
+  },
+  {
+   "palavra": "ondas",
+   "cena": 12,
+   "inicio": 46.106,
+   "fim": 46.314
+  },
+  {
+   "palavra": "só",
+   "cena": 12,
+   "inicio": 46.385,
+   "fim": 46.475
+  },
+  {
+   "palavra": "entram",
+   "cena": 12,
+   "inicio": 46.54,
+   "fim": 46.74
+  },
+  {
+   "palavra": "poucos",
+   "cena": 12,
+   "inicio": 46.795,
+   "fim": 47.145
+  },
+  {
+   "palavra": "centímetros",
+   "cena": 12,
+   "inicio": 47.207,
+   "fim": 47.753
+  },
+  {
+   "palavra": "na",
+   "cena": 12,
+   "inicio": 47.83,
+   "fim": 47.93
+  },
+  {
+   "palavra": "comida.",
+   "cena": 12,
+   "inicio": 48.002,
+   "fim": 48.218
+  },
+  {
+   "palavra": "O",
+   "cena": 13,
+   "inicio": 48.86,
+   "fim": 48.86
+  },
+  {
+   "palavra": "miolo",
+   "cena": 13,
+   "inicio": 48.95,
+   "fim": 49.19
+  },
+  {
+   "palavra": "esquenta",
+   "cena": 13,
+   "inicio": 49.249,
+   "fim": 49.651
+  },
+  {
+   "palavra": "depois,",
+   "cena": 13,
+   "inicio": 49.71,
+   "fim": 50.01
+  },
+  {
+   "palavra": "pelo",
+   "cena": 13,
+   "inicio": 50.322,
+   "fim": 50.457
+  },
+  {
+   "palavra": "calor",
+   "cena": 13,
+   "inicio": 50.512,
+   "fim": 50.768
+  },
+  {
+   "palavra": "que",
+   "cena": 13,
+   "inicio": 50.827,
+   "fim": 50.933
+  },
+  {
+   "palavra": "vem",
+   "cena": 13,
+   "inicio": 50.987,
+   "fim": 51.093
+  },
+  {
+   "palavra": "de",
+   "cena": 13,
+   "inicio": 51.15,
+   "fim": 51.21
+  },
+  {
+   "palavra": "fora.",
+   "cena": 13,
+   "inicio": 51.282,
+   "fim": 51.538
+  },
+  {
+   "palavra": "Por",
+   "cena": 14,
+   "inicio": 52.017,
+   "fim": 52.163
+  },
+  {
+   "palavra": "isso",
+   "cena": 14,
+   "inicio": 52.225,
+   "fim": 52.375
+  },
+  {
+   "palavra": "a",
+   "cena": 14,
+   "inicio": 52.47,
+   "fim": 52.47
+  },
+  {
+   "palavra": "borda",
+   "cena": 14,
+   "inicio": 52.564,
+   "fim": 52.756
+  },
+  {
+   "palavra": "ferve",
+   "cena": 14,
+   "inicio": 52.816,
+   "fim": 53.104
+  },
+  {
+   "palavra": "e",
+   "cena": 14,
+   "inicio": 53.33,
+   "fim": 53.33
+  },
+  {
+   "palavra": "o",
+   "cena": 14,
+   "inicio": 53.56,
+   "fim": 53.56
+  },
+  {
+   "palavra": "meio",
+   "cena": 14,
+   "inicio": 53.62,
+   "fim": 53.74
+  },
+  {
+   "palavra": "fica",
+   "cena": 14,
+   "inicio": 53.79,
+   "fim": 53.97
+  },
+  {
+   "palavra": "gelado.",
+   "cena": 14,
+   "inicio": 54.037,
+   "fim": 54.403
+  },
+  {
+   "palavra": "E",
+   "cena": 15,
+   "inicio": 54.96,
+   "fim": 54.96
+  },
+  {
+   "palavra": "o",
+   "cena": 15,
+   "inicio": 55.07,
+   "fim": 55.07
+  },
+  {
+   "palavra": "prato",
+   "cena": 15,
+   "inicio": 55.148,
+   "fim": 55.372
+  },
+  {
+   "palavra": "gira",
+   "cena": 15,
+   "inicio": 55.447,
+   "fim": 55.733
+  },
+  {
+   "palavra": "porque",
+   "cena": 15,
+   "inicio": 55.802,
+   "fim": 56.018
+  },
+  {
+   "palavra": "as",
+   "cena": 15,
+   "inicio": 56.085,
+   "fim": 56.175
+  },
+  {
+   "palavra": "ondas",
+   "cena": 15,
+   "inicio": 56.238,
+   "fim": 56.382
+  },
+  {
+   "palavra": "formam",
+   "cena": 15,
+   "inicio": 56.432,
+   "fim": 56.748
+  },
+  {
+   "palavra": "pontos",
+   "cena": 15,
+   "inicio": 56.808,
+   "fim": 57.092
+  },
+  {
+   "palavra": "quentes",
+   "cena": 15,
+   "inicio": 57.154,
+   "fim": 57.566
+  },
+  {
+   "palavra": "e",
+   "cena": 15,
+   "inicio": 57.7,
+   "fim": 57.7
+  },
+  {
+   "palavra": "frios.",
+   "cena": 15,
+   "inicio": 57.828,
+   "fim": 58.052
+  },
+  {
+   "palavra": "Já",
+   "cena": 16,
+   "inicio": 58.295,
+   "fim": 58.725
+  },
+  {
+   "palavra": "o",
+   "cena": 16,
+   "inicio": 58.99,
+   "fim": 58.99
+  },
+  {
+   "palavra": "metal",
+   "cena": 16,
+   "inicio": 59.066,
+   "fim": 59.274
+  },
+  {
+   "palavra": "reflete",
+   "cena": 16,
+   "inicio": 59.346,
+   "fim": 59.894
+  },
+  {
+   "palavra": "as",
+   "cena": 16,
+   "inicio": 59.975,
+   "fim": 60.045
+  },
+  {
+   "palavra": "ondas",
+   "cena": 16,
+   "inicio": 60.108,
+   "fim": 60.332
+  },
+  {
+   "palavra": "e",
+   "cena": 16,
+   "inicio": 60.44,
+   "fim": 60.44
+  },
+  {
+   "palavra": "pode",
+   "cena": 16,
+   "inicio": 60.56,
+   "fim": 60.8
+  },
+  {
+   "palavra": "soltar",
+   "cena": 16,
+   "inicio": 60.867,
+   "fim": 61.133
+  },
+  {
+   "palavra": "faíscas.",
+   "cena": 16,
+   "inicio": 61.191,
+   "fim": 61.569
+  },
+  {
+   "palavra": "E",
+   "cena": 17,
+   "inicio": 62.44,
+   "fim": 62.44
+  },
+  {
+   "palavra": "aquela",
+   "cena": 17,
+   "inicio": 62.54,
+   "fim": 62.74
+  },
+  {
+   "palavra": "história",
+   "cena": 17,
+   "inicio": 62.789,
+   "fim": 63.191
+  },
+  {
+   "palavra": "de",
+   "cena": 17,
+   "inicio": 63.27,
+   "fim": 63.37
+  },
+  {
+   "palavra": "que",
+   "cena": 17,
+   "inicio": 63.443,
+   "fim": 63.537
+  },
+  {
+   "palavra": "deixa",
+   "cena": 17,
+   "inicio": 63.59,
+   "fim": 63.83
+  },
+  {
+   "palavra": "a",
+   "cena": 17,
+   "inicio": 63.92,
+   "fim": 63.92
+  },
+  {
+   "palavra": "comida",
+   "cena": 17,
+   "inicio": 63.998,
+   "fim": 64.182
+  },
+  {
+   "palavra": "radioativa?",
+   "cena": 17,
+   "inicio": 64.239,
+   "fim": 64.941
+  },
+  {
+   "palavra": "É",
+   "cena": 17,
+   "inicio": 65.5,
+   "fim": 65.5
+  },
+  {
+   "palavra": "mito.",
+   "cena": 17,
+   "inicio": 65.683,
+   "fim": 66.058
+  },
+  {
+   "palavra": "As",
+   "cena": 18,
+   "inicio": 66.605,
+   "fim": 66.695
+  },
+  {
+   "palavra": "ondas",
+   "cena": 18,
+   "inicio": 66.766,
+   "fim": 66.974
+  },
+  {
+   "palavra": "não",
+   "cena": 18,
+   "inicio": 67.037,
+   "fim": 67.183
+  },
+  {
+   "palavra": "ficam",
+   "cena": 18,
+   "inicio": 67.264,
+   "fim": 67.616
+  },
+  {
+   "palavra": "na",
+   "cena": 18,
+   "inicio": 67.685,
+   "fim": 67.735
+  },
+  {
+   "palavra": "comida.",
+   "cena": 18,
+   "inicio": 67.78,
+   "fim": 67.98
+  },
+  {
+   "palavra": "Desligou,",
+   "cena": 18,
+   "inicio": 68.51,
+   "fim": 68.93
+  },
+  {
+   "palavra": "acabou.",
+   "cena": 18,
+   "inicio": 69.283,
+   "fim": 69.517
+  },
+  {
+   "palavra": "Uma",
+   "cena": 19,
+   "inicio": 70.313,
+   "fim": 70.447
+  },
+  {
+   "palavra": "barra",
+   "cena": 19,
+   "inicio": 70.528,
+   "fim": 70.912
+  },
+  {
+   "palavra": "de",
+   "cena": 19,
+   "inicio": 70.98,
+   "fim": 71.02
+  },
+  {
+   "palavra": "chocolate",
+   "cena": 19,
+   "inicio": 71.064,
+   "fim": 71.456
+  },
+  {
+   "palavra": "virou",
+   "cena": 19,
+   "inicio": 71.53,
+   "fim": 71.93
+  },
+  {
+   "palavra": "um",
+   "cena": 19,
+   "inicio": 71.995,
+   "fim": 72.025
+  },
+  {
+   "palavra": "eletrodoméstico",
+   "cena": 19,
+   "inicio": 72.068,
+   "fim": 72.852
+  },
+  {
+   "palavra": "em",
+   "cena": 19,
+   "inicio": 72.91,
+   "fim": 72.97
+  },
+  {
+   "palavra": "quase",
+   "cena": 19,
+   "inicio": 73.026,
+   "fim": 73.234
+  },
+  {
+   "palavra": "toda",
+   "cena": 19,
+   "inicio": 73.31,
+   "fim": 73.75
+  },
+  {
+   "palavra": "casa.",
+   "cena": 19,
+   "inicio": 73.875,
+   "fim": 74.085
+  },
+  {
+   "palavra": "Você",
+   "cena": 20,
+   "inicio": 74.78,
+   "fim": 74.9
+  },
+  {
+   "palavra": "já",
+   "cena": 20,
+   "inicio": 74.95,
+   "fim": 75.01
+  },
+  {
+   "palavra": "explodiu",
+   "cena": 20,
+   "inicio": 75.064,
+   "fim": 75.396
+  },
+  {
+   "palavra": "alguma",
+   "cena": 20,
+   "inicio": 75.437,
+   "fim": 75.603
+  },
+  {
+   "palavra": "coisa",
+   "cena": 20,
+   "inicio": 75.652,
+   "fim": 75.908
+  },
+  {
+   "palavra": "no",
+   "cena": 20,
+   "inicio": 75.97,
+   "fim": 76.03
+  },
+  {
+   "palavra": "micro-ondas?",
+   "cena": 20,
+   "inicio": 76.08,
+   "fim": 76.566
+  },
+  {
+   "palavra": "Comenta.",
+   "cena": 20,
+   "inicio": 77.004,
+   "fim": 77.296
+  },
+  {
+   "palavra": "E",
+   "cena": 21,
+   "inicio": 77.63,
+   "fim": 77.63
+  },
+  {
+   "palavra": "segue",
+   "cena": 21,
+   "inicio": 77.966,
+   "fim": 78.174
+  },
+  {
+   "palavra": "o",
+   "cena": 21,
+   "inicio": 78.29,
+   "fim": 78.29
+  },
+  {
+   "palavra": "@quebra.padrao",
+   "cena": 21,
+   "inicio": 78.407,
+   "fim": 79.03
+  }
+ ],
+ "cenas": [
+  {
+   "inicio": 0,
+   "fim": 4.066999999999999
+  },
+  {
+   "inicio": 4.066999999999999,
+   "fim": 7.499
+  },
+  {
+   "inicio": 7.499,
+   "fim": 11.459999999999999
+  },
+  {
+   "inicio": 11.459999999999999,
+   "fim": 15.78
+  },
+  {
+   "inicio": 15.78,
+   "fim": 21.059
+  },
+  {
+   "inicio": 21.059,
+   "fim": 25.44
+  },
+  {
+   "inicio": 25.44,
+   "fim": 28.477
+  },
+  {
+   "inicio": 28.477,
+   "fim": 32.243
+  },
+  {
+   "inicio": 32.243,
+   "fim": 34.660000000000004
+  },
+  {
+   "inicio": 34.660000000000004,
+   "fim": 36.76
+  },
+  {
+   "inicio": 36.76,
+   "fim": 41.79
+  },
+  {
+   "inicio": 41.79,
+   "fim": 45.53
+  },
+  {
+   "inicio": 45.53,
+   "fim": 48.71
+  },
+  {
+   "inicio": 48.71,
+   "fim": 51.867000000000004
+  },
+  {
+   "inicio": 51.867000000000004,
+   "fim": 54.81
+  },
+  {
+   "inicio": 54.81,
+   "fim": 58.145
+  },
+  {
+   "inicio": 58.145,
+   "fim": 62.29
+  },
+  {
+   "inicio": 62.29,
+   "fim": 66.455
+  },
+  {
+   "inicio": 66.455,
+   "fim": 70.163
+  },
+  {
+   "inicio": 70.163,
+   "fim": 74.63
+  },
+  {
+   "inicio": 74.63,
+   "fim": 77.47999999999999
+  },
+  {
+   "inicio": 77.47999999999999,
+   "fim": 80.56
+  }
+ ]
+}

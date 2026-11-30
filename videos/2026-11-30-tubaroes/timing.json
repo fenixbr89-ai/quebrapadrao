@@ -1,0 +1,1298 @@
+{
+ "duracaoAudio": 74.4,
+ "divergencia": 0.003,
+ "palavras": [
+  {
+   "palavra": "Alguns",
+   "cena": 0,
+   "inicio": 0.067,
+   "fim": 0.733
+  },
+  {
+   "palavra": "tubarões",
+   "cena": 0,
+   "inicio": 0.829,
+   "fim": 1.231
+  },
+  {
+   "palavra": "morrem",
+   "cena": 0,
+   "inicio": 1.317,
+   "fim": 1.883
+  },
+  {
+   "palavra": "se",
+   "cena": 0,
+   "inicio": 2.11,
+   "fim": 2.17
+  },
+  {
+   "palavra": "pararem",
+   "cena": 0,
+   "inicio": 2.227,
+   "fim": 2.553
+  },
+  {
+   "palavra": "de",
+   "cena": 0,
+   "inicio": 2.615,
+   "fim": 2.685
+  },
+  {
+   "palavra": "nadar.",
+   "cena": 0,
+   "inicio": 2.752,
+   "fim": 3.008
+  },
+  {
+   "palavra": "Existem",
+   "cena": 1,
+   "inicio": 3.86,
+   "fim": 4.34
+  },
+  {
+   "palavra": "mais",
+   "cena": 1,
+   "inicio": 4.407,
+   "fim": 4.572
+  },
+  {
+   "palavra": "de",
+   "cena": 1,
+   "inicio": 4.65,
+   "fim": 4.75
+  },
+  {
+   "palavra": "500",
+   "cena": 1,
+   "inicio": 4.877,
+   "fim": 5.183
+  },
+  {
+   "palavra": "espécies",
+   "cena": 1,
+   "inicio": 5.297,
+   "fim": 5.822
+  },
+  {
+   "palavra": "de",
+   "cena": 1,
+   "inicio": 5.905,
+   "fim": 5.995
+  },
+  {
+   "palavra": "tubarão",
+   "cena": 1,
+   "inicio": 6.063,
+   "fim": 6.337
+  },
+  {
+   "palavra": "no",
+   "cena": 1,
+   "inicio": 6.385,
+   "fim": 6.435
+  },
+  {
+   "palavra": "mundo.",
+   "cena": 1,
+   "inicio": 6.484,
+   "fim": 6.676
+  },
+  {
+   "palavra": "E",
+   "cena": 2,
+   "inicio": 7.35,
+   "fim": 7.35
+  },
+  {
+   "palavra": "não",
+   "cena": 2,
+   "inicio": 7.517,
+   "fim": 7.583
+  },
+  {
+   "palavra": "é",
+   "cena": 2,
+   "inicio": 7.66,
+   "fim": 7.66
+  },
+  {
+   "palavra": "por",
+   "cena": 2,
+   "inicio": 7.74,
+   "fim": 7.82
+  },
+  {
+   "palavra": "cansaço.",
+   "cena": 2,
+   "inicio": 7.881,
+   "fim": 8.379
+  },
+  {
+   "palavra": "É",
+   "cena": 2,
+   "inicio": 8.87,
+   "fim": 8.87
+  },
+  {
+   "palavra": "por",
+   "cena": 2,
+   "inicio": 8.947,
+   "fim": 9.053
+  },
+  {
+   "palavra": "falta",
+   "cena": 2,
+   "inicio": 9.116,
+   "fim": 9.404
+  },
+  {
+   "palavra": "de",
+   "cena": 2,
+   "inicio": 9.515,
+   "fim": 9.665
+  },
+  {
+   "palavra": "ar.",
+   "cena": 2,
+   "inicio": 9.785,
+   "fim": 9.875
+  },
+  {
+   "palavra": "Como",
+   "cena": 3,
+   "inicio": 10.665,
+   "fim": 10.815
+  },
+  {
+   "palavra": "todo",
+   "cena": 3,
+   "inicio": 10.877,
+   "fim": 11.103
+  },
+  {
+   "palavra": "peixe,",
+   "cena": 3,
+   "inicio": 11.186,
+   "fim": 11.554
+  },
+  {
+   "palavra": "o",
+   "cena": 3,
+   "inicio": 11.97,
+   "fim": 11.97
+  },
+  {
+   "palavra": "tubarão",
+   "cena": 3,
+   "inicio": 12.041,
+   "fim": 12.299
+  },
+  {
+   "palavra": "respira",
+   "cena": 3,
+   "inicio": 12.356,
+   "fim": 12.784
+  },
+  {
+   "palavra": "o",
+   "cena": 3,
+   "inicio": 12.87,
+   "fim": 12.87
+  },
+  {
+   "palavra": "oxigênio",
+   "cena": 3,
+   "inicio": 12.95,
+   "fim": 13.37
+  },
+  {
+   "palavra": "da",
+   "cena": 3,
+   "inicio": 13.445,
+   "fim": 13.535
+  },
+  {
+   "palavra": "água.",
+   "cena": 3,
+   "inicio": 13.61,
+   "fim": 13.79
+  },
+  {
+   "palavra": "A",
+   "cena": 4,
+   "inicio": 14.48,
+   "fim": 14.48
+  },
+  {
+   "palavra": "água",
+   "cena": 4,
+   "inicio": 14.57,
+   "fim": 14.75
+  },
+  {
+   "palavra": "entra",
+   "cena": 4,
+   "inicio": 14.804,
+   "fim": 14.996
+  },
+  {
+   "palavra": "pela",
+   "cena": 4,
+   "inicio": 15.05,
+   "fim": 15.23
+  },
+  {
+   "palavra": "boca",
+   "cena": 4,
+   "inicio": 15.303,
+   "fim": 15.557
+  },
+  {
+   "palavra": "e",
+   "cena": 4,
+   "inicio": 15.72,
+   "fim": 15.72
+  },
+  {
+   "palavra": "passa",
+   "cena": 4,
+   "inicio": 15.866,
+   "fim": 16.074
+  },
+  {
+   "palavra": "pelas",
+   "cena": 4,
+   "inicio": 16.132,
+   "fim": 16.388
+  },
+  {
+   "palavra": "brânquias.",
+   "cena": 4,
+   "inicio": 16.449,
+   "fim": 16.911
+  },
+  {
+   "palavra": "Muitos",
+   "cena": 5,
+   "inicio": 17.617,
+   "fim": 17.783
+  },
+  {
+   "palavra": "peixes",
+   "cena": 5,
+   "inicio": 17.823,
+   "fim": 18.057
+  },
+  {
+   "palavra": "bombeiam",
+   "cena": 5,
+   "inicio": 18.115,
+   "fim": 18.605
+  },
+  {
+   "palavra": "essa",
+   "cena": 5,
+   "inicio": 18.663,
+   "fim": 18.797
+  },
+  {
+   "palavra": "água",
+   "cena": 5,
+   "inicio": 18.852,
+   "fim": 19.047
+  },
+  {
+   "palavra": "mexendo",
+   "cena": 5,
+   "inicio": 19.104,
+   "fim": 19.396
+  },
+  {
+   "palavra": "a",
+   "cena": 5,
+   "inicio": 19.48,
+   "fim": 19.48
+  },
+  {
+   "palavra": "boca.",
+   "cena": 5,
+   "inicio": 19.572,
+   "fim": 19.768
+  },
+  {
+   "palavra": "Mas",
+   "cena": 6,
+   "inicio": 20.243,
+   "fim": 20.497
+  },
+  {
+   "palavra": "o",
+   "cena": 6,
+   "inicio": 20.63,
+   "fim": 20.63
+  },
+  {
+   "palavra": "tubarão-branco",
+   "cena": 6,
+   "inicio": 20.72,
+   "fim": 21.328
+  },
+  {
+   "palavra": "não",
+   "cena": 6,
+   "inicio": 21.403,
+   "fim": 21.577
+  },
+  {
+   "palavra": "consegue",
+   "cena": 6,
+   "inicio": 21.648,
+   "fim": 22.032
+  },
+  {
+   "palavra": "fazer",
+   "cena": 6,
+   "inicio": 22.084,
+   "fim": 22.276
+  },
+  {
+   "palavra": "isso",
+   "cena": 6,
+   "inicio": 22.325,
+   "fim": 22.475
+  },
+  {
+   "palavra": "direito.",
+   "cena": 6,
+   "inicio": 22.52,
+   "fim": 22.76
+  },
+  {
+   "palavra": "Ele",
+   "cena": 7,
+   "inicio": 23.32,
+   "fim": 23.48
+  },
+  {
+   "palavra": "precisa",
+   "cena": 7,
+   "inicio": 23.543,
+   "fim": 23.817
+  },
+  {
+   "palavra": "nadar",
+   "cena": 7,
+   "inicio": 23.88,
+   "fim": 24.2
+  },
+  {
+   "palavra": "de",
+   "cena": 7,
+   "inicio": 24.28,
+   "fim": 24.36
+  },
+  {
+   "palavra": "boca",
+   "cena": 7,
+   "inicio": 24.42,
+   "fim": 24.54
+  },
+  {
+   "palavra": "aberta",
+   "cena": 7,
+   "inicio": 24.598,
+   "fim": 24.982
+  },
+  {
+   "palavra": "para",
+   "cena": 7,
+   "inicio": 25.047,
+   "fim": 25.212
+  },
+  {
+   "palavra": "a",
+   "cena": 7,
+   "inicio": 25.27,
+   "fim": 25.27
+  },
+  {
+   "palavra": "água",
+   "cena": 7,
+   "inicio": 25.32,
+   "fim": 25.44
+  },
+  {
+   "palavra": "entrar.",
+   "cena": 7,
+   "inicio": 25.482,
+   "fim": 25.698
+  },
+  {
+   "palavra": "Ele",
+   "cena": 8,
+   "inicio": 26.387,
+   "fim": 26.493
+  },
+  {
+   "palavra": "passa",
+   "cena": 8,
+   "inicio": 26.55,
+   "fim": 26.79
+  },
+  {
+   "palavra": "a",
+   "cena": 8,
+   "inicio": 26.92,
+   "fim": 26.92
+  },
+  {
+   "palavra": "vida",
+   "cena": 8,
+   "inicio": 27.035,
+   "fim": 27.125
+  },
+  {
+   "palavra": "inteira",
+   "cena": 8,
+   "inicio": 27.183,
+   "fim": 27.697
+  },
+  {
+   "palavra": "em",
+   "cena": 8,
+   "inicio": 27.77,
+   "fim": 27.83
+  },
+  {
+   "palavra": "movimento.",
+   "cena": 8,
+   "inicio": 27.88,
+   "fim": 28.2
+  },
+  {
+   "palavra": "Se",
+   "cena": 9,
+   "inicio": 28.94,
+   "fim": 29.1
+  },
+  {
+   "palavra": "ele",
+   "cena": 9,
+   "inicio": 29.207,
+   "fim": 29.313
+  },
+  {
+   "palavra": "para,",
+   "cena": 9,
+   "inicio": 29.378,
+   "fim": 29.602
+  },
+  {
+   "palavra": "a",
+   "cena": 9,
+   "inicio": 29.98,
+   "fim": 29.98
+  },
+  {
+   "palavra": "água",
+   "cena": 9,
+   "inicio": 30.095,
+   "fim": 30.305
+  },
+  {
+   "palavra": "para.",
+   "cena": 9,
+   "inicio": 30.39,
+   "fim": 30.69
+  },
+  {
+   "palavra": "E",
+   "cena": 9,
+   "inicio": 30.9,
+   "fim": 30.9
+  },
+  {
+   "palavra": "o",
+   "cena": 9,
+   "inicio": 31.13,
+   "fim": 31.13
+  },
+  {
+   "palavra": "oxigênio",
+   "cena": 9,
+   "inicio": 31.226,
+   "fim": 31.594
+  },
+  {
+   "palavra": "também.",
+   "cena": 9,
+   "inicio": 31.643,
+   "fim": 31.877
+  },
+  {
+   "palavra": "E",
+   "cena": 10,
+   "inicio": 32.62,
+   "fim": 32.62
+  },
+  {
+   "palavra": "tem",
+   "cena": 10,
+   "inicio": 32.75,
+   "fim": 32.87
+  },
+  {
+   "palavra": "mais:",
+   "cena": 10,
+   "inicio": 32.93,
+   "fim": 33.11
+  },
+  {
+   "palavra": "o",
+   "cena": 10,
+   "inicio": 33.58,
+   "fim": 33.58
+  },
+  {
+   "palavra": "tubarão",
+   "cena": 10,
+   "inicio": 33.666,
+   "fim": 33.974
+  },
+  {
+   "palavra": "não",
+   "cena": 10,
+   "inicio": 34.03,
+   "fim": 34.15
+  },
+  {
+   "palavra": "tem",
+   "cena": 10,
+   "inicio": 34.21,
+   "fim": 34.33
+  },
+  {
+   "palavra": "bexiga",
+   "cena": 10,
+   "inicio": 34.395,
+   "fim": 34.745
+  },
+  {
+   "palavra": "natatória,",
+   "cena": 10,
+   "inicio": 34.815,
+   "fim": 35.366
+  },
+  {
+   "palavra": "a",
+   "cena": 11,
+   "inicio": 35.85,
+   "fim": 35.85
+  },
+  {
+   "palavra": "bolsa",
+   "cena": 11,
+   "inicio": 35.928,
+   "fim": 36.152
+  },
+  {
+   "palavra": "de",
+   "cena": 11,
+   "inicio": 36.23,
+   "fim": 36.33
+  },
+  {
+   "palavra": "ar",
+   "cena": 11,
+   "inicio": 36.41,
+   "fim": 36.47
+  },
+  {
+   "palavra": "que",
+   "cena": 11,
+   "inicio": 36.517,
+   "fim": 36.583
+  },
+  {
+   "palavra": "faz",
+   "cena": 11,
+   "inicio": 36.627,
+   "fim": 36.733
+  },
+  {
+   "palavra": "outros",
+   "cena": 11,
+   "inicio": 36.778,
+   "fim": 36.962
+  },
+  {
+   "palavra": "peixes",
+   "cena": 11,
+   "inicio": 37.015,
+   "fim": 37.365
+  },
+  {
+   "palavra": "boiarem.",
+   "cena": 11,
+   "inicio": 37.434,
+   "fim": 37.846
+  },
+  {
+   "palavra": "Parado,",
+   "cena": 12,
+   "inicio": 38.667,
+   "fim": 39.133
+  },
+  {
+   "palavra": "ele",
+   "cena": 12,
+   "inicio": 39.357,
+   "fim": 39.423
+  },
+  {
+   "palavra": "tende",
+   "cena": 12,
+   "inicio": 39.48,
+   "fim": 39.8
+  },
+  {
+   "palavra": "a",
+   "cena": 12,
+   "inicio": 39.91,
+   "fim": 39.91
+  },
+  {
+   "palavra": "afundar.",
+   "cena": 12,
+   "inicio": 40.011,
+   "fim": 40.389
+  },
+  {
+   "palavra": "Para",
+   "cena": 13,
+   "inicio": 41.157,
+   "fim": 41.263
+  },
+  {
+   "palavra": "compensar,",
+   "cena": 13,
+   "inicio": 41.312,
+   "fim": 41.828
+  },
+  {
+   "palavra": "ele",
+   "cena": 13,
+   "inicio": 42.003,
+   "fim": 42.017
+  },
+  {
+   "palavra": "tem",
+   "cena": 13,
+   "inicio": 42.047,
+   "fim": 42.153
+  },
+  {
+   "palavra": "um",
+   "cena": 13,
+   "inicio": 42.22,
+   "fim": 42.3
+  },
+  {
+   "palavra": "fígado",
+   "cena": 13,
+   "inicio": 42.363,
+   "fim": 42.597
+  },
+  {
+   "palavra": "enorme,",
+   "cena": 13,
+   "inicio": 42.668,
+   "fim": 43.152
+  },
+  {
+   "palavra": "cheio",
+   "cena": 13,
+   "inicio": 43.442,
+   "fim": 43.618
+  },
+  {
+   "palavra": "de",
+   "cena": 13,
+   "inicio": 43.67,
+   "fim": 43.73
+  },
+  {
+   "palavra": "óleo.",
+   "cena": 13,
+   "inicio": 43.797,
+   "fim": 44.023
+  },
+  {
+   "palavra": "O",
+   "cena": 14,
+   "inicio": 44.49,
+   "fim": 44.49
+  },
+  {
+   "palavra": "fígado",
+   "cena": 14,
+   "inicio": 44.583,
+   "fim": 44.817
+  },
+  {
+   "palavra": "pode",
+   "cena": 14,
+   "inicio": 44.873,
+   "fim": 45.068
+  },
+  {
+   "palavra": "ser",
+   "cena": 14,
+   "inicio": 45.137,
+   "fim": 45.283
+  },
+  {
+   "palavra": "um",
+   "cena": 14,
+   "inicio": 45.34,
+   "fim": 45.441
+  },
+  {
+   "palavra": "quarto",
+   "cena": 14,
+   "inicio": 45.508,
+   "fim": 45.792
+  },
+  {
+   "palavra": "do",
+   "cena": 14,
+   "inicio": 45.88,
+   "fim": 46
+  },
+  {
+   "palavra": "peso",
+   "cena": 14,
+   "inicio": 46.088,
+   "fim": 46.252
+  },
+  {
+   "palavra": "do",
+   "cena": 14,
+   "inicio": 46.32,
+   "fim": 46.4
+  },
+  {
+   "palavra": "tubarão.",
+   "cena": 14,
+   "inicio": 46.471,
+   "fim": 46.849
+  },
+  {
+   "palavra": "E",
+   "cena": 15,
+   "inicio": 47.44,
+   "fim": 47.44
+  },
+  {
+   "palavra": "as",
+   "cena": 15,
+   "inicio": 47.625,
+   "fim": 47.675
+  },
+  {
+   "palavra": "nadadeiras",
+   "cena": 15,
+   "inicio": 47.73,
+   "fim": 48.27
+  },
+  {
+   "palavra": "funcionam",
+   "cena": 15,
+   "inicio": 48.329,
+   "fim": 48.791
+  },
+  {
+   "palavra": "como",
+   "cena": 15,
+   "inicio": 48.847,
+   "fim": 49.013
+  },
+  {
+   "palavra": "asas",
+   "cena": 15,
+   "inicio": 49.09,
+   "fim": 49.39
+  },
+  {
+   "palavra": "de",
+   "cena": 15,
+   "inicio": 49.47,
+   "fim": 49.53
+  },
+  {
+   "palavra": "avião.",
+   "cena": 15,
+   "inicio": 49.584,
+   "fim": 49.776
+  },
+  {
+   "palavra": "Mas",
+   "cena": 16,
+   "inicio": 50.397,
+   "fim": 50.703
+  },
+  {
+   "palavra": "nem",
+   "cena": 16,
+   "inicio": 50.833,
+   "fim": 51.047
+  },
+  {
+   "palavra": "todos",
+   "cena": 16,
+   "inicio": 51.126,
+   "fim": 51.334
+  },
+  {
+   "palavra": "são",
+   "cena": 16,
+   "inicio": 51.407,
+   "fim": 51.593
+  },
+  {
+   "palavra": "assim.",
+   "cena": 16,
+   "inicio": 51.66,
+   "fim": 51.82
+  },
+  {
+   "palavra": "O",
+   "cena": 17,
+   "inicio": 52.5,
+   "fim": 52.5
+  },
+  {
+   "palavra": "tubarão-lixa",
+   "cena": 17,
+   "inicio": 52.606,
+   "fim": 53.395
+  },
+  {
+   "palavra": "consegue",
+   "cena": 17,
+   "inicio": 53.619,
+   "fim": 53.881
+  },
+  {
+   "palavra": "descansar",
+   "cena": 17,
+   "inicio": 53.93,
+   "fim": 54.41
+  },
+  {
+   "palavra": "parado",
+   "cena": 17,
+   "inicio": 54.472,
+   "fim": 54.788
+  },
+  {
+   "palavra": "no",
+   "cena": 17,
+   "inicio": 54.86,
+   "fim": 54.94
+  },
+  {
+   "palavra": "fundo.",
+   "cena": 17,
+   "inicio": 55.008,
+   "fim": 55.232
+  },
+  {
+   "palavra": "Ele",
+   "cena": 18,
+   "inicio": 55.353,
+   "fim": 55.727
+  },
+  {
+   "palavra": "bombeia",
+   "cena": 18,
+   "inicio": 55.861,
+   "fim": 56.359
+  },
+  {
+   "palavra": "a",
+   "cena": 18,
+   "inicio": 56.45,
+   "fim": 56.45
+  },
+  {
+   "palavra": "água",
+   "cena": 18,
+   "inicio": 56.528,
+   "fim": 56.692
+  },
+  {
+   "palavra": "com",
+   "cena": 18,
+   "inicio": 56.747,
+   "fim": 56.853
+  },
+  {
+   "palavra": "a",
+   "cena": 18,
+   "inicio": 56.93,
+   "fim": 56.93
+  },
+  {
+   "palavra": "boca,",
+   "cena": 18,
+   "inicio": 57.015,
+   "fim": 57.225
+  },
+  {
+   "palavra": "sem",
+   "cena": 18,
+   "inicio": 57.33,
+   "fim": 57.61
+  },
+  {
+   "palavra": "precisar",
+   "cena": 18,
+   "inicio": 57.706,
+   "fim": 58.074
+  },
+  {
+   "palavra": "nadar.",
+   "cena": 18,
+   "inicio": 58.136,
+   "fim": 58.424
+  },
+  {
+   "palavra": "E",
+   "cena": 19,
+   "inicio": 59,
+   "fim": 59
+  },
+  {
+   "palavra": "alguns",
+   "cena": 19,
+   "inicio": 59.183,
+   "fim": 59.417
+  },
+  {
+   "palavra": "descansam",
+   "cena": 19,
+   "inicio": 59.471,
+   "fim": 59.969
+  },
+  {
+   "palavra": "em",
+   "cena": 19,
+   "inicio": 60.03,
+   "fim": 60.09
+  },
+  {
+   "palavra": "cavernas",
+   "cena": 19,
+   "inicio": 60.156,
+   "fim": 60.664
+  },
+  {
+   "palavra": "com",
+   "cena": 19,
+   "inicio": 60.727,
+   "fim": 60.833
+  },
+  {
+   "palavra": "correnteza,",
+   "cena": 19,
+   "inicio": 60.894,
+   "fim": 61.506
+  },
+  {
+   "palavra": "onde",
+   "cena": 20,
+   "inicio": 61.852,
+   "fim": 62.047
+  },
+  {
+   "palavra": "a",
+   "cena": 20,
+   "inicio": 62.12,
+   "fim": 62.12
+  },
+  {
+   "palavra": "própria",
+   "cena": 20,
+   "inicio": 62.184,
+   "fim": 62.476
+  },
+  {
+   "palavra": "água",
+   "cena": 20,
+   "inicio": 62.56,
+   "fim": 62.92
+  },
+  {
+   "palavra": "entra",
+   "cena": 20,
+   "inicio": 63.012,
+   "fim": 63.268
+  },
+  {
+   "palavra": "pela",
+   "cena": 20,
+   "inicio": 63.328,
+   "fim": 63.492
+  },
+  {
+   "palavra": "boca.",
+   "cena": 20,
+   "inicio": 63.558,
+   "fim": 63.782
+  },
+  {
+   "palavra": "Ou",
+   "cena": 21,
+   "inicio": 64.495,
+   "fim": 64.565
+  },
+  {
+   "palavra": "seja:",
+   "cena": 21,
+   "inicio": 64.645,
+   "fim": 64.915
+  },
+  {
+   "palavra": "tubarão",
+   "cena": 21,
+   "inicio": 65.343,
+   "fim": 65.617
+  },
+  {
+   "palavra": "parado",
+   "cena": 21,
+   "inicio": 65.68,
+   "fim": 66.08
+  },
+  {
+   "palavra": "nem",
+   "cena": 21,
+   "inicio": 66.17,
+   "fim": 66.37
+  },
+  {
+   "palavra": "sempre",
+   "cena": 21,
+   "inicio": 66.458,
+   "fim": 66.842
+  },
+  {
+   "palavra": "é",
+   "cena": 21,
+   "inicio": 66.94,
+   "fim": 66.94
+  },
+  {
+   "palavra": "tubarão",
+   "cena": 21,
+   "inicio": 67.02,
+   "fim": 67.26
+  },
+  {
+   "palavra": "morto.",
+   "cena": 21,
+   "inicio": 67.32,
+   "fim": 67.64
+  },
+  {
+   "palavra": "Depende",
+   "cena": 21,
+   "inicio": 67.907,
+   "fim": 68.233
+  },
+  {
+   "palavra": "da",
+   "cena": 21,
+   "inicio": 68.31,
+   "fim": 68.41
+  },
+  {
+   "palavra": "espécie.",
+   "cena": 21,
+   "inicio": 68.489,
+   "fim": 68.831
+  },
+  {
+   "palavra": "Você",
+   "cena": 22,
+   "inicio": 69.463,
+   "fim": 69.718
+  },
+  {
+   "palavra": "sabia",
+   "cena": 22,
+   "inicio": 69.804,
+   "fim": 70.156
+  },
+  {
+   "palavra": "que",
+   "cena": 22,
+   "inicio": 70.233,
+   "fim": 70.367
+  },
+  {
+   "palavra": "eles",
+   "cena": 22,
+   "inicio": 70.422,
+   "fim": 70.558
+  },
+  {
+   "palavra": "não",
+   "cena": 22,
+   "inicio": 70.607,
+   "fim": 70.713
+  },
+  {
+   "palavra": "podiam",
+   "cena": 22,
+   "inicio": 70.763,
+   "fim": 70.997
+  },
+  {
+   "palavra": "parar?",
+   "cena": 22,
+   "inicio": 71.04,
+   "fim": 71.2
+  },
+  {
+   "palavra": "Comenta.",
+   "cena": 22,
+   "inicio": 71.896,
+   "fim": 72.324
+  },
+  {
+   "palavra": "E",
+   "cena": 23,
+   "inicio": 72.62,
+   "fim": 72.62
+  },
+  {
+   "palavra": "segue",
+   "cena": 23,
+   "inicio": 72.914,
+   "fim": 73.186
+  },
+  {
+   "palavra": "o",
+   "cena": 23,
+   "inicio": 73.32,
+   "fim": 73.32
+  },
+  {
+   "palavra": "@quebra.padrao",
+   "cena": 23,
+   "inicio": 73.44,
+   "fim": 73.972
+  }
+ ],
+ "cenas": [
+  {
+   "inicio": 0,
+   "fim": 3.71
+  },
+  {
+   "inicio": 3.71,
+   "fim": 7.199999999999999
+  },
+  {
+   "inicio": 7.199999999999999,
+   "fim": 10.514999999999999
+  },
+  {
+   "inicio": 10.514999999999999,
+   "fim": 14.33
+  },
+  {
+   "inicio": 14.33,
+   "fim": 17.467000000000002
+  },
+  {
+   "inicio": 17.467000000000002,
+   "fim": 20.093
+  },
+  {
+   "inicio": 20.093,
+   "fim": 23.17
+  },
+  {
+   "inicio": 23.17,
+   "fim": 26.237000000000002
+  },
+  {
+   "inicio": 26.237000000000002,
+   "fim": 28.790000000000003
+  },
+  {
+   "inicio": 28.790000000000003,
+   "fim": 32.47
+  },
+  {
+   "inicio": 32.47,
+   "fim": 35.7
+  },
+  {
+   "inicio": 35.7,
+   "fim": 38.517
+  },
+  {
+   "inicio": 38.517,
+   "fim": 41.007
+  },
+  {
+   "inicio": 41.007,
+   "fim": 44.34
+  },
+  {
+   "inicio": 44.34,
+   "fim": 47.29
+  },
+  {
+   "inicio": 47.29,
+   "fim": 50.247
+  },
+  {
+   "inicio": 50.247,
+   "fim": 52.35
+  },
+  {
+   "inicio": 52.35,
+   "fim": 55.203
+  },
+  {
+   "inicio": 55.203,
+   "fim": 58.85
+  },
+  {
+   "inicio": 58.85,
+   "fim": 61.702
+  },
+  {
+   "inicio": 61.702,
+   "fim": 64.345
+  },
+  {
+   "inicio": 64.345,
+   "fim": 69.31299999999999
+  },
+  {
+   "inicio": 69.31299999999999,
+   "fim": 72.47
+  },
+  {
+   "inicio": 72.47,
+   "fim": 75.60000000000001
+  }
+ ]
+}

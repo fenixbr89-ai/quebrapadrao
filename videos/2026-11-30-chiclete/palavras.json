@@ -1,0 +1,932 @@
+[
+ {
+  "palavra": "Chiclete",
+  "inicio": 0.0,
+  "fim": 0.92
+ },
+ {
+  "palavra": "engolido",
+  "inicio": 0.92,
+  "fim": 1.4
+ },
+ {
+  "palavra": "não",
+  "inicio": 1.4,
+  "fim": 1.68
+ },
+ {
+  "palavra": "fica",
+  "inicio": 1.68,
+  "fim": 2.04
+ },
+ {
+  "palavra": "a",
+  "inicio": 2.04,
+  "fim": 2.22
+ },
+ {
+  "palavra": "7",
+  "inicio": 2.22,
+  "fim": 2.38
+ },
+ {
+  "palavra": "anos",
+  "inicio": 2.38,
+  "fim": 2.7
+ },
+ {
+  "palavra": "na",
+  "inicio": 2.7,
+  "fim": 2.92
+ },
+ {
+  "palavra": "sua",
+  "inicio": 2.92,
+  "fim": 3.14
+ },
+ {
+  "palavra": "barriga.",
+  "inicio": 3.14,
+  "fim": 3.6
+ },
+ {
+  "palavra": "Esse",
+  "inicio": 3.88,
+  "fim": 4.44
+ },
+ {
+  "palavra": "é",
+  "inicio": 4.44,
+  "fim": 4.56
+ },
+ {
+  "palavra": "um",
+  "inicio": 4.56,
+  "fim": 4.64
+ },
+ {
+  "palavra": "dos",
+  "inicio": 4.64,
+  "fim": 4.78
+ },
+ {
+  "palavra": "mitos",
+  "inicio": 4.78,
+  "fim": 5.08
+ },
+ {
+  "palavra": "mais",
+  "inicio": 5.08,
+  "fim": 5.48
+ },
+ {
+  "palavra": "repetidos",
+  "inicio": 5.48,
+  "fim": 6.14
+ },
+ {
+  "palavra": "da",
+  "inicio": 6.14,
+  "fim": 6.3
+ },
+ {
+  "palavra": "infância.",
+  "inicio": 6.3,
+  "fim": 6.76
+ },
+ {
+  "palavra": "Mascargoma",
+  "inicio": 7.5,
+  "fim": 8.08
+ },
+ {
+  "palavra": "é",
+  "inicio": 8.08,
+  "fim": 8.34
+ },
+ {
+  "palavra": "antigo.",
+  "inicio": 8.34,
+  "fim": 8.78
+ },
+ {
+  "palavra": "Os",
+  "inicio": 9.24,
+  "fim": 9.4
+ },
+ {
+  "palavra": "maias",
+  "inicio": 9.4,
+  "fim": 9.8
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.8,
+  "fim": 9.94
+ },
+ {
+  "palavra": "os",
+  "inicio": 9.94,
+  "fim": 10.04
+ },
+ {
+  "palavra": "astecas",
+  "inicio": 10.04,
+  "fim": 10.5
+ },
+ {
+  "palavra": "já",
+  "inicio": 10.5,
+  "fim": 10.76
+ },
+ {
+  "palavra": "mascavam",
+  "inicio": 10.76,
+  "fim": 11.26
+ },
+ {
+  "palavra": "resina",
+  "inicio": 11.26,
+  "fim": 11.72
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.72,
+  "fim": 11.88
+ },
+ {
+  "palavra": "árvore.",
+  "inicio": 11.88,
+  "fim": 12.18
+ },
+ {
+  "palavra": "O",
+  "inicio": 12.54,
+  "fim": 12.68
+ },
+ {
+  "palavra": "nome",
+  "inicio": 12.68,
+  "fim": 12.9
+ },
+ {
+  "palavra": "vem",
+  "inicio": 12.9,
+  "fim": 13.12
+ },
+ {
+  "palavra": "de",
+  "inicio": 13.12,
+  "fim": 13.24
+ },
+ {
+  "palavra": "ticli,",
+  "inicio": 13.24,
+  "fim": 13.68
+ },
+ {
+  "palavra": "a",
+  "inicio": 14.0,
+  "fim": 14.1
+ },
+ {
+  "palavra": "seiva",
+  "inicio": 14.1,
+  "fim": 14.42
+ },
+ {
+  "palavra": "de",
+  "inicio": 14.42,
+  "fim": 14.56
+ },
+ {
+  "palavra": "uma",
+  "inicio": 14.56,
+  "fim": 14.7
+ },
+ {
+  "palavra": "árvore",
+  "inicio": 14.7,
+  "fim": 15.06
+ },
+ {
+  "palavra": "chamada",
+  "inicio": 15.06,
+  "fim": 15.48
+ },
+ {
+  "palavra": "sapotí.",
+  "inicio": 15.48,
+  "fim": 16.08
+ },
+ {
+  "palavra": "Hoje,",
+  "inicio": 16.52,
+  "fim": 16.78
+ },
+ {
+  "palavra": "a",
+  "inicio": 17.06,
+  "fim": 17.16
+ },
+ {
+  "palavra": "maioria",
+  "inicio": 17.16,
+  "fim": 17.4
+ },
+ {
+  "palavra": "é",
+  "inicio": 17.4,
+  "fim": 17.68
+ },
+ {
+  "palavra": "feita",
+  "inicio": 17.68,
+  "fim": 17.88
+ },
+ {
+  "palavra": "de",
+  "inicio": 17.88,
+  "fim": 18.0
+ },
+ {
+  "palavra": "borracha",
+  "inicio": 18.0,
+  "fim": 18.34
+ },
+ {
+  "palavra": "sintética.",
+  "inicio": 18.34,
+  "fim": 18.88
+ },
+ {
+  "palavra": "O",
+  "inicio": 19.6,
+  "fim": 19.72
+ },
+ {
+  "palavra": "chiclete",
+  "inicio": 19.72,
+  "fim": 20.26
+ },
+ {
+  "palavra": "tem",
+  "inicio": 20.26,
+  "fim": 20.42
+ },
+ {
+  "palavra": "uma",
+  "inicio": 20.42,
+  "fim": 20.58
+ },
+ {
+  "palavra": "base",
+  "inicio": 20.58,
+  "fim": 20.98
+ },
+ {
+  "palavra": "de",
+  "inicio": 20.98,
+  "fim": 21.1
+ },
+ {
+  "palavra": "borracha",
+  "inicio": 21.1,
+  "fim": 21.58
+ },
+ {
+  "palavra": "que",
+  "inicio": 21.58,
+  "fim": 21.8
+ },
+ {
+  "palavra": "o",
+  "inicio": 21.8,
+  "fim": 21.9
+ },
+ {
+  "palavra": "corpo",
+  "inicio": 21.9,
+  "fim": 22.1
+ },
+ {
+  "palavra": "não",
+  "inicio": 22.1,
+  "fim": 22.38
+ },
+ {
+  "palavra": "digere.",
+  "inicio": 22.38,
+  "fim": 22.78
+ },
+ {
+  "palavra": "O",
+  "inicio": 23.26,
+  "fim": 23.44
+ },
+ {
+  "palavra": "açúcar",
+  "inicio": 23.44,
+  "fim": 23.84
+ },
+ {
+  "palavra": "e",
+  "inicio": 23.84,
+  "fim": 23.98
+ },
+ {
+  "palavra": "o",
+  "inicio": 23.98,
+  "fim": 24.02
+ },
+ {
+  "palavra": "sabor",
+  "inicio": 24.02,
+  "fim": 24.24
+ },
+ {
+  "palavra": "são",
+  "inicio": 24.24,
+  "fim": 24.5
+ },
+ {
+  "palavra": "absorvidos",
+  "inicio": 24.5,
+  "fim": 25.08
+ },
+ {
+  "palavra": "normalmente.",
+  "inicio": 25.08,
+  "fim": 25.48
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 26.12,
+  "fim": 26.44
+ },
+ {
+  "palavra": "não",
+  "inicio": 26.44,
+  "fim": 26.6
+ },
+ {
+  "palavra": "digerir",
+  "inicio": 26.6,
+  "fim": 27.06
+ },
+ {
+  "palavra": "não",
+  "inicio": 27.06,
+  "fim": 27.4
+ },
+ {
+  "palavra": "significa",
+  "inicio": 27.4,
+  "fim": 27.98
+ },
+ {
+  "palavra": "ficar",
+  "inicio": 27.98,
+  "fim": 28.24
+ },
+ {
+  "palavra": "preso.",
+  "inicio": 28.24,
+  "fim": 28.8
+ },
+ {
+  "palavra": "O",
+  "inicio": 28.8,
+  "fim": 29.3
+ },
+ {
+  "palavra": "intestino",
+  "inicio": 29.3,
+  "fim": 29.72
+ },
+ {
+  "palavra": "empurra",
+  "inicio": 29.72,
+  "fim": 30.14
+ },
+ {
+  "palavra": "tudo",
+  "inicio": 30.14,
+  "fim": 30.48
+ },
+ {
+  "palavra": "para",
+  "inicio": 30.48,
+  "fim": 30.7
+ },
+ {
+  "palavra": "frente",
+  "inicio": 30.7,
+  "fim": 31.0
+ },
+ {
+  "palavra": "com",
+  "inicio": 31.0,
+  "fim": 31.26
+ },
+ {
+  "palavra": "ondas",
+  "inicio": 31.26,
+  "fim": 31.66
+ },
+ {
+  "palavra": "de",
+  "inicio": 31.66,
+  "fim": 31.82
+ },
+ {
+  "palavra": "contração.",
+  "inicio": 31.82,
+  "fim": 32.46
+ },
+ {
+  "palavra": "Esse",
+  "inicio": 32.76,
+  "fim": 33.14
+ },
+ {
+  "palavra": "movimento",
+  "inicio": 33.14,
+  "fim": 33.44
+ },
+ {
+  "palavra": "se",
+  "inicio": 33.44,
+  "fim": 33.78
+ },
+ {
+  "palavra": "chama",
+  "inicio": 33.78,
+  "fim": 34.02
+ },
+ {
+  "palavra": "peristaltismo,",
+  "inicio": 34.02,
+  "fim": 34.98
+ },
+ {
+  "palavra": "igual",
+  "inicio": 35.28,
+  "fim": 35.68
+ },
+ {
+  "palavra": "a",
+  "inicio": 35.68,
+  "fim": 35.9
+ },
+ {
+  "palavra": "sementes",
+  "inicio": 35.9,
+  "fim": 36.36
+ },
+ {
+  "palavra": "e",
+  "inicio": 36.36,
+  "fim": 36.48
+ },
+ {
+  "palavra": "fibras",
+  "inicio": 36.48,
+  "fim": 36.84
+ },
+ {
+  "palavra": "que",
+  "inicio": 36.84,
+  "fim": 37.06
+ },
+ {
+  "palavra": "a",
+  "inicio": 37.06,
+  "fim": 37.14
+ },
+ {
+  "palavra": "gente",
+  "inicio": 37.14,
+  "fim": 37.34
+ },
+ {
+  "palavra": "também",
+  "inicio": 37.34,
+  "fim": 37.82
+ },
+ {
+  "palavra": "não",
+  "inicio": 37.82,
+  "fim": 37.98
+ },
+ {
+  "palavra": "digere.",
+  "inicio": 37.98,
+  "fim": 38.34
+ },
+ {
+  "palavra": "Em",
+  "inicio": 38.82,
+  "fim": 39.0
+ },
+ {
+  "palavra": "poucos",
+  "inicio": 39.0,
+  "fim": 39.32
+ },
+ {
+  "palavra": "dias,",
+  "inicio": 39.32,
+  "fim": 39.58
+ },
+ {
+  "palavra": "o",
+  "inicio": 39.86,
+  "fim": 39.86
+ },
+ {
+  "palavra": "chiclete",
+  "inicio": 39.86,
+  "fim": 40.3
+ },
+ {
+  "palavra": "sai",
+  "inicio": 40.3,
+  "fim": 40.46
+ },
+ {
+  "palavra": "do",
+  "inicio": 40.46,
+  "fim": 40.6
+ },
+ {
+  "palavra": "corpo,",
+  "inicio": 40.6,
+  "fim": 40.9
+ },
+ {
+  "palavra": "não",
+  "inicio": 41.26,
+  "fim": 41.4
+ },
+ {
+  "palavra": "7",
+  "inicio": 41.4,
+  "fim": 41.74
+ },
+ {
+  "palavra": "anos,",
+  "inicio": 41.74,
+  "fim": 42.06
+ },
+ {
+  "palavra": "alguns",
+  "inicio": 42.4,
+  "fim": 42.82
+ },
+ {
+  "palavra": "dias.",
+  "inicio": 42.82,
+  "fim": 43.18
+ },
+ {
+  "palavra": "O",
+  "inicio": 44.04,
+  "fim": 44.18
+ },
+ {
+  "palavra": "perigo",
+  "inicio": 44.18,
+  "fim": 44.52
+ },
+ {
+  "palavra": "é",
+  "inicio": 44.52,
+  "fim": 44.7
+ },
+ {
+  "palavra": "engolir",
+  "inicio": 44.7,
+  "fim": 45.02
+ },
+ {
+  "palavra": "muitos,",
+  "inicio": 45.02,
+  "fim": 45.56
+ },
+ {
+  "palavra": "muitas",
+  "inicio": 45.66,
+  "fim": 45.98
+ },
+ {
+  "palavra": "vezes.",
+  "inicio": 45.98,
+  "fim": 46.36
+ },
+ {
+  "palavra": "Médicos",
+  "inicio": 47.08,
+  "fim": 47.46
+ },
+ {
+  "palavra": "americanos",
+  "inicio": 47.46,
+  "fim": 48.06
+ },
+ {
+  "palavra": "descreveram",
+  "inicio": 48.06,
+  "fim": 48.6
+ },
+ {
+  "palavra": "crianças",
+  "inicio": 48.6,
+  "fim": 49.02
+ },
+ {
+  "palavra": "que",
+  "inicio": 49.02,
+  "fim": 49.28
+ },
+ {
+  "palavra": "engoliam",
+  "inicio": 49.28,
+  "fim": 49.6
+ },
+ {
+  "palavra": "vários",
+  "inicio": 49.6,
+  "fim": 50.0
+ },
+ {
+  "palavra": "por",
+  "inicio": 50.0,
+  "fim": 50.22
+ },
+ {
+  "palavra": "dia.",
+  "inicio": 50.22,
+  "fim": 50.44
+ },
+ {
+  "palavra": "Médicos",
+  "inicio": 50.94,
+  "fim": 51.44
+ },
+ {
+  "palavra": "já",
+  "inicio": 51.44,
+  "fim": 51.68
+ },
+ {
+  "palavra": "relataram",
+  "inicio": 51.68,
+  "fim": 52.14
+ },
+ {
+  "palavra": "crianças",
+  "inicio": 52.14,
+  "fim": 52.44
+ },
+ {
+  "palavra": "com",
+  "inicio": 52.44,
+  "fim": 52.76
+ },
+ {
+  "palavra": "o",
+  "inicio": 52.76,
+  "fim": 52.86
+ },
+ {
+  "palavra": "intestino",
+  "inicio": 52.86,
+  "fim": 53.22
+ },
+ {
+  "palavra": "entupido",
+  "inicio": 53.22,
+  "fim": 53.76
+ },
+ {
+  "palavra": "por",
+  "inicio": 53.76,
+  "fim": 53.98
+ },
+ {
+  "palavra": "isso.",
+  "inicio": 53.98,
+  "fim": 54.2
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 54.66,
+  "fim": 54.88
+ },
+ {
+  "palavra": "um",
+  "inicio": 54.88,
+  "fim": 55.06
+ },
+ {
+  "palavra": "chiclete",
+  "inicio": 55.06,
+  "fim": 55.44
+ },
+ {
+  "palavra": "engolido",
+  "inicio": 55.44,
+  "fim": 55.82
+ },
+ {
+  "palavra": "sem",
+  "inicio": 55.82,
+  "fim": 56.1
+ },
+ {
+  "palavra": "querer",
+  "inicio": 56.1,
+  "fim": 56.38
+ },
+ {
+  "palavra": "não",
+  "inicio": 56.38,
+  "fim": 56.76
+ },
+ {
+  "palavra": "é",
+  "inicio": 56.76,
+  "fim": 56.92
+ },
+ {
+  "palavra": "problema.",
+  "inicio": 56.92,
+  "fim": 57.24
+ },
+ {
+  "palavra": "De",
+  "inicio": 57.24,
+  "fim": 57.92
+ },
+ {
+  "palavra": "vez",
+  "inicio": 57.92,
+  "fim": 58.08
+ },
+ {
+  "palavra": "em",
+  "inicio": 58.08,
+  "fim": 58.18
+ },
+ {
+  "palavra": "quando,",
+  "inicio": 58.18,
+  "fim": 58.44
+ },
+ {
+  "palavra": "não",
+  "inicio": 58.62,
+  "fim": 58.7
+ },
+ {
+  "palavra": "faz",
+  "inicio": 58.7,
+  "fim": 58.86
+ },
+ {
+  "palavra": "mal",
+  "inicio": 58.86,
+  "fim": 59.04
+ },
+ {
+  "palavra": "nenhum.",
+  "inicio": 59.04,
+  "fim": 59.24
+ },
+ {
+  "palavra": "Só",
+  "inicio": 59.74,
+  "fim": 59.88
+ },
+ {
+  "palavra": "não",
+  "inicio": 59.88,
+  "fim": 60.0
+ },
+ {
+  "palavra": "vira",
+  "inicio": 60.0,
+  "fim": 60.24
+ },
+ {
+  "palavra": "hábito.",
+  "inicio": 60.24,
+  "fim": 60.54
+ },
+ {
+  "palavra": "O",
+  "inicio": 61.24,
+  "fim": 61.4
+ },
+ {
+  "palavra": "mito",
+  "inicio": 61.4,
+  "fim": 61.7
+ },
+ {
+  "palavra": "provavelmente",
+  "inicio": 61.7,
+  "fim": 62.22
+ },
+ {
+  "palavra": "surgiu",
+  "inicio": 62.22,
+  "fim": 62.68
+ },
+ {
+  "palavra": "para",
+  "inicio": 62.68,
+  "fim": 62.8
+ },
+ {
+  "palavra": "as",
+  "inicio": 62.8,
+  "fim": 62.92
+ },
+ {
+  "palavra": "crianças",
+  "inicio": 62.92,
+  "fim": 63.12
+ },
+ {
+  "palavra": "pararem",
+  "inicio": 63.12,
+  "fim": 63.72
+ },
+ {
+  "palavra": "de",
+  "inicio": 63.72,
+  "fim": 63.86
+ },
+ {
+  "palavra": "engolir.",
+  "inicio": 63.86,
+  "fim": 64.16
+ },
+ {
+  "palavra": "Quem",
+  "inicio": 64.74,
+  "fim": 64.98
+ },
+ {
+  "palavra": "te",
+  "inicio": 64.98,
+  "fim": 65.08
+ },
+ {
+  "palavra": "contou",
+  "inicio": 65.08,
+  "fim": 65.36
+ },
+ {
+  "palavra": "esse",
+  "inicio": 65.36,
+  "fim": 65.48
+ },
+ {
+  "palavra": "mito?",
+  "inicio": 65.48,
+  "fim": 65.82
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 66.3,
+  "fim": 66.56
+ },
+ {
+  "palavra": "e",
+  "inicio": 66.56,
+  "fim": 67.12
+ },
+ {
+  "palavra": "segue",
+  "inicio": 67.12,
+  "fim": 67.42
+ },
+ {
+  "palavra": "o",
+  "inicio": 67.42,
+  "fim": 67.56
+ },
+ {
+  "palavra": "Quebra",
+  "inicio": 67.56,
+  "fim": 67.84
+ },
+ {
+  "palavra": "Padrão.",
+  "inicio": 67.84,
+  "fim": 68.16
+ }
+]

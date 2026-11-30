@@ -1,0 +1,1324 @@
+{
+ "duracaoAudio": 70.28,
+ "divergencia": 0.007,
+ "palavras": [
+  {
+   "palavra": "O",
+   "cena": 0,
+   "inicio": 0.2,
+   "fim": 0.2
+  },
+  {
+   "palavra": "avião",
+   "cena": 0,
+   "inicio": 0.428,
+   "fim": 0.652
+  },
+  {
+   "palavra": "voa",
+   "cena": 0,
+   "inicio": 0.737,
+   "fim": 0.963
+  },
+  {
+   "palavra": "lá",
+   "cena": 0,
+   "inicio": 1.09,
+   "fim": 1.23
+  },
+  {
+   "palavra": "no",
+   "cena": 0,
+   "inicio": 1.345,
+   "fim": 1.435
+  },
+  {
+   "palavra": "alto",
+   "cena": 0,
+   "inicio": 1.518,
+   "fim": 1.743
+  },
+  {
+   "palavra": "para",
+   "cena": 0,
+   "inicio": 1.81,
+   "fim": 1.99
+  },
+  {
+   "palavra": "gastar",
+   "cena": 0,
+   "inicio": 2.055,
+   "fim": 2.405
+  },
+  {
+   "palavra": "menos.",
+   "cena": 0,
+   "inicio": 2.472,
+   "fim": 2.728
+  },
+  {
+   "palavra": "Um",
+   "cena": 1,
+   "inicio": 3.355,
+   "fim": 3.505
+  },
+  {
+   "palavra": "voo",
+   "cena": 1,
+   "inicio": 3.617,
+   "fim": 3.763
+  },
+  {
+   "palavra": "comercial",
+   "cena": 1,
+   "inicio": 3.822,
+   "fim": 4.178
+  },
+  {
+   "palavra": "costuma",
+   "cena": 1,
+   "inicio": 4.231,
+   "fim": 4.609
+  },
+  {
+   "palavra": "subir",
+   "cena": 1,
+   "inicio": 4.664,
+   "fim": 4.856
+  },
+  {
+   "palavra": "a",
+   "cena": 1,
+   "inicio": 4.97,
+   "fim": 4.97
+  },
+  {
+   "palavra": "uns",
+   "cena": 1,
+   "inicio": 5.08,
+   "fim": 5.16
+  },
+  {
+   "palavra": "10",
+   "cena": 1,
+   "inicio": 5.26,
+   "fim": 5.42
+  },
+  {
+   "palavra": "a",
+   "cena": 1,
+   "inicio": 5.62,
+   "fim": 5.62
+  },
+  {
+   "palavra": "12",
+   "cena": 1,
+   "inicio": 5.835,
+   "fim": 6.025
+  },
+  {
+   "palavra": "quilômetros.",
+   "cena": 1,
+   "inicio": 6.147,
+   "fim": 6.693
+  },
+  {
+   "palavra": "São",
+   "cena": 2,
+   "inicio": 7.003,
+   "fim": 7.177
+  },
+  {
+   "palavra": "uns",
+   "cena": 2,
+   "inicio": 7.25,
+   "fim": 7.37
+  },
+  {
+   "palavra": "35",
+   "cena": 2,
+   "inicio": 7.46,
+   "fim": 7.58
+  },
+  {
+   "palavra": "mil",
+   "cena": 2,
+   "inicio": 7.707,
+   "fim": 7.973
+  },
+  {
+   "palavra": "pés,",
+   "cena": 2,
+   "inicio": 8.09,
+   "fim": 8.29
+  },
+  {
+   "palavra": "a",
+   "cena": 2,
+   "inicio": 8.58,
+   "fim": 8.58
+  },
+  {
+   "palavra": "medida",
+   "cena": 2,
+   "inicio": 8.652,
+   "fim": 8.768
+  },
+  {
+   "palavra": "que",
+   "cena": 2,
+   "inicio": 8.82,
+   "fim": 8.98
+  },
+  {
+   "palavra": "os",
+   "cena": 2,
+   "inicio": 9.05,
+   "fim": 9.11
+  },
+  {
+   "palavra": "pilotos",
+   "cena": 2,
+   "inicio": 9.167,
+   "fim": 9.493
+  },
+  {
+   "palavra": "usam.",
+   "cena": 2,
+   "inicio": 9.563,
+   "fim": 9.817
+  },
+  {
+   "palavra": "É",
+   "cena": 3,
+   "inicio": 10.32,
+   "fim": 10.32
+  },
+  {
+   "palavra": "mais",
+   "cena": 3,
+   "inicio": 10.475,
+   "fim": 10.685
+  },
+  {
+   "palavra": "alto",
+   "cena": 3,
+   "inicio": 10.765,
+   "fim": 11.035
+  },
+  {
+   "palavra": "que",
+   "cena": 3,
+   "inicio": 11.107,
+   "fim": 11.213
+  },
+  {
+   "palavra": "o",
+   "cena": 3,
+   "inicio": 11.29,
+   "fim": 11.29
+  },
+  {
+   "palavra": "Monte",
+   "cena": 3,
+   "inicio": 11.36,
+   "fim": 11.52
+  },
+  {
+   "palavra": "Everest.",
+   "cena": 3,
+   "inicio": 11.563,
+   "fim": 11.837
+  },
+  {
+   "palavra": "Lá",
+   "cena": 4,
+   "inicio": 12.555,
+   "fim": 12.625
+  },
+  {
+   "palavra": "em",
+   "cena": 4,
+   "inicio": 12.695,
+   "fim": 12.765
+  },
+  {
+   "palavra": "cima,",
+   "cena": 4,
+   "inicio": 12.833,
+   "fim": 13.027
+  },
+  {
+   "palavra": "o",
+   "cena": 4,
+   "inicio": 13.39,
+   "fim": 13.39
+  },
+  {
+   "palavra": "ar",
+   "cena": 4,
+   "inicio": 13.425,
+   "fim": 13.475
+  },
+  {
+   "palavra": "é",
+   "cena": 4,
+   "inicio": 13.56,
+   "fim": 13.56
+  },
+  {
+   "palavra": "três",
+   "cena": 4,
+   "inicio": 13.665,
+   "fim": 13.935
+  },
+  {
+   "palavra": "vezes",
+   "cena": 4,
+   "inicio": 14.024,
+   "fim": 14.376
+  },
+  {
+   "palavra": "mais",
+   "cena": 4,
+   "inicio": 14.463,
+   "fim": 14.717
+  },
+  {
+   "palavra": "ralo.",
+   "cena": 4,
+   "inicio": 14.81,
+   "fim": 15.11
+  },
+  {
+   "palavra": "Menos",
+   "cena": 5,
+   "inicio": 15.622,
+   "fim": 15.958
+  },
+  {
+   "palavra": "resistência,",
+   "cena": 5,
+   "inicio": 16.023,
+   "fim": 16.477
+  },
+  {
+   "palavra": "menos",
+   "cena": 5,
+   "inicio": 16.93,
+   "fim": 17.17
+  },
+  {
+   "palavra": "combustível.",
+   "cena": 5,
+   "inicio": 17.224,
+   "fim": 17.696
+  },
+  {
+   "palavra": "E",
+   "cena": 6,
+   "inicio": 18.3,
+   "fim": 18.3
+  },
+  {
+   "palavra": "os",
+   "cena": 6,
+   "inicio": 18.42,
+   "fim": 18.46
+  },
+  {
+   "palavra": "motores",
+   "cena": 6,
+   "inicio": 18.501,
+   "fim": 18.759
+  },
+  {
+   "palavra": "a",
+   "cena": 6,
+   "inicio": 18.88,
+   "fim": 18.88
+  },
+  {
+   "palavra": "jato",
+   "cena": 6,
+   "inicio": 19.023,
+   "fim": 19.277
+  },
+  {
+   "palavra": "rendem",
+   "cena": 6,
+   "inicio": 19.352,
+   "fim": 19.668
+  },
+  {
+   "palavra": "mais",
+   "cena": 6,
+   "inicio": 19.742,
+   "fim": 19.997
+  },
+  {
+   "palavra": "no",
+   "cena": 6,
+   "inicio": 20.085,
+   "fim": 20.175
+  },
+  {
+   "palavra": "ar",
+   "cena": 6,
+   "inicio": 20.25,
+   "fim": 20.31
+  },
+  {
+   "palavra": "frio.",
+   "cena": 6,
+   "inicio": 20.37,
+   "fim": 20.55
+  },
+  {
+   "palavra": "Também",
+   "cena": 7,
+   "inicio": 21.038,
+   "fim": 21.422
+  },
+  {
+   "palavra": "é",
+   "cena": 7,
+   "inicio": 21.53,
+   "fim": 21.53
+  },
+  {
+   "palavra": "acima",
+   "cena": 7,
+   "inicio": 21.632,
+   "fim": 21.888
+  },
+  {
+   "palavra": "da",
+   "cena": 7,
+   "inicio": 21.965,
+   "fim": 22.055
+  },
+  {
+   "palavra": "maioria",
+   "cena": 7,
+   "inicio": 22.124,
+   "fim": 22.416
+  },
+  {
+   "palavra": "das",
+   "cena": 7,
+   "inicio": 22.49,
+   "fim": 22.69
+  },
+  {
+   "palavra": "nuvens",
+   "cena": 7,
+   "inicio": 22.773,
+   "fim": 23.107
+  },
+  {
+   "palavra": "e",
+   "cena": 7,
+   "inicio": 23.25,
+   "fim": 23.25
+  },
+  {
+   "palavra": "tempestades.",
+   "cena": 7,
+   "inicio": 23.385,
+   "fim": 23.875
+  },
+  {
+   "palavra": "Menos",
+   "cena": 8,
+   "inicio": 24.314,
+   "fim": 24.586
+  },
+  {
+   "palavra": "turbulência,",
+   "cena": 8,
+   "inicio": 24.641,
+   "fim": 25.059
+  },
+  {
+   "palavra": "voo",
+   "cena": 8,
+   "inicio": 25.683,
+   "fim": 25.857
+  },
+  {
+   "palavra": "mais",
+   "cena": 8,
+   "inicio": 25.925,
+   "fim": 26.075
+  },
+  {
+   "palavra": "tranquilo.",
+   "cena": 8,
+   "inicio": 26.126,
+   "fim": 26.534
+  },
+  {
+   "palavra": "Lá",
+   "cena": 9,
+   "inicio": 26.735,
+   "fim": 27.085
+  },
+  {
+   "palavra": "fora,",
+   "cena": 9,
+   "inicio": 27.295,
+   "fim": 27.505
+  },
+  {
+   "palavra": "a",
+   "cena": 9,
+   "inicio": 27.82,
+   "fim": 27.82
+  },
+  {
+   "palavra": "temperatura",
+   "cena": 9,
+   "inicio": 27.879,
+   "fim": 28.261
+  },
+  {
+   "palavra": "fica",
+   "cena": 9,
+   "inicio": 28.315,
+   "fim": 28.525
+  },
+  {
+   "palavra": "perto",
+   "cena": 9,
+   "inicio": 28.598,
+   "fim": 28.902
+  },
+  {
+   "palavra": "de",
+   "cena": 9,
+   "inicio": 28.985,
+   "fim": 29.075
+  },
+  {
+   "palavra": "menos",
+   "cena": 9,
+   "inicio": 29.15,
+   "fim": 29.39
+  },
+  {
+   "palavra": "50",
+   "cena": 9,
+   "inicio": 29.56,
+   "fim": 29.84
+  },
+  {
+   "palavra": "graus.",
+   "cena": 9,
+   "inicio": 30.036,
+   "fim": 30.484
+  },
+  {
+   "palavra": "O",
+   "cena": 10,
+   "inicio": 30.99,
+   "fim": 30.99
+  },
+  {
+   "palavra": "ar",
+   "cena": 10,
+   "inicio": 31.14,
+   "fim": 31.18
+  },
+  {
+   "palavra": "da",
+   "cena": 10,
+   "inicio": 31.225,
+   "fim": 31.275
+  },
+  {
+   "palavra": "cabine",
+   "cena": 10,
+   "inicio": 31.332,
+   "fim": 31.648
+  },
+  {
+   "palavra": "chega",
+   "cena": 10,
+   "inicio": 31.696,
+   "fim": 31.824
+  },
+  {
+   "palavra": "a",
+   "cena": 10,
+   "inicio": 31.92,
+   "fim": 31.92
+  },
+  {
+   "palavra": "ficar",
+   "cena": 10,
+   "inicio": 32.01,
+   "fim": 32.09
+  },
+  {
+   "palavra": "mais",
+   "cena": 10,
+   "inicio": 32.135,
+   "fim": 32.345
+  },
+  {
+   "palavra": "seco",
+   "cena": 10,
+   "inicio": 32.425,
+   "fim": 32.695
+  },
+  {
+   "palavra": "que",
+   "cena": 10,
+   "inicio": 32.757,
+   "fim": 32.823
+  },
+  {
+   "palavra": "um",
+   "cena": 10,
+   "inicio": 32.855,
+   "fim": 32.885
+  },
+  {
+   "palavra": "deserto.",
+   "cena": 10,
+   "inicio": 32.941,
+   "fim": 33.439
+  },
+  {
+   "palavra": "E",
+   "cena": 11,
+   "inicio": 33.83,
+   "fim": 33.83
+  },
+  {
+   "palavra": "não",
+   "cena": 11,
+   "inicio": 33.96,
+   "fim": 34.04
+  },
+  {
+   "palavra": "daria",
+   "cena": 11,
+   "inicio": 34.088,
+   "fim": 34.312
+  },
+  {
+   "palavra": "para",
+   "cena": 11,
+   "inicio": 34.355,
+   "fim": 34.445
+  },
+  {
+   "palavra": "respirar.",
+   "cena": 11,
+   "inicio": 34.486,
+   "fim": 34.854
+  },
+  {
+   "palavra": "Por",
+   "cena": 12,
+   "inicio": 35.353,
+   "fim": 35.567
+  },
+  {
+   "palavra": "isso",
+   "cena": 12,
+   "inicio": 35.648,
+   "fim": 35.813
+  },
+  {
+   "palavra": "a",
+   "cena": 12,
+   "inicio": 36,
+   "fim": 36
+  },
+  {
+   "palavra": "cabine",
+   "cena": 12,
+   "inicio": 36.025,
+   "fim": 36.275
+  },
+  {
+   "palavra": "é",
+   "cena": 12,
+   "inicio": 36.36,
+   "fim": 36.36
+  },
+  {
+   "palavra": "pressurizada,",
+   "cena": 12,
+   "inicio": 36.45,
+   "fim": 37.11
+  },
+  {
+   "palavra": "como",
+   "cena": 13,
+   "inicio": 37.545,
+   "fim": 37.695
+  },
+  {
+   "palavra": "se",
+   "cena": 13,
+   "inicio": 37.75,
+   "fim": 37.81
+  },
+  {
+   "palavra": "você",
+   "cena": 13,
+   "inicio": 37.87,
+   "fim": 38.05
+  },
+  {
+   "palavra": "estivesse",
+   "cena": 13,
+   "inicio": 38.103,
+   "fim": 38.477
+  },
+  {
+   "palavra": "numa",
+   "cena": 13,
+   "inicio": 38.54,
+   "fim": 38.78
+  },
+  {
+   "palavra": "montanha",
+   "cena": 13,
+   "inicio": 38.859,
+   "fim": 39.401
+  },
+  {
+   "palavra": "de",
+   "cena": 13,
+   "inicio": 39.495,
+   "fim": 39.605
+  },
+  {
+   "palavra": "uns",
+   "cena": 13,
+   "inicio": 39.683,
+   "fim": 39.777
+  },
+  {
+   "palavra": "2",
+   "cena": 13,
+   "inicio": 39.94,
+   "fim": 39.94
+  },
+  {
+   "palavra": "mil",
+   "cena": 13,
+   "inicio": 40.11,
+   "fim": 40.23
+  },
+  {
+   "palavra": "metros.",
+   "cena": 13,
+   "inicio": 40.29,
+   "fim": 40.59
+  },
+  {
+   "palavra": "É",
+   "cena": 14,
+   "inicio": 41.24,
+   "fim": 41.24
+  },
+  {
+   "palavra": "por",
+   "cena": 14,
+   "inicio": 41.35,
+   "fim": 41.47
+  },
+  {
+   "palavra": "isso",
+   "cena": 14,
+   "inicio": 41.528,
+   "fim": 41.692
+  },
+  {
+   "palavra": "que",
+   "cena": 14,
+   "inicio": 41.74,
+   "fim": 41.82
+  },
+  {
+   "palavra": "o",
+   "cena": 14,
+   "inicio": 41.88,
+   "fim": 41.88
+  },
+  {
+   "palavra": "seu",
+   "cena": 14,
+   "inicio": 41.937,
+   "fim": 42.003
+  },
+  {
+   "palavra": "ouvido",
+   "cena": 14,
+   "inicio": 42.043,
+   "fim": 42.277
+  },
+  {
+   "palavra": "entope",
+   "cena": 14,
+   "inicio": 42.327,
+   "fim": 42.593
+  },
+  {
+   "palavra": "na",
+   "cena": 14,
+   "inicio": 42.675,
+   "fim": 42.785
+  },
+  {
+   "palavra": "subida",
+   "cena": 14,
+   "inicio": 42.875,
+   "fim": 43.225
+  },
+  {
+   "palavra": "e",
+   "cena": 14,
+   "inicio": 43.44,
+   "fim": 43.44
+  },
+  {
+   "palavra": "na",
+   "cena": 14,
+   "inicio": 43.697,
+   "fim": 43.748
+  },
+  {
+   "palavra": "descida.",
+   "cena": 14,
+   "inicio": 43.799,
+   "fim": 44.054
+  },
+  {
+   "palavra": "E",
+   "cena": 15,
+   "inicio": 44.71,
+   "fim": 44.71
+  },
+  {
+   "palavra": "o",
+   "cena": 15,
+   "inicio": 44.85,
+   "fim": 44.85
+  },
+  {
+   "palavra": "pacote",
+   "cena": 15,
+   "inicio": 44.907,
+   "fim": 45.173
+  },
+  {
+   "palavra": "de",
+   "cena": 15,
+   "inicio": 45.24,
+   "fim": 45.32
+  },
+  {
+   "palavra": "salgadinho",
+   "cena": 15,
+   "inicio": 45.385,
+   "fim": 45.895
+  },
+  {
+   "palavra": "incha",
+   "cena": 15,
+   "inicio": 45.965,
+   "fim": 46.245
+  },
+  {
+   "palavra": "no",
+   "cena": 15,
+   "inicio": 46.315,
+   "fim": 46.385
+  },
+  {
+   "palavra": "avião.",
+   "cena": 15,
+   "inicio": 46.444,
+   "fim": 46.636
+  },
+  {
+   "palavra": "Mas",
+   "cena": 16,
+   "inicio": 47.323,
+   "fim": 47.497
+  },
+  {
+   "palavra": "também",
+   "cena": 16,
+   "inicio": 47.563,
+   "fim": 47.797
+  },
+  {
+   "palavra": "não",
+   "cena": 16,
+   "inicio": 47.85,
+   "fim": 47.97
+  },
+  {
+   "palavra": "dá",
+   "cena": 16,
+   "inicio": 48.045,
+   "fim": 48.135
+  },
+  {
+   "palavra": "para",
+   "cena": 16,
+   "inicio": 48.195,
+   "fim": 48.285
+  },
+  {
+   "palavra": "subir",
+   "cena": 16,
+   "inicio": 48.32,
+   "fim": 48.48
+  },
+  {
+   "palavra": "demais.",
+   "cena": 16,
+   "inicio": 48.518,
+   "fim": 48.702
+  },
+  {
+   "palavra": "Se",
+   "cena": 17,
+   "inicio": 49.305,
+   "fim": 49.395
+  },
+  {
+   "palavra": "o",
+   "cena": 17,
+   "inicio": 49.48,
+   "fim": 49.48
+  },
+  {
+   "palavra": "ar",
+   "cena": 17,
+   "inicio": 49.545,
+   "fim": 49.595
+  },
+  {
+   "palavra": "fica",
+   "cena": 17,
+   "inicio": 49.64,
+   "fim": 49.76
+  },
+  {
+   "palavra": "ralo",
+   "cena": 17,
+   "inicio": 49.82,
+   "fim": 50.06
+  },
+  {
+   "palavra": "demais,",
+   "cena": 17,
+   "inicio": 50.123,
+   "fim": 50.357
+  },
+  {
+   "palavra": "as",
+   "cena": 17,
+   "inicio": 50.885,
+   "fim": 50.975
+  },
+  {
+   "palavra": "asas",
+   "cena": 17,
+   "inicio": 51.06,
+   "fim": 51.3
+  },
+  {
+   "palavra": "e",
+   "cena": 17,
+   "inicio": 51.4,
+   "fim": 51.4
+  },
+  {
+   "palavra": "os",
+   "cena": 17,
+   "inicio": 51.485,
+   "fim": 51.535
+  },
+  {
+   "palavra": "motores",
+   "cena": 17,
+   "inicio": 51.583,
+   "fim": 51.857
+  },
+  {
+   "palavra": "perdem",
+   "cena": 17,
+   "inicio": 51.908,
+   "fim": 52.192
+  },
+  {
+   "palavra": "força.",
+   "cena": 17,
+   "inicio": 52.254,
+   "fim": 52.526
+  },
+  {
+   "palavra": "O",
+   "cena": 18,
+   "inicio": 53.17,
+   "fim": 53.17
+  },
+  {
+   "palavra": "Concorde",
+   "cena": 18,
+   "inicio": 53.27,
+   "fim": 53.69
+  },
+  {
+   "palavra": "voava",
+   "cena": 18,
+   "inicio": 53.758,
+   "fim": 54.062
+  },
+  {
+   "palavra": "a",
+   "cena": 18,
+   "inicio": 54.16,
+   "fim": 54.16
+  },
+  {
+   "palavra": "18",
+   "cena": 18,
+   "inicio": 54.325,
+   "fim": 54.535
+  },
+  {
+   "palavra": "quilômetros,",
+   "cena": 18,
+   "inicio": 54.669,
+   "fim": 55.251
+  },
+  {
+   "palavra": "mas",
+   "cena": 18,
+   "inicio": 55.377,
+   "fim": 55.763
+  },
+  {
+   "palavra": "gastava",
+   "cena": 18,
+   "inicio": 55.893,
+   "fim": 56.287
+  },
+  {
+   "palavra": "muito",
+   "cena": 18,
+   "inicio": 56.35,
+   "fim": 56.59
+  },
+  {
+   "palavra": "mais.",
+   "cena": 18,
+   "inicio": 56.65,
+   "fim": 56.83
+  },
+  {
+   "palavra": "Já",
+   "cena": 19,
+   "inicio": 57.56,
+   "fim": 57.68
+  },
+  {
+   "palavra": "aviões",
+   "cena": 19,
+   "inicio": 57.765,
+   "fim": 58.015
+  },
+  {
+   "palavra": "pequenos",
+   "cena": 19,
+   "inicio": 58.072,
+   "fim": 58.528
+  },
+  {
+   "palavra": "voam",
+   "cena": 19,
+   "inicio": 58.602,
+   "fim": 58.858
+  },
+  {
+   "palavra": "mais",
+   "cena": 19,
+   "inicio": 58.92,
+   "fim": 59.04
+  },
+  {
+   "palavra": "baixo,",
+   "cena": 19,
+   "inicio": 59.094,
+   "fim": 59.298
+  },
+  {
+   "palavra": "porque",
+   "cena": 19,
+   "inicio": 59.623,
+   "fim": 59.857
+  },
+  {
+   "palavra": "os",
+   "cena": 19,
+   "inicio": 59.905,
+   "fim": 59.955
+  },
+  {
+   "palavra": "motores",
+   "cena": 19,
+   "inicio": 60.001,
+   "fim": 60.259
+  },
+  {
+   "palavra": "não",
+   "cena": 19,
+   "inicio": 60.307,
+   "fim": 60.413
+  },
+  {
+   "palavra": "aguentam",
+   "cena": 19,
+   "inicio": 60.469,
+   "fim": 60.871
+  },
+  {
+   "palavra": "ar",
+   "cena": 19,
+   "inicio": 61.035,
+   "fim": 61.065
+  },
+  {
+   "palavra": "tão",
+   "cena": 19,
+   "inicio": 61.103,
+   "fim": 61.197
+  },
+  {
+   "palavra": "ralo.",
+   "cena": 19,
+   "inicio": 61.26,
+   "fim": 61.5
+  },
+  {
+   "palavra": "Dez",
+   "cena": 20,
+   "inicio": 61.748,
+   "fim": 62.193
+  },
+  {
+   "palavra": "mil",
+   "cena": 20,
+   "inicio": 62.49,
+   "fim": 62.61
+  },
+  {
+   "palavra": "metros",
+   "cena": 20,
+   "inicio": 62.67,
+   "fim": 62.97
+  },
+  {
+   "palavra": "é",
+   "cena": 20,
+   "inicio": 63.17,
+   "fim": 63.17
+  },
+  {
+   "palavra": "o",
+   "cena": 20,
+   "inicio": 63.38,
+   "fim": 63.38
+  },
+  {
+   "palavra": "ponto",
+   "cena": 20,
+   "inicio": 63.444,
+   "fim": 63.636
+  },
+  {
+   "palavra": "certo",
+   "cena": 20,
+   "inicio": 63.702,
+   "fim": 64.038
+  },
+  {
+   "palavra": "entre",
+   "cena": 20,
+   "inicio": 64.114,
+   "fim": 64.386
+  },
+  {
+   "palavra": "economia",
+   "cena": 20,
+   "inicio": 64.459,
+   "fim": 65.001
+  },
+  {
+   "palavra": "e",
+   "cena": 20,
+   "inicio": 65.21,
+   "fim": 65.21
+  },
+  {
+   "palavra": "segurança.",
+   "cena": 20,
+   "inicio": 65.401,
+   "fim": 65.739
+  },
+  {
+   "palavra": "Janela",
+   "cena": 21,
+   "inicio": 66.52,
+   "fim": 66.92
+  },
+  {
+   "palavra": "ou",
+   "cena": 21,
+   "inicio": 67.015,
+   "fim": 67.125
+  },
+  {
+   "palavra": "corredor?",
+   "cena": 21,
+   "inicio": 67.206,
+   "fim": 67.574
+  },
+  {
+   "palavra": "Comenta.",
+   "cena": 21,
+   "inicio": 68.184,
+   "fim": 68.476
+  },
+  {
+   "palavra": "E",
+   "cena": 22,
+   "inicio": 68.73,
+   "fim": 68.73
+  },
+  {
+   "palavra": "segue",
+   "cena": 22,
+   "inicio": 68.986,
+   "fim": 69.194
+  },
+  {
+   "palavra": "o",
+   "cena": 22,
+   "inicio": 69.28,
+   "fim": 69.28
+  },
+  {
+   "palavra": "@quebra.padrao",
+   "cena": 22,
+   "inicio": 69.363,
+   "fim": 69.932
+  }
+ ],
+ "cenas": [
+  {
+   "inicio": 0,
+   "fim": 3.205
+  },
+  {
+   "inicio": 3.205,
+   "fim": 6.853
+  },
+  {
+   "inicio": 6.853,
+   "fim": 10.17
+  },
+  {
+   "inicio": 10.17,
+   "fim": 12.405
+  },
+  {
+   "inicio": 12.405,
+   "fim": 15.472
+  },
+  {
+   "inicio": 15.472,
+   "fim": 18.150000000000002
+  },
+  {
+   "inicio": 18.150000000000002,
+   "fim": 20.888
+  },
+  {
+   "inicio": 20.888,
+   "fim": 24.164
+  },
+  {
+   "inicio": 24.164,
+   "fim": 26.585
+  },
+  {
+   "inicio": 26.585,
+   "fim": 30.84
+  },
+  {
+   "inicio": 30.84,
+   "fim": 33.68
+  },
+  {
+   "inicio": 33.68,
+   "fim": 35.203
+  },
+  {
+   "inicio": 35.203,
+   "fim": 37.395
+  },
+  {
+   "inicio": 37.395,
+   "fim": 41.09
+  },
+  {
+   "inicio": 41.09,
+   "fim": 44.56
+  },
+  {
+   "inicio": 44.56,
+   "fim": 47.173
+  },
+  {
+   "inicio": 47.173,
+   "fim": 49.155
+  },
+  {
+   "inicio": 49.155,
+   "fim": 53.02
+  },
+  {
+   "inicio": 53.02,
+   "fim": 57.410000000000004
+  },
+  {
+   "inicio": 57.410000000000004,
+   "fim": 61.598
+  },
+  {
+   "inicio": 61.598,
+   "fim": 66.36999999999999
+  },
+  {
+   "inicio": 66.36999999999999,
+   "fim": 68.58
+  },
+  {
+   "inicio": 68.58,
+   "fim": 71.48
+  }
+ ]
+}

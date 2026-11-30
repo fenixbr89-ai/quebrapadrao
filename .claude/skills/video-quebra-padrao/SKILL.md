@@ -34,6 +34,12 @@ Antes de tudo, leia `estilo/GUIA.md` e olhe `estilo/referencias/titanic-prancha.
 - Foto com `alt: '<ícone>'` vira esse ícone se o arquivo não existir.
 - **Decisões do dono (30/11/2026)**: imagem real sempre que houver; tudo reto e centralizado (sem inclinação 3D/rotação/câmera de lado); final sem balão "você: …?", só o card com a logo real (`videos/_marca/logo.jpg`) e Seguir → Seguindo.
 
+## Narração → vídeo final (comandos)
+1. Áudio em `videos/<slug>/audio/narracao.wav`.
+2. `python3 scripts/transcrever_whisper.py videos/<slug>/audio/narracao.wav videos/<slug>/palavras.json` (faster-whisper, modelo do Hugging Face; `pip install faster-whisper`). O Vosk (`transcrever.py`) é alternativa se alphacephei.com estiver liberado.
+3. `npx tsx scripts/sincronizar.ts <slug>` → `timing.json` (grafia do roteiro, tempos da fala; avisa se divergência > 15%).
+4. `npx tsx scripts/render.ts <slug>` → `final.mp4` (~2,5 min por vídeo com `gl: 'angle'`; `swangle` é 6× mais lento). `--teste` renderiza só 5 s.
+
 ## Transcrição
 `python3 scripts/transcrever.py <audio> <saida.json>` → lista `{palavra, inicio, fim}` em segundos (Vosk, modelo pt; instruções no próprio script). O Whisper via Hugging Face foi bloqueado pela rede do ambiente; o Vosk (alphacephei.com) funciona.
 

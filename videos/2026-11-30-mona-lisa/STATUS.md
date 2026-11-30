@@ -2,7 +2,7 @@
 
 - [x] Roteiro
 - [x] Storyboard (`prancha.jpg`, `storyboard/`)
-- [ ] Aprovação do dono
-- [ ] Narração gravada (`audio/`)
-- [ ] Animação sincronizada
+- [x] Aprovação do dono
+- [x] Narração gravada (`audio/`)
+- [x] Animação sincronizada (timing.json)
 - [ ] final.mp4 + post.md

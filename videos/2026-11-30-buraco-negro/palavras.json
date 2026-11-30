@@ -1,0 +1,1077 @@
+[
+ {
+  "palavra": "Um",
+  "inicio": 0.0,
+  "fim": 0.36
+ },
+ {
+  "palavra": "buraco",
+  "inicio": 0.36,
+  "fim": 0.68
+ },
+ {
+  "palavra": "negro",
+  "inicio": 0.68,
+  "fim": 1.1
+ },
+ {
+  "palavra": "não",
+  "inicio": 1.1,
+  "fim": 1.52
+ },
+ {
+  "palavra": "é",
+  "inicio": 1.52,
+  "fim": 1.68
+ },
+ {
+  "palavra": "um",
+  "inicio": 1.68,
+  "fim": 1.78
+ },
+ {
+  "palavra": "buraco,",
+  "inicio": 1.78,
+  "fim": 2.2
+ },
+ {
+  "palavra": "é",
+  "inicio": 2.64,
+  "fim": 2.86
+ },
+ {
+  "palavra": "muita",
+  "inicio": 2.86,
+  "fim": 3.3
+ },
+ {
+  "palavra": "matéria",
+  "inicio": 3.3,
+  "fim": 3.92
+ },
+ {
+  "palavra": "expremida",
+  "inicio": 3.92,
+  "fim": 4.7
+ },
+ {
+  "palavra": "em",
+  "inicio": 4.7,
+  "fim": 4.86
+ },
+ {
+  "palavra": "um",
+  "inicio": 4.86,
+  "fim": 4.96
+ },
+ {
+  "palavra": "espaço",
+  "inicio": 4.96,
+  "fim": 5.34
+ },
+ {
+  "palavra": "minúsculo.",
+  "inicio": 5.34,
+  "fim": 6.1
+ },
+ {
+  "palavra": "Se",
+  "inicio": 6.7,
+  "fim": 6.98
+ },
+ {
+  "palavra": "a",
+  "inicio": 6.98,
+  "fim": 7.1
+ },
+ {
+  "palavra": "Terra",
+  "inicio": 7.1,
+  "fim": 7.28
+ },
+ {
+  "palavra": "virasse",
+  "inicio": 7.28,
+  "fim": 7.64
+ },
+ {
+  "palavra": "1,",
+  "inicio": 7.64,
+  "fim": 7.88
+ },
+ {
+  "palavra": "caberia",
+  "inicio": 8.18,
+  "fim": 8.58
+ },
+ {
+  "palavra": "numa",
+  "inicio": 8.58,
+  "fim": 8.8
+ },
+ {
+  "palavra": "bolinha",
+  "inicio": 8.8,
+  "fim": 9.26
+ },
+ {
+  "palavra": "de",
+  "inicio": 9.26,
+  "fim": 9.46
+ },
+ {
+  "palavra": "9",
+  "inicio": 9.46,
+  "fim": 9.96
+ },
+ {
+  "palavra": "milímetros.",
+  "inicio": 9.96,
+  "fim": 10.66
+ },
+ {
+  "palavra": "A",
+  "inicio": 11.6,
+  "fim": 11.76
+ },
+ {
+  "palavra": "gravidade",
+  "inicio": 11.76,
+  "fim": 12.26
+ },
+ {
+  "palavra": "ali",
+  "inicio": 12.26,
+  "fim": 12.48
+ },
+ {
+  "palavra": "é",
+  "inicio": 12.48,
+  "fim": 12.64
+ },
+ {
+  "palavra": "tão",
+  "inicio": 12.64,
+  "fim": 12.8
+ },
+ {
+  "palavra": "forte",
+  "inicio": 12.8,
+  "fim": 13.26
+ },
+ {
+  "palavra": "que",
+  "inicio": 13.26,
+  "fim": 13.62
+ },
+ {
+  "palavra": "nem",
+  "inicio": 13.62,
+  "fim": 13.9
+ },
+ {
+  "palavra": "a",
+  "inicio": 13.9,
+  "fim": 14.04
+ },
+ {
+  "palavra": "luz",
+  "inicio": 14.04,
+  "fim": 14.24
+ },
+ {
+  "palavra": "consegue",
+  "inicio": 14.24,
+  "fim": 14.66
+ },
+ {
+  "palavra": "sair.",
+  "inicio": 14.66,
+  "fim": 14.98
+ },
+ {
+  "palavra": "Para",
+  "inicio": 15.62,
+  "fim": 15.76
+ },
+ {
+  "palavra": "escapar",
+  "inicio": 15.76,
+  "fim": 16.12
+ },
+ {
+  "palavra": "da",
+  "inicio": 16.12,
+  "fim": 16.3
+ },
+ {
+  "palavra": "Terra,",
+  "inicio": 16.3,
+  "fim": 16.64
+ },
+ {
+  "palavra": "um",
+  "inicio": 16.92,
+  "fim": 16.98
+ },
+ {
+  "palavra": "foguete",
+  "inicio": 16.98,
+  "fim": 17.3
+ },
+ {
+  "palavra": "precisa",
+  "inicio": 17.3,
+  "fim": 17.7
+ },
+ {
+  "palavra": "de",
+  "inicio": 17.7,
+  "fim": 17.94
+ },
+ {
+  "palavra": "11",
+  "inicio": 17.94,
+  "fim": 18.32
+ },
+ {
+  "palavra": "quilômetros",
+  "inicio": 18.32,
+  "fim": 18.98
+ },
+ {
+  "palavra": "por",
+  "inicio": 18.98,
+  "fim": 19.22
+ },
+ {
+  "palavra": "segundo.",
+  "inicio": 19.22,
+  "fim": 19.56
+ },
+ {
+  "palavra": "Num",
+  "inicio": 20.12,
+  "fim": 20.36
+ },
+ {
+  "palavra": "buraco",
+  "inicio": 20.36,
+  "fim": 20.68
+ },
+ {
+  "palavra": "negro,",
+  "inicio": 20.68,
+  "fim": 21.02
+ },
+ {
+  "palavra": "nem",
+  "inicio": 21.38,
+  "fim": 21.66
+ },
+ {
+  "palavra": "a",
+  "inicio": 21.66,
+  "fim": 21.78
+ },
+ {
+  "palavra": "luz,",
+  "inicio": 21.78,
+  "fim": 22.04
+ },
+ {
+  "palavra": "a",
+  "inicio": 22.28,
+  "fim": 22.44
+ },
+ {
+  "palavra": "300",
+  "inicio": 22.44,
+  "fim": 22.86
+ },
+ {
+  "palavra": "mil",
+  "inicio": 22.86,
+  "fim": 23.46
+ },
+ {
+  "palavra": "por",
+  "inicio": 23.46,
+  "fim": 23.74
+ },
+ {
+  "palavra": "segundo,",
+  "inicio": 23.74,
+  "fim": 24.2
+ },
+ {
+  "palavra": "consegue.",
+  "inicio": 24.38,
+  "fim": 24.8
+ },
+ {
+  "palavra": "A",
+  "inicio": 25.78,
+  "fim": 26.04
+ },
+ {
+  "palavra": "fronteira",
+  "inicio": 26.04,
+  "fim": 26.48
+ },
+ {
+  "palavra": "sem",
+  "inicio": 26.48,
+  "fim": 26.76
+ },
+ {
+  "palavra": "volta",
+  "inicio": 26.76,
+  "fim": 27.16
+ },
+ {
+  "palavra": "se",
+  "inicio": 27.16,
+  "fim": 27.44
+ },
+ {
+  "palavra": "chama",
+  "inicio": 27.44,
+  "fim": 27.76
+ },
+ {
+  "palavra": "horizonte",
+  "inicio": 27.76,
+  "fim": 28.54
+ },
+ {
+  "palavra": "de",
+  "inicio": 28.54,
+  "fim": 28.78
+ },
+ {
+  "palavra": "eventos.",
+  "inicio": 28.78,
+  "fim": 29.36
+ },
+ {
+  "palavra": "Lá",
+  "inicio": 29.36,
+  "fim": 30.18
+ },
+ {
+  "palavra": "dentro,",
+  "inicio": 30.18,
+  "fim": 30.48
+ },
+ {
+  "palavra": "as",
+  "inicio": 30.88,
+  "fim": 30.96
+ },
+ {
+  "palavra": "teorias",
+  "inicio": 30.96,
+  "fim": 31.32
+ },
+ {
+  "palavra": "prevém",
+  "inicio": 31.32,
+  "fim": 31.72
+ },
+ {
+  "palavra": "uma",
+  "inicio": 31.72,
+  "fim": 31.98
+ },
+ {
+  "palavra": "singularidade,",
+  "inicio": 31.98,
+  "fim": 32.88
+ },
+ {
+  "palavra": "um",
+  "inicio": 33.3,
+  "fim": 33.58
+ },
+ {
+  "palavra": "ponto",
+  "inicio": 33.58,
+  "fim": 33.9
+ },
+ {
+  "palavra": "onde",
+  "inicio": 33.9,
+  "fim": 34.16
+ },
+ {
+  "palavra": "a",
+  "inicio": 34.16,
+  "fim": 34.3
+ },
+ {
+  "palavra": "física",
+  "inicio": 34.3,
+  "fim": 34.76
+ },
+ {
+  "palavra": "que",
+  "inicio": 34.76,
+  "fim": 35.02
+ },
+ {
+  "palavra": "a",
+  "inicio": 35.02,
+  "fim": 35.08
+ },
+ {
+  "palavra": "gente",
+  "inicio": 35.08,
+  "fim": 35.22
+ },
+ {
+  "palavra": "conhece",
+  "inicio": 35.22,
+  "fim": 35.78
+ },
+ {
+  "palavra": "para",
+  "inicio": 35.78,
+  "fim": 36.3
+ },
+ {
+  "palavra": "de",
+  "inicio": 36.3,
+  "fim": 36.48
+ },
+ {
+  "palavra": "funcionar.",
+  "inicio": 36.48,
+  "fim": 37.0
+ },
+ {
+  "palavra": "Perto",
+  "inicio": 37.6,
+  "fim": 37.96
+ },
+ {
+  "palavra": "dele,",
+  "inicio": 37.96,
+  "fim": 38.28
+ },
+ {
+  "palavra": "o",
+  "inicio": 38.72,
+  "fim": 38.76
+ },
+ {
+  "palavra": "tempo",
+  "inicio": 38.76,
+  "fim": 38.94
+ },
+ {
+  "palavra": "passa",
+  "inicio": 38.94,
+  "fim": 39.42
+ },
+ {
+  "palavra": "mais",
+  "inicio": 39.42,
+  "fim": 39.76
+ },
+ {
+  "palavra": "devagar.",
+  "inicio": 39.76,
+  "fim": 40.24
+ },
+ {
+  "palavra": "Uma",
+  "inicio": 40.84,
+  "fim": 41.2
+ },
+ {
+  "palavra": "hora",
+  "inicio": 41.2,
+  "fim": 41.52
+ },
+ {
+  "palavra": "perto",
+  "inicio": 41.52,
+  "fim": 41.76
+ },
+ {
+  "palavra": "dele,",
+  "inicio": 41.76,
+  "fim": 42.12
+ },
+ {
+  "palavra": "pode",
+  "inicio": 42.24,
+  "fim": 42.62
+ },
+ {
+  "palavra": "valer",
+  "inicio": 42.62,
+  "fim": 42.94
+ },
+ {
+  "palavra": "anos",
+  "inicio": 42.94,
+  "fim": 43.4
+ },
+ {
+  "palavra": "aqui",
+  "inicio": 43.4,
+  "fim": 43.68
+ },
+ {
+  "palavra": "na",
+  "inicio": 43.68,
+  "fim": 43.82
+ },
+ {
+  "palavra": "Terra.",
+  "inicio": 43.82,
+  "fim": 44.1
+ },
+ {
+  "palavra": "E",
+  "inicio": 44.66,
+  "fim": 44.72
+ },
+ {
+  "palavra": "quem",
+  "inicio": 44.72,
+  "fim": 44.94
+ },
+ {
+  "palavra": "cai",
+  "inicio": 44.94,
+  "fim": 45.22
+ },
+ {
+  "palavra": "é",
+  "inicio": 45.22,
+  "fim": 45.58
+ },
+ {
+  "palavra": "esticado",
+  "inicio": 45.58,
+  "fim": 46.2
+ },
+ {
+  "palavra": "como",
+  "inicio": 46.2,
+  "fim": 46.46
+ },
+ {
+  "palavra": "um",
+  "inicio": 46.46,
+  "fim": 46.6
+ },
+ {
+  "palavra": "espaguete.",
+  "inicio": 46.6,
+  "fim": 47.08
+ },
+ {
+  "palavra": "A",
+  "inicio": 47.88,
+  "fim": 48.04
+ },
+ {
+  "palavra": "primeira",
+  "inicio": 48.04,
+  "fim": 48.5
+ },
+ {
+  "palavra": "foto",
+  "inicio": 48.5,
+  "fim": 49.0
+ },
+ {
+  "palavra": "de",
+  "inicio": 49.0,
+  "fim": 49.24
+ },
+ {
+  "palavra": "um",
+  "inicio": 49.24,
+  "fim": 49.36
+ },
+ {
+  "palavra": "buraco",
+  "inicio": 49.36,
+  "fim": 49.66
+ },
+ {
+  "palavra": "negro",
+  "inicio": 49.66,
+  "fim": 49.98
+ },
+ {
+  "palavra": "só",
+  "inicio": 49.98,
+  "fim": 50.36
+ },
+ {
+  "palavra": "saiu",
+  "inicio": 50.36,
+  "fim": 50.64
+ },
+ {
+  "palavra": "em",
+  "inicio": 50.64,
+  "fim": 50.78
+ },
+ {
+  "palavra": "2019.",
+  "inicio": 50.78,
+  "fim": 51.6
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 52.28,
+  "fim": 52.46
+ },
+ {
+  "palavra": "fica",
+  "inicio": 52.46,
+  "fim": 52.76
+ },
+ {
+  "palavra": "a",
+  "inicio": 52.76,
+  "fim": 52.92
+ },
+ {
+  "palavra": "55",
+  "inicio": 52.92,
+  "fim": 53.4
+ },
+ {
+  "palavra": "milhões",
+  "inicio": 53.4,
+  "fim": 54.1
+ },
+ {
+  "palavra": "de",
+  "inicio": 54.1,
+  "fim": 54.44
+ },
+ {
+  "palavra": "anos",
+  "inicio": 54.44,
+  "fim": 54.58
+ },
+ {
+  "palavra": "-luz",
+  "inicio": 54.58,
+  "fim": 54.9
+ },
+ {
+  "palavra": "daqui",
+  "inicio": 54.9,
+  "fim": 55.1
+ },
+ {
+  "palavra": "e",
+  "inicio": 55.1,
+  "fim": 55.78
+ },
+ {
+  "palavra": "tem",
+  "inicio": 55.78,
+  "fim": 55.96
+ },
+ {
+  "palavra": "6",
+  "inicio": 55.96,
+  "fim": 56.32
+ },
+ {
+  "palavra": ",5",
+  "inicio": 56.32,
+  "fim": 56.92
+ },
+ {
+  "palavra": "bilhões",
+  "inicio": 56.92,
+  "fim": 57.64
+ },
+ {
+  "palavra": "de",
+  "inicio": 57.64,
+  "fim": 57.9
+ },
+ {
+  "palavra": "vezes",
+  "inicio": 57.9,
+  "fim": 58.28
+ },
+ {
+  "palavra": "a",
+  "inicio": 58.28,
+  "fim": 58.7
+ },
+ {
+  "palavra": "massa",
+  "inicio": 58.7,
+  "fim": 58.94
+ },
+ {
+  "palavra": "do",
+  "inicio": 58.94,
+  "fim": 59.14
+ },
+ {
+  "palavra": "Sol.",
+  "inicio": 59.14,
+  "fim": 59.38
+ },
+ {
+  "palavra": "No",
+  "inicio": 59.9,
+  "fim": 60.44
+ },
+ {
+  "palavra": "centro",
+  "inicio": 60.44,
+  "fim": 60.82
+ },
+ {
+  "palavra": "da",
+  "inicio": 60.82,
+  "fim": 61.06
+ },
+ {
+  "palavra": "nossa",
+  "inicio": 61.06,
+  "fim": 61.28
+ },
+ {
+  "palavra": "galáxia,",
+  "inicio": 61.28,
+  "fim": 61.86
+ },
+ {
+  "palavra": "também",
+  "inicio": 61.96,
+  "fim": 62.28
+ },
+ {
+  "palavra": "existe",
+  "inicio": 62.28,
+  "fim": 62.64
+ },
+ {
+  "palavra": "um,",
+  "inicio": 62.64,
+  "fim": 62.9
+ },
+ {
+  "palavra": "o",
+  "inicio": 63.26,
+  "fim": 63.44
+ },
+ {
+  "palavra": "Sagittário",
+  "inicio": 63.44,
+  "fim": 63.98
+ },
+ {
+  "palavra": "A",
+  "inicio": 63.98,
+  "fim": 64.24
+ },
+ {
+  "palavra": "Estrela.",
+  "inicio": 64.24,
+  "fim": 64.84
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 65.32,
+  "fim": 65.56
+ },
+ {
+  "palavra": "tem",
+  "inicio": 65.56,
+  "fim": 65.74
+ },
+ {
+  "palavra": "uns",
+  "inicio": 65.74,
+  "fim": 65.92
+ },
+ {
+  "palavra": "4",
+  "inicio": 65.92,
+  "fim": 66.18
+ },
+ {
+  "palavra": "milhões",
+  "inicio": 66.18,
+  "fim": 66.58
+ },
+ {
+  "palavra": "de",
+  "inicio": 66.58,
+  "fim": 66.88
+ },
+ {
+  "palavra": "vezes",
+  "inicio": 66.88,
+  "fim": 67.22
+ },
+ {
+  "palavra": "a",
+  "inicio": 67.22,
+  "fim": 67.46
+ },
+ {
+  "palavra": "massa",
+  "inicio": 67.46,
+  "fim": 67.62
+ },
+ {
+  "palavra": "do",
+  "inicio": 67.62,
+  "fim": 67.8
+ },
+ {
+  "palavra": "Sol,",
+  "inicio": 67.8,
+  "fim": 68.02
+ },
+ {
+  "palavra": "mas",
+  "inicio": 68.34,
+  "fim": 68.76
+ },
+ {
+  "palavra": "fica",
+  "inicio": 68.76,
+  "fim": 69.1
+ },
+ {
+  "palavra": "26",
+  "inicio": 69.1,
+  "fim": 69.56
+ },
+ {
+  "palavra": "mil",
+  "inicio": 69.56,
+  "fim": 69.84
+ },
+ {
+  "palavra": "anos",
+  "inicio": 69.84,
+  "fim": 70.16
+ },
+ {
+  "palavra": "-luz.",
+  "inicio": 70.16,
+  "fim": 70.52
+ },
+ {
+  "palavra": "Não",
+  "inicio": 70.76,
+  "fim": 70.94
+ },
+ {
+  "palavra": "tem",
+  "inicio": 70.94,
+  "fim": 71.08
+ },
+ {
+  "palavra": "perigo",
+  "inicio": 71.08,
+  "fim": 71.38
+ },
+ {
+  "palavra": "para",
+  "inicio": 71.38,
+  "fim": 71.56
+ },
+ {
+  "palavra": "a",
+  "inicio": 71.56,
+  "fim": 71.64
+ },
+ {
+  "palavra": "gente.",
+  "inicio": 71.64,
+  "fim": 71.78
+ },
+ {
+  "palavra": "Mesmo",
+  "inicio": 72.46,
+  "fim": 72.88
+ },
+ {
+  "palavra": "assim,",
+  "inicio": 72.88,
+  "fim": 73.14
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 73.54,
+  "fim": 73.72
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 73.72,
+  "fim": 74.24
+ },
+ {
+  "palavra": "viu",
+  "inicio": 74.24,
+  "fim": 74.56
+ },
+ {
+  "palavra": "o",
+  "inicio": 74.56,
+  "fim": 74.72
+ },
+ {
+  "palavra": "lado",
+  "inicio": 74.72,
+  "fim": 74.9
+ },
+ {
+  "palavra": "de",
+  "inicio": 74.9,
+  "fim": 75.1
+ },
+ {
+  "palavra": "dentro,",
+  "inicio": 75.1,
+  "fim": 75.42
+ },
+ {
+  "palavra": "porque",
+  "inicio": 75.74,
+  "fim": 76.18
+ },
+ {
+  "palavra": "nenhuma",
+  "inicio": 76.18,
+  "fim": 76.44
+ },
+ {
+  "palavra": "informação",
+  "inicio": 76.44,
+  "fim": 77.16
+ },
+ {
+  "palavra": "consegue",
+  "inicio": 77.16,
+  "fim": 77.78
+ },
+ {
+  "palavra": "sair",
+  "inicio": 77.78,
+  "fim": 78.06
+ },
+ {
+  "palavra": "de",
+  "inicio": 78.06,
+  "fim": 78.2
+ },
+ {
+  "palavra": "lá.",
+  "inicio": 78.2,
+  "fim": 78.36
+ },
+ {
+  "palavra": "Então,",
+  "inicio": 78.8,
+  "fim": 79.28
+ },
+ {
+  "palavra": "a",
+  "inicio": 79.4,
+  "fim": 79.46
+ },
+ {
+  "palavra": "resposta",
+  "inicio": 79.46,
+  "fim": 79.7
+ },
+ {
+  "palavra": "honesta",
+  "inicio": 79.7,
+  "fim": 80.32
+ },
+ {
+  "palavra": "é,",
+  "inicio": 80.32,
+  "fim": 80.5
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 80.9,
+  "fim": 81.22
+ },
+ {
+  "palavra": "sabe.",
+  "inicio": 81.22,
+  "fim": 81.64
+ },
+ {
+  "palavra": "Você",
+  "inicio": 82.4,
+  "fim": 82.74
+ },
+ {
+  "palavra": "entraria",
+  "inicio": 82.74,
+  "fim": 83.26
+ },
+ {
+  "palavra": "num",
+  "inicio": 83.26,
+  "fim": 83.42
+ },
+ {
+  "palavra": "buraco",
+  "inicio": 83.42,
+  "fim": 83.72
+ },
+ {
+  "palavra": "negro?",
+  "inicio": 83.72,
+  "fim": 83.96
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 83.96,
+  "fim": 84.98
+ },
+ {
+  "palavra": "e",
+  "inicio": 84.98,
+  "fim": 85.46
+ },
+ {
+  "palavra": "segue",
+  "inicio": 85.46,
+  "fim": 85.76
+ },
+ {
+  "palavra": "o",
+  "inicio": 85.76,
+  "fim": 85.88
+ },
+ {
+  "palavra": "Quebra",
+  "inicio": 85.88,
+  "fim": 86.2
+ },
+ {
+  "palavra": "Padrão.",
+  "inicio": 86.2,
+  "fim": 86.56
+ }
+]

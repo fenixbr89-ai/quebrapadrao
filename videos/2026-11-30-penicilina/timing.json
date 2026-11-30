@@ -1,0 +1,1272 @@
+{
+ "duracaoAudio": 82.4,
+ "divergencia": 0.004,
+ "palavras": [
+  {
+   "palavra": "O",
+   "cena": 0,
+   "inicio": 0.2,
+   "fim": 0.2
+  },
+  {
+   "palavra": "primeiro",
+   "cena": 0,
+   "inicio": 0.427,
+   "fim": 0.813
+  },
+  {
+   "palavra": "antibiótico",
+   "cena": 0,
+   "inicio": 0.881,
+   "fim": 1.699
+  },
+  {
+   "palavra": "nasceu",
+   "cena": 0,
+   "inicio": 1.768,
+   "fim": 2.052
+  },
+  {
+   "palavra": "de",
+   "cena": 0,
+   "inicio": 2.11,
+   "fim": 2.17
+  },
+  {
+   "palavra": "uma",
+   "cena": 0,
+   "inicio": 2.223,
+   "fim": 2.317
+  },
+  {
+   "palavra": "bagunça.",
+   "cena": 0,
+   "inicio": 2.386,
+   "fim": 2.934
+  },
+  {
+   "palavra": "Em",
+   "cena": 1,
+   "inicio": 3.405,
+   "fim": 3.535
+  },
+  {
+   "palavra": "1928,",
+   "cena": 1,
+   "inicio": 3.732,
+   "fim": 4.527
+  },
+  {
+   "palavra": "o",
+   "cena": 1,
+   "inicio": 5.06,
+   "fim": 5.06
+  },
+  {
+   "palavra": "cientista",
+   "cena": 1,
+   "inicio": 5.104,
+   "fim": 5.496
+  },
+  {
+   "palavra": "Alexander",
+   "cena": 1,
+   "inicio": 5.547,
+   "fim": 5.973
+  },
+  {
+   "palavra": "Fleming",
+   "cena": 1,
+   "inicio": 6.032,
+   "fim": 6.487
+  },
+  {
+   "palavra": "saiu",
+   "cena": 1,
+   "inicio": 6.56,
+   "fim": 6.8
+  },
+  {
+   "palavra": "de",
+   "cena": 1,
+   "inicio": 6.875,
+   "fim": 6.945
+  },
+  {
+   "palavra": "férias.",
+   "cena": 1,
+   "inicio": 7.013,
+   "fim": 7.347
+  },
+  {
+   "palavra": "E",
+   "cena": 2,
+   "inicio": 7.62,
+   "fim": 7.62
+  },
+  {
+   "palavra": "deixou",
+   "cena": 2,
+   "inicio": 7.885,
+   "fim": 8.135
+  },
+  {
+   "palavra": "placas",
+   "cena": 2,
+   "inicio": 8.2,
+   "fim": 8.6
+  },
+  {
+   "palavra": "com",
+   "cena": 2,
+   "inicio": 8.663,
+   "fim": 8.757
+  },
+  {
+   "palavra": "bactérias",
+   "cena": 2,
+   "inicio": 8.81,
+   "fim": 9.29
+  },
+  {
+   "palavra": "em",
+   "cena": 2,
+   "inicio": 9.355,
+   "fim": 9.425
+  },
+  {
+   "palavra": "cima",
+   "cena": 2,
+   "inicio": 9.488,
+   "fim": 9.652
+  },
+  {
+   "palavra": "da",
+   "cena": 2,
+   "inicio": 9.71,
+   "fim": 9.77
+  },
+  {
+   "palavra": "bancada.",
+   "cena": 2,
+   "inicio": 9.83,
+   "fim": 10.19
+  },
+  {
+   "palavra": "Quando",
+   "cena": 3,
+   "inicio": 10.743,
+   "fim": 10.977
+  },
+  {
+   "palavra": "voltou,",
+   "cena": 3,
+   "inicio": 11.042,
+   "fim": 11.458
+  },
+  {
+   "palavra": "uma",
+   "cena": 3,
+   "inicio": 11.91,
+   "fim": 12.03
+  },
+  {
+   "palavra": "delas",
+   "cena": 3,
+   "inicio": 12.102,
+   "fim": 12.438
+  },
+  {
+   "palavra": "estava",
+   "cena": 3,
+   "inicio": 12.503,
+   "fim": 12.737
+  },
+  {
+   "palavra": "mofada.",
+   "cena": 3,
+   "inicio": 12.807,
+   "fim": 13.373
+  },
+  {
+   "palavra": "Mas",
+   "cena": 4,
+   "inicio": 13.997,
+   "fim": 14.143
+  },
+  {
+   "palavra": "em",
+   "cena": 4,
+   "inicio": 14.23,
+   "fim": 14.33
+  },
+  {
+   "palavra": "volta",
+   "cena": 4,
+   "inicio": 14.406,
+   "fim": 14.614
+  },
+  {
+   "palavra": "do",
+   "cena": 4,
+   "inicio": 14.695,
+   "fim": 14.805
+  },
+  {
+   "palavra": "mofo,",
+   "cena": 4,
+   "inicio": 14.915,
+   "fim": 15.245
+  },
+  {
+   "palavra": "as",
+   "cena": 4,
+   "inicio": 15.74,
+   "fim": 15.82
+  },
+  {
+   "palavra": "bactérias",
+   "cena": 4,
+   "inicio": 15.887,
+   "fim": 16.313
+  },
+  {
+   "palavra": "tinham",
+   "cena": 4,
+   "inicio": 16.355,
+   "fim": 16.505
+  },
+  {
+   "palavra": "morrido.",
+   "cena": 4,
+   "inicio": 16.557,
+   "fim": 17.003
+  },
+  {
+   "palavra": "Aquele",
+   "cena": 5,
+   "inicio": 17.63,
+   "fim": 17.93
+  },
+  {
+   "palavra": "mofo",
+   "cena": 5,
+   "inicio": 18.023,
+   "fim": 18.398
+  },
+  {
+   "palavra": "produzia",
+   "cena": 5,
+   "inicio": 18.491,
+   "fim": 18.929
+  },
+  {
+   "palavra": "uma",
+   "cena": 5,
+   "inicio": 18.98,
+   "fim": 19.06
+  },
+  {
+   "palavra": "substância",
+   "cena": 5,
+   "inicio": 19.114,
+   "fim": 19.726
+  },
+  {
+   "palavra": "que",
+   "cena": 5,
+   "inicio": 19.803,
+   "fim": 19.977
+  },
+  {
+   "palavra": "ele",
+   "cena": 5,
+   "inicio": 20.04,
+   "fim": 20.12
+  },
+  {
+   "palavra": "chamou",
+   "cena": 5,
+   "inicio": 20.172,
+   "fim": 20.488
+  },
+  {
+   "palavra": "de",
+   "cena": 5,
+   "inicio": 20.565,
+   "fim": 20.655
+  },
+  {
+   "palavra": "penicilina.",
+   "cena": 5,
+   "inicio": 20.742,
+   "fim": 21.498
+  },
+  {
+   "palavra": "O",
+   "cena": 6,
+   "inicio": 22.14,
+   "fim": 22.14
+  },
+  {
+   "palavra": "mofo",
+   "cena": 6,
+   "inicio": 22.245,
+   "fim": 22.515
+  },
+  {
+   "palavra": "era",
+   "cena": 6,
+   "inicio": 22.593,
+   "fim": 22.727
+  },
+  {
+   "palavra": "do",
+   "cena": 6,
+   "inicio": 22.795,
+   "fim": 22.865
+  },
+  {
+   "palavra": "gênero",
+   "cena": 6,
+   "inicio": 22.927,
+   "fim": 23.193
+  },
+  {
+   "palavra": "Penicillium.",
+   "cena": 6,
+   "inicio": 23.257,
+   "fim": 23.775
+  },
+  {
+   "palavra": "Daí",
+   "cena": 6,
+   "inicio": 24.15,
+   "fim": 24.27
+  },
+  {
+   "palavra": "o",
+   "cena": 6,
+   "inicio": 24.37,
+   "fim": 24.37
+  },
+  {
+   "palavra": "nome.",
+   "cena": 6,
+   "inicio": 24.465,
+   "fim": 24.615
+  },
+  {
+   "palavra": "Só",
+   "cena": 7,
+   "inicio": 25.235,
+   "fim": 25.345
+  },
+  {
+   "palavra": "que",
+   "cena": 7,
+   "inicio": 25.427,
+   "fim": 25.533
+  },
+  {
+   "palavra": "quase",
+   "cena": 7,
+   "inicio": 25.598,
+   "fim": 25.902
+  },
+  {
+   "palavra": "ninguém",
+   "cena": 7,
+   "inicio": 25.973,
+   "fim": 26.367
+  },
+  {
+   "palavra": "deu",
+   "cena": 7,
+   "inicio": 26.443,
+   "fim": 26.617
+  },
+  {
+   "palavra": "atenção.",
+   "cena": 7,
+   "inicio": 26.687,
+   "fim": 27.013
+  },
+  {
+   "palavra": "Era",
+   "cena": 8,
+   "inicio": 27.157,
+   "fim": 27.623
+  },
+  {
+   "palavra": "difícil",
+   "cena": 8,
+   "inicio": 27.771,
+   "fim": 28.149
+  },
+  {
+   "palavra": "produzir",
+   "cena": 8,
+   "inicio": 28.218,
+   "fim": 28.742
+  },
+  {
+   "palavra": "e",
+   "cena": 8,
+   "inicio": 28.88,
+   "fim": 28.88
+  },
+  {
+   "palavra": "o",
+   "cena": 8,
+   "inicio": 29.02,
+   "fim": 29.02
+  },
+  {
+   "palavra": "remédio",
+   "cena": 8,
+   "inicio": 29.086,
+   "fim": 29.394
+  },
+  {
+   "palavra": "sumia",
+   "cena": 8,
+   "inicio": 29.454,
+   "fim": 29.726
+  },
+  {
+   "palavra": "rápido.",
+   "cena": 8,
+   "inicio": 29.793,
+   "fim": 30.127
+  },
+  {
+   "palavra": "Mais",
+   "cena": 9,
+   "inicio": 30.69,
+   "fim": 30.99
+  },
+  {
+   "palavra": "de",
+   "cena": 9,
+   "inicio": 31.09,
+   "fim": 31.19
+  },
+  {
+   "palavra": "dez",
+   "cena": 9,
+   "inicio": 31.307,
+   "fim": 31.573
+  },
+  {
+   "palavra": "anos",
+   "cena": 9,
+   "inicio": 31.672,
+   "fim": 31.867
+  },
+  {
+   "palavra": "depois,",
+   "cena": 9,
+   "inicio": 31.932,
+   "fim": 32.248
+  },
+  {
+   "palavra": "cientistas",
+   "cena": 9,
+   "inicio": 32.702,
+   "fim": 33.098
+  },
+  {
+   "palavra": "de",
+   "cena": 9,
+   "inicio": 33.175,
+   "fim": 33.285
+  },
+  {
+   "palavra": "Oxford",
+   "cena": 9,
+   "inicio": 33.378,
+   "fim": 33.762
+  },
+  {
+   "palavra": "retomaram",
+   "cena": 9,
+   "inicio": 33.842,
+   "fim": 34.518
+  },
+  {
+   "palavra": "a",
+   "cena": 9,
+   "inicio": 34.62,
+   "fim": 34.62
+  },
+  {
+   "palavra": "pesquisa.",
+   "cena": 9,
+   "inicio": 34.705,
+   "fim": 35.055
+  },
+  {
+   "palavra": "Eles",
+   "cena": 10,
+   "inicio": 35.648,
+   "fim": 35.813
+  },
+  {
+   "palavra": "testaram",
+   "cena": 10,
+   "inicio": 35.865,
+   "fim": 36.215
+  },
+  {
+   "palavra": "primeiro",
+   "cena": 10,
+   "inicio": 36.259,
+   "fim": 36.521
+  },
+  {
+   "palavra": "em",
+   "cena": 10,
+   "inicio": 36.59,
+   "fim": 36.69
+  },
+  {
+   "palavra": "ratos",
+   "cena": 10,
+   "inicio": 36.778,
+   "fim": 37.082
+  },
+  {
+   "palavra": "infectados.",
+   "cena": 10,
+   "inicio": 37.149,
+   "fim": 37.671
+  },
+  {
+   "palavra": "Os",
+   "cena": 10,
+   "inicio": 38.19,
+   "fim": 38.29
+  },
+  {
+   "palavra": "tratados",
+   "cena": 10,
+   "inicio": 38.374,
+   "fim": 38.846
+  },
+  {
+   "palavra": "sobreviveram.",
+   "cena": 10,
+   "inicio": 38.915,
+   "fim": 39.685
+  },
+  {
+   "palavra": "O",
+   "cena": 11,
+   "inicio": 40.39,
+   "fim": 40.39
+  },
+  {
+   "palavra": "primeiro",
+   "cena": 11,
+   "inicio": 40.504,
+   "fim": 40.836
+  },
+  {
+   "palavra": "paciente",
+   "cena": 11,
+   "inicio": 40.891,
+   "fim": 41.329
+  },
+  {
+   "palavra": "melhorou,",
+   "cena": 11,
+   "inicio": 41.402,
+   "fim": 41.998
+  },
+  {
+   "palavra": "mas",
+   "cena": 11,
+   "inicio": 42.203,
+   "fim": 42.377
+  },
+  {
+   "palavra": "o",
+   "cena": 11,
+   "inicio": 42.5,
+   "fim": 42.5
+  },
+  {
+   "palavra": "remédio",
+   "cena": 11,
+   "inicio": 42.603,
+   "fim": 42.877
+  },
+  {
+   "palavra": "acabou",
+   "cena": 11,
+   "inicio": 42.918,
+   "fim": 43.102
+  },
+  {
+   "palavra": "e",
+   "cena": 11,
+   "inicio": 43.41,
+   "fim": 43.41
+  },
+  {
+   "palavra": "ele",
+   "cena": 11,
+   "inicio": 43.72,
+   "fim": 43.8
+  },
+  {
+   "palavra": "morreu.",
+   "cena": 11,
+   "inicio": 43.847,
+   "fim": 44.113
+  },
+  {
+   "palavra": "Chegavam",
+   "cena": 12,
+   "inicio": 44.71,
+   "fim": 45.13
+  },
+  {
+   "palavra": "a",
+   "cena": 12,
+   "inicio": 45.26,
+   "fim": 45.26
+  },
+  {
+   "palavra": "recuperar",
+   "cena": 12,
+   "inicio": 45.391,
+   "fim": 45.889
+  },
+  {
+   "palavra": "penicilina",
+   "cena": 12,
+   "inicio": 45.953,
+   "fim": 46.547
+  },
+  {
+   "palavra": "da",
+   "cena": 12,
+   "inicio": 46.615,
+   "fim": 46.685
+  },
+  {
+   "palavra": "urina",
+   "cena": 12,
+   "inicio": 46.76,
+   "fim": 47.08
+  },
+  {
+   "palavra": "dos",
+   "cena": 12,
+   "inicio": 47.15,
+   "fim": 47.27
+  },
+  {
+   "palavra": "pacientes",
+   "cena": 12,
+   "inicio": 47.327,
+   "fim": 47.753
+  },
+  {
+   "palavra": "para",
+   "cena": 12,
+   "inicio": 47.815,
+   "fim": 48.025
+  },
+  {
+   "palavra": "usar",
+   "cena": 12,
+   "inicio": 48.093,
+   "fim": 48.288
+  },
+  {
+   "palavra": "de",
+   "cena": 12,
+   "inicio": 48.36,
+   "fim": 48.44
+  },
+  {
+   "palavra": "novo.",
+   "cena": 12,
+   "inicio": 48.51,
+   "fim": 48.69
+  },
+  {
+   "palavra": "Aí",
+   "cena": 13,
+   "inicio": 49.37,
+   "fim": 49.51
+  },
+  {
+   "palavra": "veio",
+   "cena": 13,
+   "inicio": 49.61,
+   "fim": 49.79
+  },
+  {
+   "palavra": "a",
+   "cena": 13,
+   "inicio": 49.87,
+   "fim": 49.87
+  },
+  {
+   "palavra": "Segunda",
+   "cena": 13,
+   "inicio": 49.937,
+   "fim": 50.143
+  },
+  {
+   "palavra": "Guerra,",
+   "cena": 13,
+   "inicio": 50.185,
+   "fim": 50.435
+  },
+  {
+   "palavra": "e",
+   "cena": 13,
+   "inicio": 50.71,
+   "fim": 50.71
+  },
+  {
+   "palavra": "soldados",
+   "cena": 13,
+   "inicio": 50.986,
+   "fim": 51.354
+  },
+  {
+   "palavra": "morriam",
+   "cena": 13,
+   "inicio": 51.429,
+   "fim": 52.011
+  },
+  {
+   "palavra": "de",
+   "cena": 13,
+   "inicio": 52.095,
+   "fim": 52.165
+  },
+  {
+   "palavra": "infecção.",
+   "cena": 13,
+   "inicio": 52.229,
+   "fim": 52.631
+  },
+  {
+   "palavra": "O",
+   "cena": 14,
+   "inicio": 53.32,
+   "fim": 53.32
+  },
+  {
+   "palavra": "melhor",
+   "cena": 14,
+   "inicio": 53.525,
+   "fim": 53.975
+  },
+  {
+   "palavra": "mofo",
+   "cena": 14,
+   "inicio": 54.08,
+   "fim": 54.44
+  },
+  {
+   "palavra": "foi",
+   "cena": 14,
+   "inicio": 54.537,
+   "fim": 54.683
+  },
+  {
+   "palavra": "achado",
+   "cena": 14,
+   "inicio": 54.747,
+   "fim": 55.013
+  },
+  {
+   "palavra": "num",
+   "cena": 14,
+   "inicio": 55.063,
+   "fim": 55.157
+  },
+  {
+   "palavra": "melão",
+   "cena": 14,
+   "inicio": 55.208,
+   "fim": 55.432
+  },
+  {
+   "palavra": "podre,",
+   "cena": 14,
+   "inicio": 55.51,
+   "fim": 55.995
+  },
+  {
+   "palavra": "num",
+   "cena": 14,
+   "inicio": 56.125,
+   "fim": 56.175
+  },
+  {
+   "palavra": "mercado",
+   "cena": 14,
+   "inicio": 56.219,
+   "fim": 56.441
+  },
+  {
+   "palavra": "americano.",
+   "cena": 14,
+   "inicio": 56.491,
+   "fim": 56.989
+  },
+  {
+   "palavra": "Para",
+   "cena": 15,
+   "inicio": 57.475,
+   "fim": 57.685
+  },
+  {
+   "palavra": "o",
+   "cena": 15,
+   "inicio": 57.77,
+   "fim": 57.77
+  },
+  {
+   "palavra": "Dia",
+   "cena": 15,
+   "inicio": 57.847,
+   "fim": 57.953
+  },
+  {
+   "palavra": "D,",
+   "cena": 15,
+   "inicio": 58.11,
+   "fim": 58.11
+  },
+  {
+   "palavra": "em",
+   "cena": 15,
+   "inicio": 58.475,
+   "fim": 58.545
+  },
+  {
+   "palavra": "1944,",
+   "cena": 15,
+   "inicio": 58.665,
+   "fim": 59.175
+  },
+  {
+   "palavra": "já",
+   "cena": 15,
+   "inicio": 60.055,
+   "fim": 60.165
+  },
+  {
+   "palavra": "havia",
+   "cena": 15,
+   "inicio": 60.242,
+   "fim": 60.418
+  },
+  {
+   "palavra": "milhões",
+   "cena": 15,
+   "inicio": 60.476,
+   "fim": 60.904
+  },
+  {
+   "palavra": "de",
+   "cena": 15,
+   "inicio": 61.025,
+   "fim": 61.195
+  },
+  {
+   "palavra": "doses.",
+   "cena": 15,
+   "inicio": 61.31,
+   "fim": 61.55
+  },
+  {
+   "palavra": "Em",
+   "cena": 16,
+   "inicio": 62.365,
+   "fim": 62.455
+  },
+  {
+   "palavra": "1945,",
+   "cena": 16,
+   "inicio": 62.593,
+   "fim": 63.148
+  },
+  {
+   "palavra": "Fleming",
+   "cena": 16,
+   "inicio": 63.974,
+   "fim": 64.146
+  },
+  {
+   "palavra": "ganhou",
+   "cena": 16,
+   "inicio": 64.192,
+   "fim": 64.508
+  },
+  {
+   "palavra": "o",
+   "cena": 16,
+   "inicio": 64.61,
+   "fim": 64.61
+  },
+  {
+   "palavra": "Nobel",
+   "cena": 16,
+   "inicio": 64.7,
+   "fim": 64.86
+  },
+  {
+   "palavra": "de",
+   "cena": 16,
+   "inicio": 64.935,
+   "fim": 65.045
+  },
+  {
+   "palavra": "Medicina.",
+   "cena": 16,
+   "inicio": 65.126,
+   "fim": 65.494
+  },
+  {
+   "palavra": "Os",
+   "cena": 17,
+   "inicio": 66.185,
+   "fim": 66.275
+  },
+  {
+   "palavra": "antibióticos",
+   "cena": 17,
+   "inicio": 66.348,
+   "fim": 66.972
+  },
+  {
+   "palavra": "já",
+   "cena": 17,
+   "inicio": 67.05,
+   "fim": 67.15
+  },
+  {
+   "palavra": "salvaram",
+   "cena": 17,
+   "inicio": 67.226,
+   "fim": 67.594
+  },
+  {
+   "palavra": "centenas",
+   "cena": 17,
+   "inicio": 67.65,
+   "fim": 68.07
+  },
+  {
+   "palavra": "de",
+   "cena": 17,
+   "inicio": 68.145,
+   "fim": 68.235
+  },
+  {
+   "palavra": "milhões",
+   "cena": 17,
+   "inicio": 68.313,
+   "fim": 68.707
+  },
+  {
+   "palavra": "de",
+   "cena": 17,
+   "inicio": 68.82,
+   "fim": 68.98
+  },
+  {
+   "palavra": "vidas.",
+   "cena": 17,
+   "inicio": 69.092,
+   "fim": 69.348
+  },
+  {
+   "palavra": "Hoje,",
+   "cena": 18,
+   "inicio": 69.88,
+   "fim": 70.12
+  },
+  {
+   "palavra": "o",
+   "cena": 18,
+   "inicio": 70.53,
+   "fim": 70.53
+  },
+  {
+   "palavra": "uso",
+   "cena": 18,
+   "inicio": 70.65,
+   "fim": 70.77
+  },
+  {
+   "palavra": "errado",
+   "cena": 18,
+   "inicio": 70.833,
+   "fim": 71.167
+  },
+  {
+   "palavra": "de",
+   "cena": 18,
+   "inicio": 71.255,
+   "fim": 71.365
+  },
+  {
+   "palavra": "antibióticos",
+   "cena": 18,
+   "inicio": 71.448,
+   "fim": 72.052
+  },
+  {
+   "palavra": "cria",
+   "cena": 18,
+   "inicio": 72.12,
+   "fim": 72.36
+  },
+  {
+   "palavra": "bactérias",
+   "cena": 18,
+   "inicio": 72.431,
+   "fim": 72.929
+  },
+  {
+   "palavra": "resistentes.",
+   "cena": 18,
+   "inicio": 72.994,
+   "fim": 73.666
+  },
+  {
+   "palavra": "Tudo",
+   "cena": 19,
+   "inicio": 74.095,
+   "fim": 74.425
+  },
+  {
+   "palavra": "porque",
+   "cena": 19,
+   "inicio": 74.508,
+   "fim": 74.792
+  },
+  {
+   "palavra": "alguém",
+   "cena": 19,
+   "inicio": 74.845,
+   "fim": 75.095
+  },
+  {
+   "palavra": "não",
+   "cena": 19,
+   "inicio": 75.157,
+   "fim": 75.303
+  },
+  {
+   "palavra": "lavou",
+   "cena": 19,
+   "inicio": 75.374,
+   "fim": 75.646
+  },
+  {
+   "palavra": "a",
+   "cena": 19,
+   "inicio": 75.73,
+   "fim": 75.73
+  },
+  {
+   "palavra": "louça",
+   "cena": 19,
+   "inicio": 75.812,
+   "fim": 76.068
+  },
+  {
+   "palavra": "antes",
+   "cena": 19,
+   "inicio": 76.132,
+   "fim": 76.388
+  },
+  {
+   "palavra": "de",
+   "cena": 19,
+   "inicio": 76.47,
+   "fim": 76.57
+  },
+  {
+   "palavra": "viajar.",
+   "cena": 19,
+   "inicio": 76.652,
+   "fim": 76.968
+  },
+  {
+   "palavra": "Qual",
+   "cena": 20,
+   "inicio": 77.692,
+   "fim": 77.888
+  },
+  {
+   "palavra": "foi",
+   "cena": 20,
+   "inicio": 77.97,
+   "fim": 78.17
+  },
+  {
+   "palavra": "o",
+   "cena": 20,
+   "inicio": 78.29,
+   "fim": 78.29
+  },
+  {
+   "palavra": "melhor",
+   "cena": 20,
+   "inicio": 78.395,
+   "fim": 78.745
+  },
+  {
+   "palavra": "acidente",
+   "cena": 20,
+   "inicio": 78.814,
+   "fim": 79.286
+  },
+  {
+   "palavra": "da",
+   "cena": 20,
+   "inicio": 79.395,
+   "fim": 79.545
+  },
+  {
+   "palavra": "história?",
+   "cena": 20,
+   "inicio": 79.635,
+   "fim": 79.845
+  },
+  {
+   "palavra": "Comenta.",
+   "cena": 20,
+   "inicio": 80.39,
+   "fim": 80.75
+  },
+  {
+   "palavra": "E",
+   "cena": 21,
+   "inicio": 80.95,
+   "fim": 80.95
+  },
+  {
+   "palavra": "segue",
+   "cena": 21,
+   "inicio": 81.142,
+   "fim": 81.318
+  },
+  {
+   "palavra": "o",
+   "cena": 21,
+   "inicio": 81.41,
+   "fim": 81.41
+  },
+  {
+   "palavra": "@quebra.padrao",
+   "cena": 21,
+   "inicio": 81.495,
+   "fim": 81.972
+  }
+ ],
+ "cenas": [
+  {
+   "inicio": 0,
+   "fim": 3.255
+  },
+  {
+   "inicio": 3.255,
+   "fim": 7.47
+  },
+  {
+   "inicio": 7.47,
+   "fim": 10.593
+  },
+  {
+   "inicio": 10.593,
+   "fim": 13.847
+  },
+  {
+   "inicio": 13.847,
+   "fim": 17.48
+  },
+  {
+   "inicio": 17.48,
+   "fim": 21.990000000000002
+  },
+  {
+   "inicio": 21.990000000000002,
+   "fim": 25.085
+  },
+  {
+   "inicio": 25.085,
+   "fim": 27.007
+  },
+  {
+   "inicio": 27.007,
+   "fim": 30.540000000000003
+  },
+  {
+   "inicio": 30.540000000000003,
+   "fim": 35.498000000000005
+  },
+  {
+   "inicio": 35.498000000000005,
+   "fim": 40.24
+  },
+  {
+   "inicio": 40.24,
+   "fim": 44.56
+  },
+  {
+   "inicio": 44.56,
+   "fim": 49.22
+  },
+  {
+   "inicio": 49.22,
+   "fim": 53.17
+  },
+  {
+   "inicio": 53.17,
+   "fim": 57.325
+  },
+  {
+   "inicio": 57.325,
+   "fim": 62.215
+  },
+  {
+   "inicio": 62.215,
+   "fim": 66.035
+  },
+  {
+   "inicio": 66.035,
+   "fim": 69.72999999999999
+  },
+  {
+   "inicio": 69.72999999999999,
+   "fim": 73.945
+  },
+  {
+   "inicio": 73.945,
+   "fim": 77.54199999999999
+  },
+  {
+   "inicio": 77.54199999999999,
+   "fim": 80.8
+  },
+  {
+   "inicio": 80.8,
+   "fim": 83.60000000000001
+  }
+ ]
+}

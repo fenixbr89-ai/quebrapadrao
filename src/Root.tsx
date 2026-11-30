@@ -1,6 +1,7 @@
 import React from 'react';
 import {Composition} from 'remotion';
-import {FPS, Video, duracaoTotal} from './Video';
+import {FPS, Video, duracaoTotal, duracaoVideo} from './Video';
+import type {Roteiro, Timing} from './tipos';
 import {ROTEIROS} from './roteiros';
 
 export const RemotionRoot: React.FC = () => (
@@ -14,7 +15,8 @@ export const RemotionRoot: React.FC = () => (
 				fps={FPS}
 				width={1080}
 				height={1920}
-				defaultProps={{roteiro: r, storyboard: false}}
+				defaultProps={{roteiro: r, storyboard: false, timing: null as Timing | null}}
+				calculateMetadata={({props}) => ({durationInFrames: duracaoVideo(props.roteiro as Roteiro, props.timing as Timing | null)})}
 			/>
 		))}
 	</>

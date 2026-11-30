@@ -1,0 +1,997 @@
+[
+ {
+  "palavra": "A",
+  "inicio": 0.0,
+  "fim": 0.32
+ },
+ {
+  "palavra": "Torre",
+  "inicio": 0.32,
+  "fim": 0.68
+ },
+ {
+  "palavra": "de",
+  "inicio": 0.68,
+  "fim": 0.84
+ },
+ {
+  "palavra": "Pisa",
+  "inicio": 0.84,
+  "fim": 1.26
+ },
+ {
+  "palavra": "só",
+  "inicio": 1.26,
+  "fim": 1.6
+ },
+ {
+  "palavra": "está",
+  "inicio": 1.6,
+  "fim": 1.88
+ },
+ {
+  "palavra": "de",
+  "inicio": 1.88,
+  "fim": 2.06
+ },
+ {
+  "palavra": "pé,",
+  "inicio": 2.06,
+  "fim": 2.28
+ },
+ {
+  "palavra": "porque",
+  "inicio": 2.4,
+  "fim": 2.82
+ },
+ {
+  "palavra": "a",
+  "inicio": 2.82,
+  "fim": 2.96
+ },
+ {
+  "palavra": "obra",
+  "inicio": 2.96,
+  "fim": 3.18
+ },
+ {
+  "palavra": "parou.",
+  "inicio": 3.18,
+  "fim": 3.8
+ },
+ {
+  "palavra": "A",
+  "inicio": 4.42,
+  "fim": 4.62
+ },
+ {
+  "palavra": "construção",
+  "inicio": 4.62,
+  "fim": 5.08
+ },
+ {
+  "palavra": "começou",
+  "inicio": 5.08,
+  "fim": 5.42
+ },
+ {
+  "palavra": "em",
+  "inicio": 5.42,
+  "fim": 5.66
+ },
+ {
+  "palavra": "1173.",
+  "inicio": 5.66,
+  "fim": 6.74
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 7.6,
+  "fim": 7.94
+ },
+ {
+  "palavra": "é",
+  "inicio": 7.94,
+  "fim": 8.08
+ },
+ {
+  "palavra": "a",
+  "inicio": 8.08,
+  "fim": 8.2
+ },
+ {
+  "palavra": "Torre",
+  "inicio": 8.2,
+  "fim": 8.42
+ },
+ {
+  "palavra": "do",
+  "inicio": 8.42,
+  "fim": 8.56
+ },
+ {
+  "palavra": "Cino",
+  "inicio": 8.56,
+  "fim": 8.96
+ },
+ {
+  "palavra": "da",
+  "inicio": 8.96,
+  "fim": 9.18
+ },
+ {
+  "palavra": "Catedral",
+  "inicio": 9.18,
+  "fim": 9.76
+ },
+ {
+  "palavra": "de",
+  "inicio": 9.76,
+  "fim": 9.94
+ },
+ {
+  "palavra": "Pisa.",
+  "inicio": 9.94,
+  "fim": 10.28
+ },
+ {
+  "palavra": "No",
+  "inicio": 10.72,
+  "fim": 10.9
+ },
+ {
+  "palavra": "terceiro",
+  "inicio": 10.9,
+  "fim": 11.3
+ },
+ {
+  "palavra": "andar,",
+  "inicio": 11.3,
+  "fim": 11.5
+ },
+ {
+  "palavra": "ela",
+  "inicio": 11.86,
+  "fim": 11.98
+ },
+ {
+  "palavra": "já",
+  "inicio": 11.98,
+  "fim": 12.3
+ },
+ {
+  "palavra": "começou",
+  "inicio": 12.3,
+  "fim": 12.6
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.6,
+  "fim": 12.82
+ },
+ {
+  "palavra": "inclinar",
+  "inicio": 12.82,
+  "fim": 13.26
+ },
+ {
+  "palavra": "e",
+  "inicio": 13.26,
+  "fim": 13.78
+ },
+ {
+  "palavra": "pesa",
+  "inicio": 13.78,
+  "fim": 14.18
+ },
+ {
+  "palavra": "mais",
+  "inicio": 14.18,
+  "fim": 14.38
+ },
+ {
+  "palavra": "de",
+  "inicio": 14.38,
+  "fim": 14.58
+ },
+ {
+  "palavra": "14",
+  "inicio": 14.58,
+  "fim": 15.14
+ },
+ {
+  "palavra": "mil",
+  "inicio": 15.14,
+  "fim": 15.54
+ },
+ {
+  "palavra": "toneladas.",
+  "inicio": 15.54,
+  "fim": 16.2
+ },
+ {
+  "palavra": "O",
+  "inicio": 16.8,
+  "fim": 16.98
+ },
+ {
+  "palavra": "chão",
+  "inicio": 16.98,
+  "fim": 17.16
+ },
+ {
+  "palavra": "ali",
+  "inicio": 17.16,
+  "fim": 17.4
+ },
+ {
+  "palavra": "é",
+  "inicio": 17.4,
+  "fim": 17.6
+ },
+ {
+  "palavra": "mole,",
+  "inicio": 17.6,
+  "fim": 17.92
+ },
+ {
+  "palavra": "argila,",
+  "inicio": 18.34,
+  "fim": 18.84
+ },
+ {
+  "palavra": "areia",
+  "inicio": 19.18,
+  "fim": 19.6
+ },
+ {
+  "palavra": "e",
+  "inicio": 19.6,
+  "fim": 19.94
+ },
+ {
+  "palavra": "água.",
+  "inicio": 19.94,
+  "fim": 20.24
+ },
+ {
+  "palavra": "Aí,",
+  "inicio": 20.86,
+  "fim": 21.14
+ },
+ {
+  "palavra": "veio",
+  "inicio": 21.24,
+  "fim": 21.4
+ },
+ {
+  "palavra": "a",
+  "inicio": 21.4,
+  "fim": 21.56
+ },
+ {
+  "palavra": "guerra",
+  "inicio": 21.56,
+  "fim": 21.82
+ },
+ {
+  "palavra": "e",
+  "inicio": 21.82,
+  "fim": 22.2
+ },
+ {
+  "palavra": "a",
+  "inicio": 22.2,
+  "fim": 22.3
+ },
+ {
+  "palavra": "obra",
+  "inicio": 22.3,
+  "fim": 22.5
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 22.5,
+  "fim": 22.78
+ },
+ {
+  "palavra": "parada",
+  "inicio": 22.78,
+  "fim": 23.32
+ },
+ {
+  "palavra": "por",
+  "inicio": 23.32,
+  "fim": 23.52
+ },
+ {
+  "palavra": "quase",
+  "inicio": 23.52,
+  "fim": 23.84
+ },
+ {
+  "palavra": "100",
+  "inicio": 23.84,
+  "fim": 24.2
+ },
+ {
+  "palavra": "anos.",
+  "inicio": 24.2,
+  "fim": 24.5
+ },
+ {
+  "palavra": "Esse",
+  "inicio": 25.12,
+  "fim": 25.46
+ },
+ {
+  "palavra": "tempo",
+  "inicio": 25.46,
+  "fim": 25.88
+ },
+ {
+  "palavra": "deixou",
+  "inicio": 25.88,
+  "fim": 26.42
+ },
+ {
+  "palavra": "o",
+  "inicio": 26.42,
+  "fim": 26.54
+ },
+ {
+  "palavra": "solo",
+  "inicio": 26.54,
+  "fim": 26.76
+ },
+ {
+  "palavra": "se",
+  "inicio": 26.76,
+  "fim": 26.96
+ },
+ {
+  "palavra": "firmar.",
+  "inicio": 26.96,
+  "fim": 27.36
+ },
+ {
+  "palavra": "Se",
+  "inicio": 27.36,
+  "fim": 28.02
+ },
+ {
+  "palavra": "tivessem",
+  "inicio": 28.02,
+  "fim": 28.4
+ },
+ {
+  "palavra": "terminado",
+  "inicio": 28.4,
+  "fim": 28.88
+ },
+ {
+  "palavra": "direto,",
+  "inicio": 28.88,
+  "fim": 29.48
+ },
+ {
+  "palavra": "ela",
+  "inicio": 29.58,
+  "fim": 29.82
+ },
+ {
+  "palavra": "teria",
+  "inicio": 29.82,
+  "fim": 30.1
+ },
+ {
+  "palavra": "caído.",
+  "inicio": 30.1,
+  "fim": 30.48
+ },
+ {
+  "palavra": "No",
+  "inicio": 31.0,
+  "fim": 31.26
+ },
+ {
+  "palavra": "total,",
+  "inicio": 31.26,
+  "fim": 31.62
+ },
+ {
+  "palavra": "a",
+  "inicio": 32.0,
+  "fim": 32.12
+ },
+ {
+  "palavra": "Torre",
+  "inicio": 32.12,
+  "fim": 32.34
+ },
+ {
+  "palavra": "levou",
+  "inicio": 32.34,
+  "fim": 32.64
+ },
+ {
+  "palavra": "199",
+  "inicio": 32.64,
+  "fim": 33.44
+ },
+ {
+  "palavra": "anos",
+  "inicio": 33.44,
+  "fim": 34.2
+ },
+ {
+  "palavra": "para",
+  "inicio": 34.2,
+  "fim": 34.44
+ },
+ {
+  "palavra": "ficar",
+  "inicio": 34.44,
+  "fim": 34.62
+ },
+ {
+  "palavra": "pronta.",
+  "inicio": 34.62,
+  "fim": 35.0
+ },
+ {
+  "palavra": "Os",
+  "inicio": 35.5,
+  "fim": 35.68
+ },
+ {
+  "palavra": "construtores",
+  "inicio": 35.68,
+  "fim": 36.28
+ },
+ {
+  "palavra": "ainda",
+  "inicio": 36.28,
+  "fim": 36.52
+ },
+ {
+  "palavra": "tentaram",
+  "inicio": 36.52,
+  "fim": 37.0
+ },
+ {
+  "palavra": "disfarçar,",
+  "inicio": 37.0,
+  "fim": 37.62
+ },
+ {
+  "palavra": "fazendo",
+  "inicio": 37.88,
+  "fim": 38.32
+ },
+ {
+  "palavra": "os",
+  "inicio": 38.32,
+  "fim": 38.52
+ },
+ {
+  "palavra": "andares",
+  "inicio": 38.52,
+  "fim": 38.84
+ },
+ {
+  "palavra": "de",
+  "inicio": 38.84,
+  "fim": 39.06
+ },
+ {
+  "palavra": "cima",
+  "inicio": 39.06,
+  "fim": 39.38
+ },
+ {
+  "palavra": "mais",
+  "inicio": 39.38,
+  "fim": 39.66
+ },
+ {
+  "palavra": "altos",
+  "inicio": 39.66,
+  "fim": 40.16
+ },
+ {
+  "palavra": "de",
+  "inicio": 40.16,
+  "fim": 40.28
+ },
+ {
+  "palavra": "um",
+  "inicio": 40.28,
+  "fim": 40.38
+ },
+ {
+  "palavra": "lado.",
+  "inicio": 40.38,
+  "fim": 40.64
+ },
+ {
+  "palavra": "Ela",
+  "inicio": 41.16,
+  "fim": 41.34
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 41.34,
+  "fim": 41.56
+ },
+ {
+  "palavra": "curvada.",
+  "inicio": 41.56,
+  "fim": 42.18
+ },
+ {
+  "palavra": "Em",
+  "inicio": 42.82,
+  "fim": 43.0
+ },
+ {
+  "palavra": "1990,",
+  "inicio": 43.0,
+  "fim": 43.6
+ },
+ {
+  "palavra": "a",
+  "inicio": 44.4,
+  "fim": 44.48
+ },
+ {
+  "palavra": "inclinação",
+  "inicio": 44.48,
+  "fim": 44.86
+ },
+ {
+  "palavra": "era",
+  "inicio": 44.86,
+  "fim": 45.16
+ },
+ {
+  "palavra": "tão",
+  "inicio": 45.16,
+  "fim": 45.5
+ },
+ {
+  "palavra": "grande",
+  "inicio": 45.5,
+  "fim": 45.96
+ },
+ {
+  "palavra": "que",
+  "inicio": 45.96,
+  "fim": 46.18
+ },
+ {
+  "palavra": "ela",
+  "inicio": 46.18,
+  "fim": 46.28
+ },
+ {
+  "palavra": "foi",
+  "inicio": 46.28,
+  "fim": 46.46
+ },
+ {
+  "palavra": "fechada.",
+  "inicio": 46.46,
+  "fim": 47.02
+ },
+ {
+  "palavra": "O",
+  "inicio": 47.52,
+  "fim": 47.74
+ },
+ {
+  "palavra": "topo",
+  "inicio": 47.74,
+  "fim": 48.1
+ },
+ {
+  "palavra": "já",
+  "inicio": 48.1,
+  "fim": 48.22
+ },
+ {
+  "palavra": "estava",
+  "inicio": 48.22,
+  "fim": 48.54
+ },
+ {
+  "palavra": "mais",
+  "inicio": 48.54,
+  "fim": 48.74
+ },
+ {
+  "palavra": "de",
+  "inicio": 48.74,
+  "fim": 48.88
+ },
+ {
+  "palavra": "4",
+  "inicio": 48.88,
+  "fim": 49.36
+ },
+ {
+  "palavra": "metros",
+  "inicio": 49.36,
+  "fim": 49.82
+ },
+ {
+  "palavra": "fora",
+  "inicio": 49.82,
+  "fim": 50.18
+ },
+ {
+  "palavra": "do",
+  "inicio": 50.18,
+  "fim": 50.4
+ },
+ {
+  "palavra": "prumo.",
+  "inicio": 50.4,
+  "fim": 50.72
+ },
+ {
+  "palavra": "Primeiro,",
+  "inicio": 51.34,
+  "fim": 51.8
+ },
+ {
+  "palavra": "colocar",
+  "inicio": 52.02,
+  "fim": 52.3
+ },
+ {
+  "palavra": "um",
+  "inicio": 52.3,
+  "fim": 52.52
+ },
+ {
+  "palavra": "chumbo",
+  "inicio": 52.52,
+  "fim": 52.94
+ },
+ {
+  "palavra": "na",
+  "inicio": 52.94,
+  "fim": 53.1
+ },
+ {
+  "palavra": "base,",
+  "inicio": 53.1,
+  "fim": 53.48
+ },
+ {
+  "palavra": "do",
+  "inicio": 53.66,
+  "fim": 53.86
+ },
+ {
+  "palavra": "lado",
+  "inicio": 53.86,
+  "fim": 54.08
+ },
+ {
+  "palavra": "oposto.",
+  "inicio": 54.08,
+  "fim": 54.66
+ },
+ {
+  "palavra": "E",
+  "inicio": 54.66,
+  "fim": 55.26
+ },
+ {
+  "palavra": "cabos",
+  "inicio": 55.26,
+  "fim": 55.72
+ },
+ {
+  "palavra": "de",
+  "inicio": 55.72,
+  "fim": 55.9
+ },
+ {
+  "palavra": "aço",
+  "inicio": 55.9,
+  "fim": 56.2
+ },
+ {
+  "palavra": "seguraram",
+  "inicio": 56.2,
+  "fim": 56.72
+ },
+ {
+  "palavra": "a",
+  "inicio": 56.72,
+  "fim": 56.88
+ },
+ {
+  "palavra": "Torre",
+  "inicio": 56.88,
+  "fim": 57.14
+ },
+ {
+  "palavra": "durante",
+  "inicio": 57.14,
+  "fim": 57.38
+ },
+ {
+  "palavra": "a",
+  "inicio": 57.38,
+  "fim": 57.58
+ },
+ {
+  "palavra": "obra.",
+  "inicio": 57.58,
+  "fim": 57.8
+ },
+ {
+  "palavra": "Engenheiros",
+  "inicio": 58.38,
+  "fim": 59.02
+ },
+ {
+  "palavra": "tiraram",
+  "inicio": 59.02,
+  "fim": 59.42
+ },
+ {
+  "palavra": "terra",
+  "inicio": 59.42,
+  "fim": 59.78
+ },
+ {
+  "palavra": "de",
+  "inicio": 59.78,
+  "fim": 59.96
+ },
+ {
+  "palavra": "baixo,",
+  "inicio": 59.96,
+  "fim": 60.32
+ },
+ {
+  "palavra": "do",
+  "inicio": 60.42,
+  "fim": 60.56
+ },
+ {
+  "palavra": "lado",
+  "inicio": 60.56,
+  "fim": 60.76
+ },
+ {
+  "palavra": "mais",
+  "inicio": 60.76,
+  "fim": 60.98
+ },
+ {
+  "palavra": "alto.",
+  "inicio": 60.98,
+  "fim": 61.3
+ },
+ {
+  "palavra": "E",
+  "inicio": 61.84,
+  "fim": 61.88
+ },
+ {
+  "palavra": "ela",
+  "inicio": 61.88,
+  "fim": 61.98
+ },
+ {
+  "palavra": "voltou",
+  "inicio": 61.98,
+  "fim": 62.46
+ },
+ {
+  "palavra": "uns",
+  "inicio": 62.46,
+  "fim": 62.68
+ },
+ {
+  "palavra": "45",
+  "inicio": 62.68,
+  "fim": 63.28
+ },
+ {
+  "palavra": "centímetros.",
+  "inicio": 63.28,
+  "fim": 63.98
+ },
+ {
+  "palavra": "O",
+  "inicio": 64.48,
+  "fim": 64.6
+ },
+ {
+  "palavra": "suficiente",
+  "inicio": 64.6,
+  "fim": 64.94
+ },
+ {
+  "palavra": "para",
+  "inicio": 64.94,
+  "fim": 65.36
+ },
+ {
+  "palavra": "ficar",
+  "inicio": 65.36,
+  "fim": 65.56
+ },
+ {
+  "palavra": "segura",
+  "inicio": 65.56,
+  "fim": 65.98
+ },
+ {
+  "palavra": "por",
+  "inicio": 65.98,
+  "fim": 66.24
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 66.24,
+  "fim": 66.66
+ },
+ {
+  "palavra": "menos",
+  "inicio": 66.66,
+  "fim": 67.02
+ },
+ {
+  "palavra": "200",
+  "inicio": 67.02,
+  "fim": 67.44
+ },
+ {
+  "palavra": "anos.",
+  "inicio": 67.44,
+  "fim": 67.94
+ },
+ {
+  "palavra": "O",
+  "inicio": 68.6,
+  "fim": 68.78
+ },
+ {
+  "palavra": "erro",
+  "inicio": 68.78,
+  "fim": 69.0
+ },
+ {
+  "palavra": "que",
+  "inicio": 69.0,
+  "fim": 69.2
+ },
+ {
+  "palavra": "quase",
+  "inicio": 69.2,
+  "fim": 69.62
+ },
+ {
+  "palavra": "derrubou",
+  "inicio": 69.62,
+  "fim": 70.02
+ },
+ {
+  "palavra": "a",
+  "inicio": 70.02,
+  "fim": 70.16
+ },
+ {
+  "palavra": "Torre",
+  "inicio": 70.16,
+  "fim": 70.46
+ },
+ {
+  "palavra": "virou",
+  "inicio": 70.46,
+  "fim": 70.84
+ },
+ {
+  "palavra": "o",
+  "inicio": 70.84,
+  "fim": 70.92
+ },
+ {
+  "palavra": "motivo",
+  "inicio": 70.92,
+  "fim": 71.32
+ },
+ {
+  "palavra": "da",
+  "inicio": 71.32,
+  "fim": 71.52
+ },
+ {
+  "palavra": "fama",
+  "inicio": 71.52,
+  "fim": 71.96
+ },
+ {
+  "palavra": "dela.",
+  "inicio": 71.96,
+  "fim": 72.16
+ },
+ {
+  "palavra": "Você",
+  "inicio": 72.7,
+  "fim": 73.02
+ },
+ {
+  "palavra": "já",
+  "inicio": 73.02,
+  "fim": 73.22
+ },
+ {
+  "palavra": "tirou",
+  "inicio": 73.22,
+  "fim": 73.46
+ },
+ {
+  "palavra": "aquela",
+  "inicio": 73.46,
+  "fim": 73.64
+ },
+ {
+  "palavra": "foto",
+  "inicio": 73.64,
+  "fim": 73.98
+ },
+ {
+  "palavra": "segurando",
+  "inicio": 73.98,
+  "fim": 74.58
+ },
+ {
+  "palavra": "a",
+  "inicio": 74.58,
+  "fim": 74.68
+ },
+ {
+  "palavra": "Torre?",
+  "inicio": 74.68,
+  "fim": 74.98
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 75.44,
+  "fim": 75.82
+ },
+ {
+  "palavra": "e",
+  "inicio": 75.82,
+  "fim": 76.36
+ },
+ {
+  "palavra": "segue",
+  "inicio": 76.36,
+  "fim": 76.68
+ },
+ {
+  "palavra": "o",
+  "inicio": 76.68,
+  "fim": 76.84
+ },
+ {
+  "palavra": "quebra",
+  "inicio": 76.84,
+  "fim": 77.02
+ },
+ {
+  "palavra": "-padrão.",
+  "inicio": 77.02,
+  "fim": 77.36
+ }
+]

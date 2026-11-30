@@ -50,3 +50,11 @@ export type Roteiro = {
 	pergunta: string;
 	cenas: Cena[];
 };
+
+/** Tempos reais da narração (gerado por scripts/sincronizar.ts). Segundos. */
+export type Timing = {
+	duracaoAudio: number;
+	divergencia: number;
+	palavras: {palavra: string; cena: number; inicio: number; fim: number}[];
+	cenas: {inicio: number; fim: number}[];
+};

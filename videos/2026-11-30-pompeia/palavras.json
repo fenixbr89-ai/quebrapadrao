@@ -1,0 +1,957 @@
+[
+ {
+  "palavra": "Em",
+  "inicio": 0.0,
+  "fim": 0.4
+ },
+ {
+  "palavra": "Pompeia,",
+  "inicio": 0.4,
+  "fim": 1.0
+ },
+ {
+  "palavra": "quase",
+  "inicio": 1.26,
+  "fim": 1.46
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 1.46,
+  "fim": 1.88
+ },
+ {
+  "palavra": "morreu",
+  "inicio": 1.88,
+  "fim": 2.38
+ },
+ {
+  "palavra": "por",
+  "inicio": 2.38,
+  "fim": 2.6
+ },
+ {
+  "palavra": "causa",
+  "inicio": 2.6,
+  "fim": 2.9
+ },
+ {
+  "palavra": "da",
+  "inicio": 2.9,
+  "fim": 3.14
+ },
+ {
+  "palavra": "lava.",
+  "inicio": 3.14,
+  "fim": 3.46
+ },
+ {
+  "palavra": "Era",
+  "inicio": 3.92,
+  "fim": 4.18
+ },
+ {
+  "palavra": "o",
+  "inicio": 4.18,
+  "fim": 4.32
+ },
+ {
+  "palavra": "ano",
+  "inicio": 4.32,
+  "fim": 4.44
+ },
+ {
+  "palavra": "79,",
+  "inicio": 4.44,
+  "fim": 5.06
+ },
+ {
+  "palavra": "no",
+  "inicio": 5.44,
+  "fim": 5.54
+ },
+ {
+  "palavra": "Império",
+  "inicio": 5.54,
+  "fim": 5.92
+ },
+ {
+  "palavra": "Romano.",
+  "inicio": 5.92,
+  "fim": 6.4
+ },
+ {
+  "palavra": "Pompeia",
+  "inicio": 6.9,
+  "fim": 7.58
+ },
+ {
+  "palavra": "era",
+  "inicio": 7.58,
+  "fim": 7.7
+ },
+ {
+  "palavra": "uma",
+  "inicio": 7.7,
+  "fim": 7.84
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 7.84,
+  "fim": 8.14
+ },
+ {
+  "palavra": "rica,",
+  "inicio": 8.14,
+  "fim": 8.76
+ },
+ {
+  "palavra": "com",
+  "inicio": 8.94,
+  "fim": 9.16
+ },
+ {
+  "palavra": "uns",
+  "inicio": 9.16,
+  "fim": 9.52
+ },
+ {
+  "palavra": "11",
+  "inicio": 9.52,
+  "fim": 9.74
+ },
+ {
+  "palavra": "mil",
+  "inicio": 9.74,
+  "fim": 9.98
+ },
+ {
+  "palavra": "habitantes.",
+  "inicio": 9.98,
+  "fim": 10.5
+ },
+ {
+  "palavra": "Pompeia",
+  "inicio": 11.28,
+  "fim": 11.96
+ },
+ {
+  "palavra": "ficava",
+  "inicio": 11.96,
+  "fim": 12.3
+ },
+ {
+  "palavra": "ao",
+  "inicio": 12.3,
+  "fim": 12.56
+ },
+ {
+  "palavra": "pé",
+  "inicio": 12.56,
+  "fim": 12.72
+ },
+ {
+  "palavra": "do",
+  "inicio": 12.72,
+  "fim": 12.88
+ },
+ {
+  "palavra": "Vesúvio.",
+  "inicio": 12.88,
+  "fim": 13.58
+ },
+ {
+  "palavra": "Ninguém",
+  "inicio": 13.98,
+  "fim": 14.36
+ },
+ {
+  "palavra": "sabia",
+  "inicio": 14.36,
+  "fim": 14.72
+ },
+ {
+  "palavra": "que",
+  "inicio": 14.72,
+  "fim": 14.96
+ },
+ {
+  "palavra": "era",
+  "inicio": 14.96,
+  "fim": 15.04
+ },
+ {
+  "palavra": "um",
+  "inicio": 15.04,
+  "fim": 15.16
+ },
+ {
+  "palavra": "vulcão.",
+  "inicio": 15.16,
+  "fim": 15.48
+ },
+ {
+  "palavra": "Quando",
+  "inicio": 16.34,
+  "fim": 16.56
+ },
+ {
+  "palavra": "ele",
+  "inicio": 16.56,
+  "fim": 16.72
+ },
+ {
+  "palavra": "acordou,",
+  "inicio": 16.72,
+  "fim": 17.18
+ },
+ {
+  "palavra": "primeiro",
+  "inicio": 17.52,
+  "fim": 17.82
+ },
+ {
+  "palavra": "choveram",
+  "inicio": 17.82,
+  "fim": 18.18
+ },
+ {
+  "palavra": "pedras",
+  "inicio": 18.18,
+  "fim": 18.68
+ },
+ {
+  "palavra": "e",
+  "inicio": 18.68,
+  "fim": 18.82
+ },
+ {
+  "palavra": "cinzas.",
+  "inicio": 18.82,
+  "fim": 19.22
+ },
+ {
+  "palavra": "A",
+  "inicio": 19.8,
+  "fim": 19.98
+ },
+ {
+  "palavra": "nuvem",
+  "inicio": 19.98,
+  "fim": 20.3
+ },
+ {
+  "palavra": "da",
+  "inicio": 20.3,
+  "fim": 20.44
+ },
+ {
+  "palavra": "erupção",
+  "inicio": 20.44,
+  "fim": 20.9
+ },
+ {
+  "palavra": "subiu",
+  "inicio": 20.9,
+  "fim": 21.32
+ },
+ {
+  "palavra": "mais",
+  "inicio": 21.32,
+  "fim": 21.5
+ },
+ {
+  "palavra": "de",
+  "inicio": 21.5,
+  "fim": 21.68
+ },
+ {
+  "palavra": "30",
+  "inicio": 21.68,
+  "fim": 22.14
+ },
+ {
+  "palavra": "quilômetros.",
+  "inicio": 22.14,
+  "fim": 22.8
+ },
+ {
+  "palavra": "Muita",
+  "inicio": 23.52,
+  "fim": 23.96
+ },
+ {
+  "palavra": "gente",
+  "inicio": 23.96,
+  "fim": 24.18
+ },
+ {
+  "palavra": "fugiu",
+  "inicio": 24.18,
+  "fim": 24.66
+ },
+ {
+  "palavra": "nessa",
+  "inicio": 24.66,
+  "fim": 24.88
+ },
+ {
+  "palavra": "hora",
+  "inicio": 24.88,
+  "fim": 25.16
+ },
+ {
+  "palavra": "e",
+  "inicio": 25.16,
+  "fim": 25.7
+ },
+ {
+  "palavra": "se",
+  "inicio": 25.7,
+  "fim": 25.8
+ },
+ {
+  "palavra": "salvou.",
+  "inicio": 25.8,
+  "fim": 26.16
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 26.88,
+  "fim": 27.14
+ },
+ {
+  "palavra": "quem",
+  "inicio": 27.14,
+  "fim": 27.36
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 27.36,
+  "fim": 27.72
+ },
+ {
+  "palavra": "enfrentou",
+  "inicio": 27.72,
+  "fim": 28.58
+ },
+ {
+  "palavra": "algo",
+  "inicio": 28.58,
+  "fim": 28.86
+ },
+ {
+  "palavra": "pior.",
+  "inicio": 28.86,
+  "fim": 29.22
+ },
+ {
+  "palavra": "Uma",
+  "inicio": 29.73,
+  "fim": 30.06
+ },
+ {
+  "palavra": "nuvem",
+  "inicio": 30.06,
+  "fim": 30.5
+ },
+ {
+  "palavra": "de",
+  "inicio": 30.5,
+  "fim": 30.64
+ },
+ {
+  "palavra": "gás",
+  "inicio": 30.64,
+  "fim": 31.04
+ },
+ {
+  "palavra": "e",
+  "inicio": 31.04,
+  "fim": 31.24
+ },
+ {
+  "palavra": "cinzas",
+  "inicio": 31.24,
+  "fim": 31.66
+ },
+ {
+  "palavra": "às",
+  "inicio": 31.66,
+  "fim": 31.94
+ },
+ {
+  "palavra": "centenas",
+  "inicio": 31.94,
+  "fim": 32.46
+ },
+ {
+  "palavra": "de",
+  "inicio": 32.46,
+  "fim": 32.64
+ },
+ {
+  "palavra": "graus,",
+  "inicio": 32.64,
+  "fim": 33.04
+ },
+ {
+  "palavra": "descendo",
+  "inicio": 33.3,
+  "fim": 33.8
+ },
+ {
+  "palavra": "a",
+  "inicio": 33.8,
+  "fim": 33.92
+ },
+ {
+  "palavra": "montanha",
+  "inicio": 33.92,
+  "fim": 34.32
+ },
+ {
+  "palavra": "mais",
+  "inicio": 34.32,
+  "fim": 34.58
+ },
+ {
+  "palavra": "rápido",
+  "inicio": 34.58,
+  "fim": 34.98
+ },
+ {
+  "palavra": "que",
+  "inicio": 34.98,
+  "fim": 35.2
+ },
+ {
+  "palavra": "um",
+  "inicio": 35.2,
+  "fim": 35.32
+ },
+ {
+  "palavra": "carro.",
+  "inicio": 35.32,
+  "fim": 35.66
+ },
+ {
+  "palavra": "As",
+  "inicio": 36.36,
+  "fim": 36.74
+ },
+ {
+  "palavra": "pessoas",
+  "inicio": 36.74,
+  "fim": 37.08
+ },
+ {
+  "palavra": "morreram",
+  "inicio": 37.08,
+  "fim": 37.56
+ },
+ {
+  "palavra": "em",
+  "inicio": 37.56,
+  "fim": 37.72
+ },
+ {
+  "palavra": "minutos,",
+  "inicio": 37.72,
+  "fim": 38.14
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 38.6,
+  "fim": 38.92
+ },
+ {
+  "palavra": "calor",
+  "inicio": 38.92,
+  "fim": 39.38
+ },
+ {
+  "palavra": "e",
+  "inicio": 39.38,
+  "fim": 39.74
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 39.74,
+  "fim": 40.0
+ },
+ {
+  "palavra": "ar",
+  "inicio": 40.0,
+  "fim": 40.22
+ },
+ {
+  "palavra": "irrespirável.",
+  "inicio": 40.22,
+  "fim": 40.94
+ },
+ {
+  "palavra": "A",
+  "inicio": 41.66,
+  "fim": 41.8
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 41.8,
+  "fim": 42.04
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 42.04,
+  "fim": 42.48
+ },
+ {
+  "palavra": "enterrada",
+  "inicio": 42.48,
+  "fim": 43.06
+ },
+ {
+  "palavra": "sob",
+  "inicio": 43.06,
+  "fim": 43.34
+ },
+ {
+  "palavra": "uns",
+  "inicio": 43.34,
+  "fim": 43.52
+ },
+ {
+  "palavra": "6",
+  "inicio": 43.52,
+  "fim": 43.76
+ },
+ {
+  "palavra": "metros",
+  "inicio": 43.76,
+  "fim": 44.2
+ },
+ {
+  "palavra": "de",
+  "inicio": 44.2,
+  "fim": 44.4
+ },
+ {
+  "palavra": "cinzas.",
+  "inicio": 44.4,
+  "fim": 44.76
+ },
+ {
+  "palavra": "A",
+  "inicio": 45.54,
+  "fim": 45.7
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 45.7,
+  "fim": 45.9
+ },
+ {
+  "palavra": "vizinha,",
+  "inicio": 45.9,
+  "fim": 46.48
+ },
+ {
+  "palavra": "Herculano,",
+  "inicio": 46.58,
+  "fim": 47.06
+ },
+ {
+  "palavra": "também",
+  "inicio": 47.32,
+  "fim": 47.52
+ },
+ {
+  "palavra": "foi",
+  "inicio": 47.52,
+  "fim": 47.78
+ },
+ {
+  "palavra": "destruída",
+  "inicio": 47.78,
+  "fim": 48.34
+ },
+ {
+  "palavra": "e",
+  "inicio": 48.85,
+  "fim": 49.18
+ },
+ {
+  "palavra": "foi",
+  "inicio": 49.18,
+  "fim": 49.3
+ },
+ {
+  "palavra": "esquecida",
+  "inicio": 49.3,
+  "fim": 49.94
+ },
+ {
+  "palavra": "por",
+  "inicio": 49.94,
+  "fim": 50.16
+ },
+ {
+  "palavra": "mais",
+  "inicio": 50.16,
+  "fim": 50.36
+ },
+ {
+  "palavra": "de",
+  "inicio": 50.36,
+  "fim": 50.52
+ },
+ {
+  "palavra": "1",
+  "inicio": 50.52,
+  "fim": 50.66
+ },
+ {
+  "palavra": ".600",
+  "inicio": 50.66,
+  "fim": 51.06
+ },
+ {
+  "palavra": "anos.",
+  "inicio": 51.06,
+  "fim": 51.66
+ },
+ {
+  "palavra": "Com",
+  "inicio": 52.48,
+  "fim": 52.72
+ },
+ {
+  "palavra": "o",
+  "inicio": 52.72,
+  "fim": 52.88
+ },
+ {
+  "palavra": "tempo,",
+  "inicio": 52.88,
+  "fim": 53.12
+ },
+ {
+  "palavra": "os",
+  "inicio": 53.4,
+  "fim": 53.48
+ },
+ {
+  "palavra": "corpos",
+  "inicio": 53.48,
+  "fim": 53.84
+ },
+ {
+  "palavra": "sumiram",
+  "inicio": 53.84,
+  "fim": 54.36
+ },
+ {
+  "palavra": "e",
+  "inicio": 54.36,
+  "fim": 54.62
+ },
+ {
+  "palavra": "deixaram",
+  "inicio": 54.62,
+  "fim": 54.96
+ },
+ {
+  "palavra": "buracos",
+  "inicio": 54.96,
+  "fim": 55.48
+ },
+ {
+  "palavra": "nas",
+  "inicio": 55.48,
+  "fim": 55.64
+ },
+ {
+  "palavra": "cinzas.",
+  "inicio": 55.64,
+  "fim": 55.94
+ },
+ {
+  "palavra": "Os",
+  "inicio": 56.42,
+  "fim": 56.82
+ },
+ {
+  "palavra": "arqueólogos",
+  "inicio": 56.82,
+  "fim": 57.54
+ },
+ {
+  "palavra": "encheram",
+  "inicio": 57.54,
+  "fim": 58.16
+ },
+ {
+  "palavra": "esses",
+  "inicio": 58.16,
+  "fim": 58.3
+ },
+ {
+  "palavra": "buracos",
+  "inicio": 58.3,
+  "fim": 58.88
+ },
+ {
+  "palavra": "com",
+  "inicio": 58.88,
+  "fim": 59.04
+ },
+ {
+  "palavra": "gesso",
+  "inicio": 59.04,
+  "fim": 59.52
+ },
+ {
+  "palavra": "e",
+  "inicio": 59.94,
+  "fim": 60.34
+ },
+ {
+  "palavra": "reapareceram",
+  "inicio": 60.34,
+  "fim": 61.26
+ },
+ {
+  "palavra": "as",
+  "inicio": 61.26,
+  "fim": 61.38
+ },
+ {
+  "palavra": "posições",
+  "inicio": 61.38,
+  "fim": 61.84
+ },
+ {
+  "palavra": "exatas",
+  "inicio": 61.84,
+  "fim": 62.7
+ },
+ {
+  "palavra": "dos",
+  "inicio": 62.7,
+  "fim": 63.16
+ },
+ {
+  "palavra": "últimos",
+  "inicio": 63.16,
+  "fim": 63.5
+ },
+ {
+  "palavra": "segundos.",
+  "inicio": 63.5,
+  "fim": 64.0
+ },
+ {
+  "palavra": "Até",
+  "inicio": 64.46,
+  "fim": 64.92
+ },
+ {
+  "palavra": "pães",
+  "inicio": 64.92,
+  "fim": 65.32
+ },
+ {
+  "palavra": "carbonizados",
+  "inicio": 65.32,
+  "fim": 65.98
+ },
+ {
+  "palavra": "foram",
+  "inicio": 65.98,
+  "fim": 66.24
+ },
+ {
+  "palavra": "achados",
+  "inicio": 66.24,
+  "fim": 66.76
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 66.76,
+  "fim": 67.06
+ },
+ {
+  "palavra": "dos",
+  "inicio": 67.06,
+  "fim": 67.34
+ },
+ {
+  "palavra": "fornos.",
+  "inicio": 67.34,
+  "fim": 67.7
+ },
+ {
+  "palavra": "Hoje,",
+  "inicio": 68.38,
+  "fim": 68.7
+ },
+ {
+  "palavra": "Pompeia",
+  "inicio": 69.02,
+  "fim": 69.42
+ },
+ {
+  "palavra": "recebe",
+  "inicio": 69.42,
+  "fim": 69.82
+ },
+ {
+  "palavra": "milhões",
+  "inicio": 69.82,
+  "fim": 70.2
+ },
+ {
+  "palavra": "de",
+  "inicio": 70.2,
+  "fim": 70.48
+ },
+ {
+  "palavra": "visitantes",
+  "inicio": 70.48,
+  "fim": 70.92
+ },
+ {
+  "palavra": "por",
+  "inicio": 70.92,
+  "fim": 71.18
+ },
+ {
+  "palavra": "ano,",
+  "inicio": 71.18,
+  "fim": 71.4
+ },
+ {
+  "palavra": "e",
+  "inicio": 71.92,
+  "fim": 72.04
+ },
+ {
+  "palavra": "o",
+  "inicio": 72.04,
+  "fim": 72.12
+ },
+ {
+  "palavra": "Vesúvio",
+  "inicio": 72.12,
+  "fim": 72.62
+ },
+ {
+  "palavra": "continua",
+  "inicio": 72.62,
+  "fim": 73.2
+ },
+ {
+  "palavra": "ativo.",
+  "inicio": 73.2,
+  "fim": 73.86
+ },
+ {
+  "palavra": "Pompeia",
+  "inicio": 74.42,
+  "fim": 75.06
+ },
+ {
+  "palavra": "não",
+  "inicio": 75.06,
+  "fim": 75.22
+ },
+ {
+  "palavra": "foi",
+  "inicio": 75.22,
+  "fim": 75.48
+ },
+ {
+  "palavra": "coberta",
+  "inicio": 75.48,
+  "fim": 75.88
+ },
+ {
+  "palavra": "por",
+  "inicio": 75.88,
+  "fim": 76.04
+ },
+ {
+  "palavra": "lava,",
+  "inicio": 76.04,
+  "fim": 76.3
+ },
+ {
+  "palavra": "foi",
+  "inicio": 76.7,
+  "fim": 76.96
+ },
+ {
+  "palavra": "congelada",
+  "inicio": 76.96,
+  "fim": 77.78
+ },
+ {
+  "palavra": "no",
+  "inicio": 77.78,
+  "fim": 77.92
+ },
+ {
+  "palavra": "tempo.",
+  "inicio": 77.92,
+  "fim": 78.24
+ },
+ {
+  "palavra": "Você",
+  "inicio": 78.96,
+  "fim": 79.22
+ },
+ {
+  "palavra": "visitaria",
+  "inicio": 79.22,
+  "fim": 79.66
+ },
+ {
+  "palavra": "Pompeia?",
+  "inicio": 79.66,
+  "fim": 80.12
+ },
+ {
+  "palavra": "Comenta",
+  "inicio": 80.6,
+  "fim": 80.92
+ },
+ {
+  "palavra": "e",
+  "inicio": 80.92,
+  "fim": 81.44
+ },
+ {
+  "palavra": "segue",
+  "inicio": 81.44,
+  "fim": 81.7
+ },
+ {
+  "palavra": "o",
+  "inicio": 81.7,
+  "fim": 81.82
+ },
+ {
+  "palavra": "que",
+  "inicio": 81.82,
+  "fim": 81.92
+ },
+ {
+  "palavra": "abra",
+  "inicio": 81.92,
+  "fim": 82.04
+ },
+ {
+  "palavra": "padrão.",
+  "inicio": 82.04,
+  "fim": 82.38
+ }
+]

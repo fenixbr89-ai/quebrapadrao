@@ -1,0 +1,1320 @@
+{
+ "duracaoAudio": 79.96,
+ "divergencia": 0.001,
+ "palavras": [
+  {
+   "palavra": "Ficar",
+   "cena": 0,
+   "inicio": 0.048,
+   "fim": 0.432
+  },
+  {
+   "palavra": "24",
+   "cena": 0,
+   "inicio": 0.595,
+   "fim": 0.825
+  },
+  {
+   "palavra": "horas",
+   "cena": 0,
+   "inicio": 0.994,
+   "fim": 1.426
+  },
+  {
+   "palavra": "sem",
+   "cena": 0,
+   "inicio": 1.51,
+   "fim": 1.63
+  },
+  {
+   "palavra": "dormir",
+   "cena": 0,
+   "inicio": 1.685,
+   "fim": 1.935
+  },
+  {
+   "palavra": "é",
+   "cena": 0,
+   "inicio": 2.19,
+   "fim": 2.19
+  },
+  {
+   "palavra": "como",
+   "cena": 0,
+   "inicio": 2.453,
+   "fim": 2.647
+  },
+  {
+   "palavra": "dirigir",
+   "cena": 0,
+   "inicio": 2.714,
+   "fim": 3.126
+  },
+  {
+   "palavra": "bêbado.",
+   "cena": 0,
+   "inicio": 3.188,
+   "fim": 3.472
+  },
+  {
+   "palavra": "Com",
+   "cena": 1,
+   "inicio": 3.98,
+   "fim": 4.14
+  },
+  {
+   "palavra": "17",
+   "cena": 1,
+   "inicio": 4.345,
+   "fim": 4.675
+  },
+  {
+   "palavra": "horas",
+   "cena": 1,
+   "inicio": 4.876,
+   "fim": 5.164
+  },
+  {
+   "palavra": "acordado,",
+   "cena": 1,
+   "inicio": 5.24,
+   "fim": 5.8
+  },
+  {
+   "palavra": "seus",
+   "cena": 1,
+   "inicio": 6.072,
+   "fim": 6.147
+  },
+  {
+   "palavra": "reflexos",
+   "cena": 1,
+   "inicio": 6.2,
+   "fim": 6.76
+  },
+  {
+   "palavra": "já",
+   "cena": 1,
+   "inicio": 6.85,
+   "fim": 6.95
+  },
+  {
+   "palavra": "pioram.",
+   "cena": 1,
+   "inicio": 7.038,
+   "fim": 7.422
+  },
+  {
+   "palavra": "Com",
+   "cena": 2,
+   "inicio": 7.837,
+   "fim": 7.983
+  },
+  {
+   "palavra": "24,",
+   "cena": 2,
+   "inicio": 8.135,
+   "fim": 8.365
+  },
+  {
+   "palavra": "ficam",
+   "cena": 2,
+   "inicio": 8.906,
+   "fim": 9.114
+  },
+  {
+   "palavra": "parecidos",
+   "cena": 2,
+   "inicio": 9.172,
+   "fim": 9.688
+  },
+  {
+   "palavra": "com",
+   "cena": 2,
+   "inicio": 9.77,
+   "fim": 9.97
+  },
+  {
+   "palavra": "os",
+   "cena": 2,
+   "inicio": 10.055,
+   "fim": 10.125
+  },
+  {
+   "palavra": "de",
+   "cena": 2,
+   "inicio": 10.185,
+   "fim": 10.235
+  },
+  {
+   "palavra": "quem",
+   "cena": 2,
+   "inicio": 10.277,
+   "fim": 10.383
+  },
+  {
+   "palavra": "passou",
+   "cena": 2,
+   "inicio": 10.44,
+   "fim": 10.84
+  },
+  {
+   "palavra": "do",
+   "cena": 2,
+   "inicio": 10.935,
+   "fim": 11.045
+  },
+  {
+   "palavra": "limite",
+   "cena": 2,
+   "inicio": 11.128,
+   "fim": 11.412
+  },
+  {
+   "palavra": "do",
+   "cena": 2,
+   "inicio": 11.505,
+   "fim": 11.635
+  },
+  {
+   "palavra": "álcool.",
+   "cena": 2,
+   "inicio": 11.722,
+   "fim": 11.938
+  },
+  {
+   "palavra": "O",
+   "cena": 3,
+   "inicio": 12.76,
+   "fim": 12.76
+  },
+  {
+   "palavra": "cérebro",
+   "cena": 3,
+   "inicio": 12.87,
+   "fim": 13.23
+  },
+  {
+   "palavra": "começa",
+   "cena": 3,
+   "inicio": 13.283,
+   "fim": 13.517
+  },
+  {
+   "palavra": "a",
+   "cena": 3,
+   "inicio": 13.62,
+   "fim": 13.62
+  },
+  {
+   "palavra": "tirar",
+   "cena": 3,
+   "inicio": 13.716,
+   "fim": 13.844
+  },
+  {
+   "palavra": "microcochilos:",
+   "cena": 3,
+   "inicio": 13.895,
+   "fim": 14.745
+  },
+  {
+   "palavra": "apagões",
+   "cena": 4,
+   "inicio": 15.214,
+   "fim": 15.626
+  },
+  {
+   "palavra": "de",
+   "cena": 4,
+   "inicio": 15.705,
+   "fim": 15.795
+  },
+  {
+   "palavra": "poucos",
+   "cena": 4,
+   "inicio": 15.873,
+   "fim": 16.207
+  },
+  {
+   "palavra": "segundos",
+   "cena": 4,
+   "inicio": 16.266,
+   "fim": 16.634
+  },
+  {
+   "palavra": "que",
+   "cena": 4,
+   "inicio": 16.72,
+   "fim": 16.96
+  },
+  {
+   "palavra": "você",
+   "cena": 4,
+   "inicio": 17.045,
+   "fim": 17.195
+  },
+  {
+   "palavra": "nem",
+   "cena": 4,
+   "inicio": 17.277,
+   "fim": 17.503
+  },
+  {
+   "palavra": "percebe.",
+   "cena": 4,
+   "inicio": 17.594,
+   "fim": 18.006
+  },
+  {
+   "palavra": "A",
+   "cena": 5,
+   "inicio": 18.61,
+   "fim": 18.61
+  },
+  {
+   "palavra": "memória",
+   "cena": 5,
+   "inicio": 18.699,
+   "fim": 18.921
+  },
+  {
+   "palavra": "falha:",
+   "cena": 5,
+   "inicio": 18.986,
+   "fim": 19.354
+  },
+  {
+   "palavra": "é",
+   "cena": 5,
+   "inicio": 19.56,
+   "fim": 19.56
+  },
+  {
+   "palavra": "dormindo",
+   "cena": 5,
+   "inicio": 19.751,
+   "fim": 20.189
+  },
+  {
+   "palavra": "que",
+   "cena": 5,
+   "inicio": 20.25,
+   "fim": 20.37
+  },
+  {
+   "palavra": "o",
+   "cena": 5,
+   "inicio": 20.46,
+   "fim": 20.46
+  },
+  {
+   "palavra": "cérebro",
+   "cena": 5,
+   "inicio": 20.543,
+   "fim": 20.817
+  },
+  {
+   "palavra": "grava",
+   "cena": 5,
+   "inicio": 20.882,
+   "fim": 21.218
+  },
+  {
+   "palavra": "o",
+   "cena": 5,
+   "inicio": 21.31,
+   "fim": 21.31
+  },
+  {
+   "palavra": "que",
+   "cena": 5,
+   "inicio": 21.37,
+   "fim": 21.41
+  },
+  {
+   "palavra": "aprendeu.",
+   "cena": 5,
+   "inicio": 21.445,
+   "fim": 21.795
+  },
+  {
+   "palavra": "Durante",
+   "cena": 6,
+   "inicio": 22.306,
+   "fim": 22.614
+  },
+  {
+   "palavra": "o",
+   "cena": 6,
+   "inicio": 22.72,
+   "fim": 22.72
+  },
+  {
+   "palavra": "sono,",
+   "cena": 6,
+   "inicio": 22.83,
+   "fim": 23.01
+  },
+  {
+   "palavra": "o",
+   "cena": 6,
+   "inicio": 23.3,
+   "fim": 23.3
+  },
+  {
+   "palavra": "cérebro",
+   "cena": 6,
+   "inicio": 23.326,
+   "fim": 23.634
+  },
+  {
+   "palavra": "também",
+   "cena": 6,
+   "inicio": 23.692,
+   "fim": 24.008
+  },
+  {
+   "palavra": "faz",
+   "cena": 6,
+   "inicio": 24.083,
+   "fim": 24.257
+  },
+  {
+   "palavra": "uma",
+   "cena": 6,
+   "inicio": 24.33,
+   "fim": 24.45
+  },
+  {
+   "palavra": "faxina.",
+   "cena": 6,
+   "inicio": 24.522,
+   "fim": 24.938
+  },
+  {
+   "palavra": "Ele",
+   "cena": 7,
+   "inicio": 25.34,
+   "fim": 25.5
+  },
+  {
+   "palavra": "lava",
+   "cena": 7,
+   "inicio": 25.585,
+   "fim": 25.855
+  },
+  {
+   "palavra": "os",
+   "cena": 7,
+   "inicio": 25.955,
+   "fim": 26.065
+  },
+  {
+   "palavra": "resíduos",
+   "cena": 7,
+   "inicio": 26.158,
+   "fim": 26.682
+  },
+  {
+   "palavra": "que",
+   "cena": 7,
+   "inicio": 26.743,
+   "fim": 26.837
+  },
+  {
+   "palavra": "se",
+   "cena": 7,
+   "inicio": 26.885,
+   "fim": 26.935
+  },
+  {
+   "palavra": "acumulam",
+   "cena": 7,
+   "inicio": 26.995,
+   "fim": 27.485
+  },
+  {
+   "palavra": "enquanto",
+   "cena": 7,
+   "inicio": 27.541,
+   "fim": 27.839
+  },
+  {
+   "palavra": "você",
+   "cena": 7,
+   "inicio": 27.91,
+   "fim": 28.21
+  },
+  {
+   "palavra": "está",
+   "cena": 7,
+   "inicio": 28.285,
+   "fim": 28.435
+  },
+  {
+   "palavra": "acordado.",
+   "cena": 7,
+   "inicio": 28.492,
+   "fim": 28.948
+  },
+  {
+   "palavra": "O",
+   "cena": 8,
+   "inicio": 29.29,
+   "fim": 29.29
+  },
+  {
+   "palavra": "corpo",
+   "cena": 8,
+   "inicio": 29.628,
+   "fim": 29.852
+  },
+  {
+   "palavra": "produz",
+   "cena": 8,
+   "inicio": 29.917,
+   "fim": 30.283
+  },
+  {
+   "palavra": "mais",
+   "cena": 8,
+   "inicio": 30.367,
+   "fim": 30.652
+  },
+  {
+   "palavra": "cortisol,",
+   "cena": 8,
+   "inicio": 30.734,
+   "fim": 31.206
+  },
+  {
+   "palavra": "o",
+   "cena": 8,
+   "inicio": 31.6,
+   "fim": 31.6
+  },
+  {
+   "palavra": "hormônio",
+   "cena": 8,
+   "inicio": 31.641,
+   "fim": 31.939
+  },
+  {
+   "palavra": "do",
+   "cena": 8,
+   "inicio": 31.99,
+   "fim": 32.05
+  },
+  {
+   "palavra": "estresse.",
+   "cena": 8,
+   "inicio": 32.105,
+   "fim": 32.455
+  },
+  {
+   "palavra": "E",
+   "cena": 9,
+   "inicio": 33,
+   "fim": 33
+  },
+  {
+   "palavra": "mais",
+   "cena": 9,
+   "inicio": 33.13,
+   "fim": 33.31
+  },
+  {
+   "palavra": "grelina,",
+   "cena": 9,
+   "inicio": 33.384,
+   "fim": 33.916
+  },
+  {
+   "palavra": "o",
+   "cena": 9,
+   "inicio": 34.24,
+   "fim": 34.24
+  },
+  {
+   "palavra": "hormônio",
+   "cena": 9,
+   "inicio": 34.306,
+   "fim": 34.674
+  },
+  {
+   "palavra": "da",
+   "cena": 9,
+   "inicio": 34.73,
+   "fim": 34.79
+  },
+  {
+   "palavra": "fome.",
+   "cena": 9,
+   "inicio": 34.86,
+   "fim": 35.1
+  },
+  {
+   "palavra": "Por",
+   "cena": 10,
+   "inicio": 35.617,
+   "fim": 35.763
+  },
+  {
+   "palavra": "isso,",
+   "cena": 10,
+   "inicio": 35.828,
+   "fim": 35.992
+  },
+  {
+   "palavra": "quem",
+   "cena": 10,
+   "inicio": 36.148,
+   "fim": 36.193
+  },
+  {
+   "palavra": "dorme",
+   "cena": 10,
+   "inicio": 36.228,
+   "fim": 36.452
+  },
+  {
+   "palavra": "mal",
+   "cena": 10,
+   "inicio": 36.523,
+   "fim": 36.697
+  },
+  {
+   "palavra": "sente",
+   "cena": 10,
+   "inicio": 36.772,
+   "fim": 37.028
+  },
+  {
+   "palavra": "mais",
+   "cena": 10,
+   "inicio": 37.115,
+   "fim": 37.445
+  },
+  {
+   "palavra": "vontade",
+   "cena": 10,
+   "inicio": 37.531,
+   "fim": 37.909
+  },
+  {
+   "palavra": "de",
+   "cena": 10,
+   "inicio": 37.985,
+   "fim": 38.075
+  },
+  {
+   "palavra": "comer.",
+   "cena": 10,
+   "inicio": 38.142,
+   "fim": 38.318
+  },
+  {
+   "palavra": "A",
+   "cena": 11,
+   "inicio": 38.92,
+   "fim": 38.92
+  },
+  {
+   "palavra": "imunidade",
+   "cena": 11,
+   "inicio": 39.009,
+   "fim": 39.471
+  },
+  {
+   "palavra": "também",
+   "cena": 11,
+   "inicio": 39.54,
+   "fim": 39.94
+  },
+  {
+   "palavra": "cai:",
+   "cena": 11,
+   "inicio": 40.04,
+   "fim": 40.28
+  },
+  {
+   "palavra": "quem",
+   "cena": 11,
+   "inicio": 40.775,
+   "fim": 40.865
+  },
+  {
+   "palavra": "dorme",
+   "cena": 11,
+   "inicio": 40.912,
+   "fim": 41.168
+  },
+  {
+   "palavra": "menos",
+   "cena": 11,
+   "inicio": 41.224,
+   "fim": 41.416
+  },
+  {
+   "palavra": "de",
+   "cena": 11,
+   "inicio": 41.49,
+   "fim": 41.745
+  },
+  {
+   "palavra": "6",
+   "cena": 11,
+   "inicio": 41.799,
+   "fim": 41.897
+  },
+  {
+   "palavra": "horas",
+   "cena": 11,
+   "inicio": 41.962,
+   "fim": 42.298
+  },
+  {
+   "palavra": "pega",
+   "cena": 11,
+   "inicio": 42.385,
+   "fim": 42.655
+  },
+  {
+   "palavra": "mais",
+   "cena": 11,
+   "inicio": 42.748,
+   "fim": 43.032
+  },
+  {
+   "palavra": "resfriado.",
+   "cena": 11,
+   "inicio": 43.11,
+   "fim": 43.59
+  },
+  {
+   "palavra": "Depois",
+   "cena": 12,
+   "inicio": 44.132,
+   "fim": 44.448
+  },
+  {
+   "palavra": "de",
+   "cena": 12,
+   "inicio": 44.535,
+   "fim": 44.645
+  },
+  {
+   "palavra": "dois",
+   "cena": 12,
+   "inicio": 44.742,
+   "fim": 44.998
+  },
+  {
+   "palavra": "ou",
+   "cena": 12,
+   "inicio": 45.095,
+   "fim": 45.205
+  },
+  {
+   "palavra": "três",
+   "cena": 12,
+   "inicio": 45.292,
+   "fim": 45.488
+  },
+  {
+   "palavra": "dias,",
+   "cena": 12,
+   "inicio": 45.558,
+   "fim": 45.782
+  },
+  {
+   "palavra": "podem",
+   "cena": 12,
+   "inicio": 45.864,
+   "fim": 46.216
+  },
+  {
+   "palavra": "aparecer",
+   "cena": 12,
+   "inicio": 46.289,
+   "fim": 46.691
+  },
+  {
+   "palavra": "alucinações.",
+   "cena": 12,
+   "inicio": 46.755,
+   "fim": 47.465
+  },
+  {
+   "palavra": "A",
+   "cena": 13,
+   "inicio": 48.14,
+   "fim": 48.14
+  },
+  {
+   "palavra": "pessoa",
+   "cena": 13,
+   "inicio": 48.22,
+   "fim": 48.42
+  },
+  {
+   "palavra": "fica",
+   "cena": 13,
+   "inicio": 48.468,
+   "fim": 48.632
+  },
+  {
+   "palavra": "irritada,",
+   "cena": 13,
+   "inicio": 48.706,
+   "fim": 49.354
+  },
+  {
+   "palavra": "confusa",
+   "cena": 13,
+   "inicio": 49.64,
+   "fim": 50.12
+  },
+  {
+   "palavra": "e",
+   "cena": 13,
+   "inicio": 50.37,
+   "fim": 50.37
+  },
+  {
+   "palavra": "esquece",
+   "cena": 13,
+   "inicio": 50.613,
+   "fim": 51.007
+  },
+  {
+   "palavra": "até",
+   "cena": 13,
+   "inicio": 51.087,
+   "fim": 51.273
+  },
+  {
+   "palavra": "o",
+   "cena": 13,
+   "inicio": 51.37,
+   "fim": 51.37
+  },
+  {
+   "palavra": "que",
+   "cena": 13,
+   "inicio": 51.44,
+   "fim": 51.52
+  },
+  {
+   "palavra": "estava",
+   "cena": 13,
+   "inicio": 51.557,
+   "fim": 51.723
+  },
+  {
+   "palavra": "falando.",
+   "cena": 13,
+   "inicio": 51.766,
+   "fim": 52.074
+  },
+  {
+   "palavra": "Em",
+   "cena": 14,
+   "inicio": 52.71,
+   "fim": 52.81
+  },
+  {
+   "palavra": "1964,",
+   "cena": 14,
+   "inicio": 52.985,
+   "fim": 53.735
+  },
+  {
+   "palavra": "um",
+   "cena": 14,
+   "inicio": 54.315,
+   "fim": 54.505
+  },
+  {
+   "palavra": "estudante",
+   "cena": 14,
+   "inicio": 54.623,
+   "fim": 54.997
+  },
+  {
+   "palavra": "de",
+   "cena": 14,
+   "inicio": 55.065,
+   "fim": 55.155
+  },
+  {
+   "palavra": "17",
+   "cena": 14,
+   "inicio": 55.33,
+   "fim": 55.59
+  },
+  {
+   "palavra": "anos",
+   "cena": 14,
+   "inicio": 55.763,
+   "fim": 56.017
+  },
+  {
+   "palavra": "ficou",
+   "cena": 14,
+   "inicio": 56.09,
+   "fim": 56.33
+  },
+  {
+   "palavra": "11",
+   "cena": 14,
+   "inicio": 56.505,
+   "fim": 56.795
+  },
+  {
+   "palavra": "dias",
+   "cena": 14,
+   "inicio": 56.987,
+   "fim": 57.273
+  },
+  {
+   "palavra": "acordado.",
+   "cena": 14,
+   "inicio": 57.358,
+   "fim": 57.883
+  },
+  {
+   "palavra": "No",
+   "cena": 15,
+   "inicio": 58.05,
+   "fim": 58.31
+  },
+  {
+   "palavra": "fim,",
+   "cena": 15,
+   "inicio": 58.487,
+   "fim": 58.673
+  },
+  {
+   "palavra": "ele",
+   "cena": 15,
+   "inicio": 58.99,
+   "fim": 59.11
+  },
+  {
+   "palavra": "mal",
+   "cena": 15,
+   "inicio": 59.21,
+   "fim": 59.49
+  },
+  {
+   "palavra": "conseguia",
+   "cena": 15,
+   "inicio": 59.589,
+   "fim": 60.051
+  },
+  {
+   "palavra": "fazer",
+   "cena": 15,
+   "inicio": 60.1,
+   "fim": 60.26
+  },
+  {
+   "palavra": "contas",
+   "cena": 15,
+   "inicio": 60.31,
+   "fim": 60.61
+  },
+  {
+   "palavra": "simples.",
+   "cena": 15,
+   "inicio": 60.661,
+   "fim": 60.919
+  },
+  {
+   "palavra": "Depois,",
+   "cena": 16,
+   "inicio": 61.563,
+   "fim": 61.797
+  },
+  {
+   "palavra": "ele",
+   "cena": 16,
+   "inicio": 62.167,
+   "fim": 62.273
+  },
+  {
+   "palavra": "dormiu",
+   "cena": 16,
+   "inicio": 62.328,
+   "fim": 62.612
+  },
+  {
+   "palavra": "quase",
+   "cena": 16,
+   "inicio": 62.658,
+   "fim": 62.802
+  },
+  {
+   "palavra": "15",
+   "cena": 16,
+   "inicio": 62.96,
+   "fim": 63.24
+  },
+  {
+   "palavra": "horas",
+   "cena": 16,
+   "inicio": 63.41,
+   "fim": 63.65
+  },
+  {
+   "palavra": "seguidas.",
+   "cena": 16,
+   "inicio": 63.706,
+   "fim": 64.074
+  },
+  {
+   "palavra": "Um",
+   "cena": 17,
+   "inicio": 64.875,
+   "fim": 64.945
+  },
+  {
+   "palavra": "adulto",
+   "cena": 17,
+   "inicio": 65.015,
+   "fim": 65.365
+  },
+  {
+   "palavra": "precisa",
+   "cena": 17,
+   "inicio": 65.42,
+   "fim": 65.66
+  },
+  {
+   "palavra": "de",
+   "cena": 17,
+   "inicio": 65.74,
+   "fim": 65.86
+  },
+  {
+   "palavra": "7",
+   "cena": 17,
+   "inicio": 66.13,
+   "fim": 66.13
+  },
+  {
+   "palavra": "a",
+   "cena": 17,
+   "inicio": 66.4,
+   "fim": 66.4
+  },
+  {
+   "palavra": "9",
+   "cena": 17,
+   "inicio": 66.59,
+   "fim": 66.59
+  },
+  {
+   "palavra": "horas",
+   "cena": 17,
+   "inicio": 66.746,
+   "fim": 66.954
+  },
+  {
+   "palavra": "de",
+   "cena": 17,
+   "inicio": 67.015,
+   "fim": 67.085
+  },
+  {
+   "palavra": "sono",
+   "cena": 17,
+   "inicio": 67.148,
+   "fim": 67.313
+  },
+  {
+   "palavra": "por",
+   "cena": 17,
+   "inicio": 67.377,
+   "fim": 67.523
+  },
+  {
+   "palavra": "noite.",
+   "cena": 17,
+   "inicio": 67.588,
+   "fim": 67.812
+  },
+  {
+   "palavra": "Hoje,",
+   "cena": 18,
+   "inicio": 68.468,
+   "fim": 68.632
+  },
+  {
+   "palavra": "o",
+   "cena": 18,
+   "inicio": 68.8,
+   "fim": 68.8
+  },
+  {
+   "palavra": "Guinness",
+   "cena": 18,
+   "inicio": 68.839,
+   "fim": 69.101
+  },
+  {
+   "palavra": "não",
+   "cena": 18,
+   "inicio": 69.147,
+   "fim": 69.253
+  },
+  {
+   "palavra": "aceita",
+   "cena": 18,
+   "inicio": 69.313,
+   "fim": 69.647
+  },
+  {
+   "palavra": "mais",
+   "cena": 18,
+   "inicio": 69.698,
+   "fim": 69.802
+  },
+  {
+   "palavra": "esse",
+   "cena": 18,
+   "inicio": 69.845,
+   "fim": 69.995
+  },
+  {
+   "palavra": "recorde,",
+   "cena": 18,
+   "inicio": 70.059,
+   "fim": 70.521
+  },
+  {
+   "palavra": "por",
+   "cena": 18,
+   "inicio": 70.58,
+   "fim": 70.66
+  },
+  {
+   "palavra": "ser",
+   "cena": 18,
+   "inicio": 70.703,
+   "fim": 70.797
+  },
+  {
+   "palavra": "perigoso.",
+   "cena": 18,
+   "inicio": 70.85,
+   "fim": 71.27
+  },
+  {
+   "palavra": "O",
+   "cena": 19,
+   "inicio": 71.92,
+   "fim": 71.92
+  },
+  {
+   "palavra": "sono",
+   "cena": 19,
+   "inicio": 72.015,
+   "fim": 72.225
+  },
+  {
+   "palavra": "não",
+   "cena": 19,
+   "inicio": 72.313,
+   "fim": 72.527
+  },
+  {
+   "palavra": "é",
+   "cena": 19,
+   "inicio": 72.64,
+   "fim": 72.64
+  },
+  {
+   "palavra": "tempo",
+   "cena": 19,
+   "inicio": 72.736,
+   "fim": 73.024
+  },
+  {
+   "palavra": "perdido.",
+   "cena": 19,
+   "inicio": 73.097,
+   "fim": 73.543
+  },
+  {
+   "palavra": "É",
+   "cena": 19,
+   "inicio": 74.08,
+   "fim": 74.08
+  },
+  {
+   "palavra": "manutenção.",
+   "cena": 19,
+   "inicio": 74.164,
+   "fim": 74.956
+  },
+  {
+   "palavra": "Quantas",
+   "cena": 20,
+   "inicio": 75.687,
+   "fim": 76.013
+  },
+  {
+   "palavra": "horas",
+   "cena": 20,
+   "inicio": 76.06,
+   "fim": 76.22
+  },
+  {
+   "palavra": "você",
+   "cena": 20,
+   "inicio": 76.272,
+   "fim": 76.468
+  },
+  {
+   "palavra": "dorme",
+   "cena": 20,
+   "inicio": 76.534,
+   "fim": 76.806
+  },
+  {
+   "palavra": "por",
+   "cena": 20,
+   "inicio": 76.86,
+   "fim": 76.94
+  },
+  {
+   "palavra": "noite?",
+   "cena": 20,
+   "inicio": 76.982,
+   "fim": 77.158
+  },
+  {
+   "palavra": "Comenta.",
+   "cena": 20,
+   "inicio": 77.679,
+   "fim": 77.901
+  },
+  {
+   "palavra": "E",
+   "cena": 21,
+   "inicio": 78.18,
+   "fim": 78.18
+  },
+  {
+   "palavra": "segue",
+   "cena": 21,
+   "inicio": 78.474,
+   "fim": 78.746
+  },
+  {
+   "palavra": "o",
+   "cena": 21,
+   "inicio": 78.85,
+   "fim": 78.85
+  },
+  {
+   "palavra": "@quebra.padrao",
+   "cena": 21,
+   "inicio": 78.95,
+   "fim": 79.628
+  }
+ ],
+ "cenas": [
+  {
+   "inicio": 0,
+   "fim": 3.83
+  },
+  {
+   "inicio": 3.83,
+   "fim": 7.686999999999999
+  },
+  {
+   "inicio": 7.686999999999999,
+   "fim": 12.61
+  },
+  {
+   "inicio": 12.61,
+   "fim": 15.064
+  },
+  {
+   "inicio": 15.064,
+   "fim": 18.46
+  },
+  {
+   "inicio": 18.46,
+   "fim": 22.156000000000002
+  },
+  {
+   "inicio": 22.156000000000002,
+   "fim": 25.19
+  },
+  {
+   "inicio": 25.19,
+   "fim": 29.14
+  },
+  {
+   "inicio": 29.14,
+   "fim": 32.85
+  },
+  {
+   "inicio": 32.85,
+   "fim": 35.467
+  },
+  {
+   "inicio": 35.467,
+   "fim": 38.77
+  },
+  {
+   "inicio": 38.77,
+   "fim": 43.982
+  },
+  {
+   "inicio": 43.982,
+   "fim": 47.99
+  },
+  {
+   "inicio": 47.99,
+   "fim": 52.56
+  },
+  {
+   "inicio": 52.56,
+   "fim": 57.9
+  },
+  {
+   "inicio": 57.9,
+   "fim": 61.413000000000004
+  },
+  {
+   "inicio": 61.413000000000004,
+   "fim": 64.725
+  },
+  {
+   "inicio": 64.725,
+   "fim": 68.318
+  },
+  {
+   "inicio": 68.318,
+   "fim": 71.77
+  },
+  {
+   "inicio": 71.77,
+   "fim": 75.53699999999999
+  },
+  {
+   "inicio": 75.53699999999999,
+   "fim": 78.03
+  },
+  {
+   "inicio": 78.03,
+   "fim": 81.16
+  }
+ ]
+}

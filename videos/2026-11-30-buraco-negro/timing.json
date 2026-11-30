@@ -1,0 +1,1360 @@
+{
+ "duracaoAudio": 86.92,
+ "divergencia": 0.007,
+ "palavras": [
+  {
+   "palavra": "Um",
+   "cena": 0,
+   "inicio": 0.09,
+   "fim": 0.27
+  },
+  {
+   "palavra": "buraco",
+   "cena": 0,
+   "inicio": 0.387,
+   "fim": 0.653
+  },
+  {
+   "palavra": "negro",
+   "cena": 0,
+   "inicio": 0.722,
+   "fim": 1.058
+  },
+  {
+   "palavra": "não",
+   "cena": 0,
+   "inicio": 1.17,
+   "fim": 1.45
+  },
+  {
+   "palavra": "é",
+   "cena": 0,
+   "inicio": 1.6,
+   "fim": 1.6
+  },
+  {
+   "palavra": "um",
+   "cena": 0,
+   "inicio": 1.705,
+   "fim": 1.755
+  },
+  {
+   "palavra": "buraco.",
+   "cena": 0,
+   "inicio": 1.815,
+   "fim": 2.165
+  },
+  {
+   "palavra": "É",
+   "cena": 1,
+   "inicio": 2.75,
+   "fim": 2.75
+  },
+  {
+   "palavra": "muita",
+   "cena": 1,
+   "inicio": 2.904,
+   "fim": 3.256
+  },
+  {
+   "palavra": "matéria",
+   "cena": 1,
+   "inicio": 3.344,
+   "fim": 3.876
+  },
+  {
+   "palavra": "espremida",
+   "cena": 1,
+   "inicio": 3.963,
+   "fim": 4.657
+  },
+  {
+   "palavra": "num",
+   "cena": 1,
+   "inicio": 4.885,
+   "fim": 4.935
+  },
+  {
+   "palavra": "espaço",
+   "cena": 1,
+   "inicio": 4.992,
+   "fim": 5.308
+  },
+  {
+   "palavra": "minúsculo.",
+   "cena": 1,
+   "inicio": 5.382,
+   "fim": 6.058
+  },
+  {
+   "palavra": "Se",
+   "cena": 2,
+   "inicio": 6.77,
+   "fim": 6.91
+  },
+  {
+   "palavra": "a",
+   "cena": 2,
+   "inicio": 7.04,
+   "fim": 7.04
+  },
+  {
+   "palavra": "Terra",
+   "cena": 2,
+   "inicio": 7.118,
+   "fim": 7.262
+  },
+  {
+   "palavra": "virasse",
+   "cena": 2,
+   "inicio": 7.306,
+   "fim": 7.614
+  },
+  {
+   "palavra": "um,",
+   "cena": 2,
+   "inicio": 7.763,
+   "fim": 8.03
+  },
+  {
+   "palavra": "caberia",
+   "cena": 2,
+   "inicio": 8.209,
+   "fim": 8.551
+  },
+  {
+   "palavra": "numa",
+   "cena": 2,
+   "inicio": 8.607,
+   "fim": 8.773
+  },
+  {
+   "palavra": "bolinha",
+   "cena": 2,
+   "inicio": 8.833,
+   "fim": 9.227
+  },
+  {
+   "palavra": "de",
+   "cena": 2,
+   "inicio": 9.31,
+   "fim": 9.41
+  },
+  {
+   "palavra": "9",
+   "cena": 2,
+   "inicio": 9.71,
+   "fim": 9.71
+  },
+  {
+   "palavra": "milímetros.",
+   "cena": 2,
+   "inicio": 9.995,
+   "fim": 10.625
+  },
+  {
+   "palavra": "A",
+   "cena": 3,
+   "inicio": 11.68,
+   "fim": 11.68
+  },
+  {
+   "palavra": "gravidade",
+   "cena": 3,
+   "inicio": 11.788,
+   "fim": 12.232
+  },
+  {
+   "palavra": "ali",
+   "cena": 3,
+   "inicio": 12.297,
+   "fim": 12.443
+  },
+  {
+   "palavra": "é",
+   "cena": 3,
+   "inicio": 12.56,
+   "fim": 12.56
+  },
+  {
+   "palavra": "tão",
+   "cena": 3,
+   "inicio": 12.667,
+   "fim": 12.773
+  },
+  {
+   "palavra": "forte",
+   "cena": 3,
+   "inicio": 12.846,
+   "fim": 13.214
+  },
+  {
+   "palavra": "que",
+   "cena": 3,
+   "inicio": 13.32,
+   "fim": 13.56
+  },
+  {
+   "palavra": "nem",
+   "cena": 3,
+   "inicio": 13.667,
+   "fim": 13.853
+  },
+  {
+   "palavra": "a",
+   "cena": 3,
+   "inicio": 13.97,
+   "fim": 13.97
+  },
+  {
+   "palavra": "luz",
+   "cena": 3,
+   "inicio": 14.073,
+   "fim": 14.207
+  },
+  {
+   "palavra": "consegue",
+   "cena": 3,
+   "inicio": 14.266,
+   "fim": 14.634
+  },
+  {
+   "palavra": "sair.",
+   "cena": 3,
+   "inicio": 14.7,
+   "fim": 14.94
+  },
+  {
+   "palavra": "Para",
+   "cena": 4,
+   "inicio": 15.637,
+   "fim": 15.742
+  },
+  {
+   "palavra": "escapar",
+   "cena": 4,
+   "inicio": 15.786,
+   "fim": 16.094
+  },
+  {
+   "palavra": "da",
+   "cena": 4,
+   "inicio": 16.165,
+   "fim": 16.255
+  },
+  {
+   "palavra": "Terra,",
+   "cena": 4,
+   "inicio": 16.334,
+   "fim": 16.606
+  },
+  {
+   "palavra": "um",
+   "cena": 4,
+   "inicio": 16.935,
+   "fim": 16.965
+  },
+  {
+   "palavra": "foguete",
+   "cena": 4,
+   "inicio": 17.003,
+   "fim": 17.277
+  },
+  {
+   "palavra": "precisa",
+   "cena": 4,
+   "inicio": 17.329,
+   "fim": 17.671
+  },
+  {
+   "palavra": "de",
+   "cena": 4,
+   "inicio": 17.76,
+   "fim": 17.88
+  },
+  {
+   "palavra": "11",
+   "cena": 4,
+   "inicio": 18.035,
+   "fim": 18.225
+  },
+  {
+   "palavra": "quilômetros",
+   "cena": 4,
+   "inicio": 18.35,
+   "fim": 18.95
+  },
+  {
+   "palavra": "por",
+   "cena": 4,
+   "inicio": 19.02,
+   "fim": 19.18
+  },
+  {
+   "palavra": "segundo.",
+   "cena": 4,
+   "inicio": 19.244,
+   "fim": 19.536
+  },
+  {
+   "palavra": "Num",
+   "cena": 5,
+   "inicio": 20.16,
+   "fim": 20.32
+  },
+  {
+   "palavra": "buraco",
+   "cena": 5,
+   "inicio": 20.387,
+   "fim": 20.653
+  },
+  {
+   "palavra": "negro,",
+   "cena": 5,
+   "inicio": 20.714,
+   "fim": 20.986
+  },
+  {
+   "palavra": "nem",
+   "cena": 5,
+   "inicio": 21.427,
+   "fim": 21.613
+  },
+  {
+   "palavra": "a",
+   "cena": 5,
+   "inicio": 21.72,
+   "fim": 21.72
+  },
+  {
+   "palavra": "luz,",
+   "cena": 5,
+   "inicio": 21.823,
+   "fim": 21.997
+  },
+  {
+   "palavra": "a",
+   "cena": 5,
+   "inicio": 22.36,
+   "fim": 22.36
+  },
+  {
+   "palavra": "300",
+   "cena": 5,
+   "inicio": 22.51,
+   "fim": 22.79
+  },
+  {
+   "palavra": "mil",
+   "cena": 5,
+   "inicio": 22.96,
+   "fim": 23.36
+  },
+  {
+   "palavra": "por",
+   "cena": 5,
+   "inicio": 23.507,
+   "fim": 23.693
+  },
+  {
+   "palavra": "segundo,",
+   "cena": 5,
+   "inicio": 23.773,
+   "fim": 24.167
+  },
+  {
+   "palavra": "consegue.",
+   "cena": 5,
+   "inicio": 24.406,
+   "fim": 24.774
+  },
+  {
+   "palavra": "A",
+   "cena": 6,
+   "inicio": 25.91,
+   "fim": 25.91
+  },
+  {
+   "palavra": "fronteira",
+   "cena": 6,
+   "inicio": 26.064,
+   "fim": 26.456
+  },
+  {
+   "palavra": "sem",
+   "cena": 6,
+   "inicio": 26.527,
+   "fim": 26.713
+  },
+  {
+   "palavra": "volta",
+   "cena": 6,
+   "inicio": 26.8,
+   "fim": 27.12
+  },
+  {
+   "palavra": "se",
+   "cena": 6,
+   "inicio": 27.23,
+   "fim": 27.37
+  },
+  {
+   "palavra": "chama",
+   "cena": 6,
+   "inicio": 27.472,
+   "fim": 27.728
+  },
+  {
+   "palavra": "horizonte",
+   "cena": 6,
+   "inicio": 27.803,
+   "fim": 28.497
+  },
+  {
+   "palavra": "de",
+   "cena": 6,
+   "inicio": 28.6,
+   "fim": 28.72
+  },
+  {
+   "palavra": "eventos.",
+   "cena": 6,
+   "inicio": 28.821,
+   "fim": 29.319
+  },
+  {
+   "palavra": "Lá",
+   "cena": 7,
+   "inicio": 29.565,
+   "fim": 29.975
+  },
+  {
+   "palavra": "dentro,",
+   "cena": 7,
+   "inicio": 30.205,
+   "fim": 30.455
+  },
+  {
+   "palavra": "as",
+   "cena": 7,
+   "inicio": 30.9,
+   "fim": 30.94
+  },
+  {
+   "palavra": "teorias",
+   "cena": 7,
+   "inicio": 30.986,
+   "fim": 31.294
+  },
+  {
+   "palavra": "preveem",
+   "cena": 7,
+   "inicio": 31.353,
+   "fim": 31.687
+  },
+  {
+   "palavra": "uma",
+   "cena": 7,
+   "inicio": 31.763,
+   "fim": 31.937
+  },
+  {
+   "palavra": "singularidade:",
+   "cena": 7,
+   "inicio": 32.015,
+   "fim": 32.845
+  },
+  {
+   "palavra": "um",
+   "cena": 8,
+   "inicio": 33.37,
+   "fim": 33.51
+  },
+  {
+   "palavra": "ponto",
+   "cena": 8,
+   "inicio": 33.612,
+   "fim": 33.868
+  },
+  {
+   "palavra": "onde",
+   "cena": 8,
+   "inicio": 33.932,
+   "fim": 34.127
+  },
+  {
+   "palavra": "a",
+   "cena": 8,
+   "inicio": 34.23,
+   "fim": 34.23
+  },
+  {
+   "palavra": "física",
+   "cena": 8,
+   "inicio": 34.338,
+   "fim": 34.722
+  },
+  {
+   "palavra": "que",
+   "cena": 8,
+   "inicio": 34.803,
+   "fim": 34.977
+  },
+  {
+   "palavra": "a",
+   "cena": 8,
+   "inicio": 35.05,
+   "fim": 35.05
+  },
+  {
+   "palavra": "gente",
+   "cena": 8,
+   "inicio": 35.094,
+   "fim": 35.206
+  },
+  {
+   "palavra": "conhece",
+   "cena": 8,
+   "inicio": 35.26,
+   "fim": 35.74
+  },
+  {
+   "palavra": "para",
+   "cena": 8,
+   "inicio": 35.845,
+   "fim": 36.235
+  },
+  {
+   "palavra": "de",
+   "cena": 8,
+   "inicio": 36.345,
+   "fim": 36.435
+  },
+  {
+   "palavra": "funcionar.",
+   "cena": 8,
+   "inicio": 36.509,
+   "fim": 36.971
+  },
+  {
+   "palavra": "Perto",
+   "cena": 9,
+   "inicio": 37.636,
+   "fim": 37.924
+  },
+  {
+   "palavra": "dele,",
+   "cena": 9,
+   "inicio": 38,
+   "fim": 38.24
+  },
+  {
+   "palavra": "o",
+   "cena": 9,
+   "inicio": 38.74,
+   "fim": 38.74
+  },
+  {
+   "palavra": "tempo",
+   "cena": 9,
+   "inicio": 38.778,
+   "fim": 38.922
+  },
+  {
+   "palavra": "passa",
+   "cena": 9,
+   "inicio": 38.988,
+   "fim": 39.372
+  },
+  {
+   "palavra": "mais",
+   "cena": 9,
+   "inicio": 39.462,
+   "fim": 39.718
+  },
+  {
+   "palavra": "devagar.",
+   "cena": 9,
+   "inicio": 39.794,
+   "fim": 40.206
+  },
+  {
+   "palavra": "Uma",
+   "cena": 10,
+   "inicio": 40.9,
+   "fim": 41.14
+  },
+  {
+   "palavra": "hora",
+   "cena": 10,
+   "inicio": 41.24,
+   "fim": 41.48
+  },
+  {
+   "palavra": "perto",
+   "cena": 10,
+   "inicio": 41.544,
+   "fim": 41.736
+  },
+  {
+   "palavra": "dele",
+   "cena": 10,
+   "inicio": 41.805,
+   "fim": 42.075
+  },
+  {
+   "palavra": "pode",
+   "cena": 10,
+   "inicio": 42.288,
+   "fim": 42.572
+  },
+  {
+   "palavra": "valer",
+   "cena": 10,
+   "inicio": 42.652,
+   "fim": 42.908
+  },
+  {
+   "palavra": "anos",
+   "cena": 10,
+   "inicio": 42.997,
+   "fim": 43.343
+  },
+  {
+   "palavra": "aqui",
+   "cena": 10,
+   "inicio": 43.435,
+   "fim": 43.645
+  },
+  {
+   "palavra": "na",
+   "cena": 10,
+   "inicio": 43.715,
+   "fim": 43.785
+  },
+  {
+   "palavra": "Terra.",
+   "cena": 10,
+   "inicio": 43.848,
+   "fim": 44.072
+  },
+  {
+   "palavra": "E",
+   "cena": 11,
+   "inicio": 44.69,
+   "fim": 44.69
+  },
+  {
+   "palavra": "quem",
+   "cena": 11,
+   "inicio": 44.748,
+   "fim": 44.912
+  },
+  {
+   "palavra": "cai",
+   "cena": 11,
+   "inicio": 44.987,
+   "fim": 45.173
+  },
+  {
+   "palavra": "é",
+   "cena": 11,
+   "inicio": 45.4,
+   "fim": 45.4
+  },
+  {
+   "palavra": "esticado",
+   "cena": 11,
+   "inicio": 45.619,
+   "fim": 46.161
+  },
+  {
+   "palavra": "como",
+   "cena": 11,
+   "inicio": 46.233,
+   "fim": 46.428
+  },
+  {
+   "palavra": "um",
+   "cena": 11,
+   "inicio": 46.495,
+   "fim": 46.565
+  },
+  {
+   "palavra": "espaguete.",
+   "cena": 11,
+   "inicio": 46.627,
+   "fim": 47.053
+  },
+  {
+   "palavra": "A",
+   "cena": 12,
+   "inicio": 47.96,
+   "fim": 47.96
+  },
+  {
+   "palavra": "primeira",
+   "cena": 12,
+   "inicio": 48.069,
+   "fim": 48.471
+  },
+  {
+   "palavra": "foto",
+   "cena": 12,
+   "inicio": 48.563,
+   "fim": 48.938
+  },
+  {
+   "palavra": "de",
+   "cena": 12,
+   "inicio": 49.06,
+   "fim": 49.18
+  },
+  {
+   "palavra": "um",
+   "cena": 12,
+   "inicio": 49.27,
+   "fim": 49.33
+  },
+  {
+   "palavra": "buraco",
+   "cena": 12,
+   "inicio": 49.385,
+   "fim": 49.635
+  },
+  {
+   "palavra": "negro",
+   "cena": 12,
+   "inicio": 49.692,
+   "fim": 49.948
+  },
+  {
+   "palavra": "só",
+   "cena": 12,
+   "inicio": 50.075,
+   "fim": 50.265
+  },
+  {
+   "palavra": "saiu",
+   "cena": 12,
+   "inicio": 50.395,
+   "fim": 50.605
+  },
+  {
+   "palavra": "em",
+   "cena": 12,
+   "inicio": 50.675,
+   "fim": 50.745
+  },
+  {
+   "palavra": "2019.",
+   "cena": 12,
+   "inicio": 50.883,
+   "fim": 51.498
+  },
+  {
+   "palavra": "Ele",
+   "cena": 13,
+   "inicio": 52.31,
+   "fim": 52.43
+  },
+  {
+   "palavra": "fica",
+   "cena": 13,
+   "inicio": 52.498,
+   "fim": 52.722
+  },
+  {
+   "palavra": "a",
+   "cena": 13,
+   "inicio": 52.84,
+   "fim": 52.84
+  },
+  {
+   "palavra": "55",
+   "cena": 13,
+   "inicio": 53.04,
+   "fim": 53.28
+  },
+  {
+   "palavra": "milhões",
+   "cena": 13,
+   "inicio": 53.45,
+   "fim": 54.05
+  },
+  {
+   "palavra": "de",
+   "cena": 13,
+   "inicio": 54.185,
+   "fim": 54.355
+  },
+  {
+   "palavra": "anos-luz",
+   "cena": 13,
+   "inicio": 54.457,
+   "fim": 54.847
+  },
+  {
+   "palavra": "daqui.",
+   "cena": 13,
+   "inicio": 54.92,
+   "fim": 55.08
+  },
+  {
+   "palavra": "E",
+   "cena": 14,
+   "inicio": 55.44,
+   "fim": 55.44
+  },
+  {
+   "palavra": "tem",
+   "cena": 14,
+   "inicio": 55.81,
+   "fim": 55.93
+  },
+  {
+   "palavra": "6,5",
+   "cena": 14,
+   "inicio": 56.14,
+   "fim": 56.62
+  },
+  {
+   "palavra": "bilhões",
+   "cena": 14,
+   "inicio": 56.971,
+   "fim": 57.589
+  },
+  {
+   "palavra": "de",
+   "cena": 14,
+   "inicio": 57.705,
+   "fim": 57.835
+  },
+  {
+   "palavra": "vezes",
+   "cena": 14,
+   "inicio": 57.938,
+   "fim": 58.242
+  },
+  {
+   "palavra": "a",
+   "cena": 14,
+   "inicio": 58.49,
+   "fim": 58.49
+  },
+  {
+   "palavra": "massa",
+   "cena": 14,
+   "inicio": 58.724,
+   "fim": 58.916
+  },
+  {
+   "palavra": "do",
+   "cena": 14,
+   "inicio": 58.99,
+   "fim": 59.09
+  },
+  {
+   "palavra": "Sol.",
+   "cena": 14,
+   "inicio": 59.18,
+   "fim": 59.34
+  },
+  {
+   "palavra": "No",
+   "cena": 15,
+   "inicio": 60.035,
+   "fim": 60.305
+  },
+  {
+   "palavra": "centro",
+   "cena": 15,
+   "inicio": 60.472,
+   "fim": 60.788
+  },
+  {
+   "palavra": "da",
+   "cena": 15,
+   "inicio": 60.88,
+   "fim": 61
+  },
+  {
+   "palavra": "nossa",
+   "cena": 15,
+   "inicio": 61.082,
+   "fim": 61.258
+  },
+  {
+   "palavra": "galáxia",
+   "cena": 15,
+   "inicio": 61.321,
+   "fim": 61.819
+  },
+  {
+   "palavra": "também",
+   "cena": 15,
+   "inicio": 61.987,
+   "fim": 62.253
+  },
+  {
+   "palavra": "existe",
+   "cena": 15,
+   "inicio": 62.31,
+   "fim": 62.61
+  },
+  {
+   "palavra": "um:",
+   "cena": 15,
+   "inicio": 62.705,
+   "fim": 62.835
+  },
+  {
+   "palavra": "o",
+   "cena": 15,
+   "inicio": 63.35,
+   "fim": 63.35
+  },
+  {
+   "palavra": "Sagitário",
+   "cena": 15,
+   "inicio": 63.467,
+   "fim": 63.953
+  },
+  {
+   "palavra": "A",
+   "cena": 15,
+   "inicio": 64.11,
+   "fim": 64.11
+  },
+  {
+   "palavra": "estrela.",
+   "cena": 15,
+   "inicio": 64.283,
+   "fim": 64.797
+  },
+  {
+   "palavra": "Ele",
+   "cena": 16,
+   "inicio": 65.36,
+   "fim": 65.52
+  },
+  {
+   "palavra": "tem",
+   "cena": 16,
+   "inicio": 65.59,
+   "fim": 65.71
+  },
+  {
+   "palavra": "uns",
+   "cena": 16,
+   "inicio": 65.77,
+   "fim": 65.89
+  },
+  {
+   "palavra": "4",
+   "cena": 16,
+   "inicio": 66.05,
+   "fim": 66.05
+  },
+  {
+   "palavra": "milhões",
+   "cena": 16,
+   "inicio": 66.209,
+   "fim": 66.551
+  },
+  {
+   "palavra": "de",
+   "cena": 16,
+   "inicio": 66.655,
+   "fim": 66.805
+  },
+  {
+   "palavra": "vezes",
+   "cena": 16,
+   "inicio": 66.914,
+   "fim": 67.186
+  },
+  {
+   "palavra": "a",
+   "cena": 16,
+   "inicio": 67.34,
+   "fim": 67.34
+  },
+  {
+   "palavra": "massa",
+   "cena": 16,
+   "inicio": 67.476,
+   "fim": 67.604
+  },
+  {
+   "palavra": "do",
+   "cena": 16,
+   "inicio": 67.665,
+   "fim": 67.755
+  },
+  {
+   "palavra": "Sol.",
+   "cena": 16,
+   "inicio": 67.837,
+   "fim": 67.983
+  },
+  {
+   "palavra": "Mas",
+   "cena": 17,
+   "inicio": 68.41,
+   "fim": 68.69
+  },
+  {
+   "palavra": "fica",
+   "cena": 17,
+   "inicio": 68.803,
+   "fim": 68.972
+  },
+  {
+   "palavra": "a",
+   "cena": 17,
+   "inicio": 69.057,
+   "fim": 69.057
+  },
+  {
+   "palavra": "26",
+   "cena": 17,
+   "inicio": 69.215,
+   "fim": 69.445
+  },
+  {
+   "palavra": "mil",
+   "cena": 17,
+   "inicio": 69.607,
+   "fim": 69.793
+  },
+  {
+   "palavra": "anos-luz.",
+   "cena": 17,
+   "inicio": 69.88,
+   "fim": 70.46
+  },
+  {
+   "palavra": "Não",
+   "cena": 17,
+   "inicio": 70.79,
+   "fim": 70.91
+  },
+  {
+   "palavra": "tem",
+   "cena": 17,
+   "inicio": 70.963,
+   "fim": 71.057
+  },
+  {
+   "palavra": "perigo",
+   "cena": 17,
+   "inicio": 71.105,
+   "fim": 71.355
+  },
+  {
+   "palavra": "pra",
+   "cena": 17,
+   "inicio": 71.403,
+   "fim": 71.6
+  },
+  {
+   "palavra": "gente.",
+   "cena": 17,
+   "inicio": 71.654,
+   "fim": 71.766
+  },
+  {
+   "palavra": "Mesmo",
+   "cena": 18,
+   "inicio": 72.502,
+   "fim": 72.838
+  },
+  {
+   "palavra": "assim,",
+   "cena": 18,
+   "inicio": 72.906,
+   "fim": 73.114
+  },
+  {
+   "palavra": "ninguém",
+   "cena": 18,
+   "inicio": 73.553,
+   "fim": 73.707
+  },
+  {
+   "palavra": "nunca",
+   "cena": 18,
+   "inicio": 73.772,
+   "fim": 74.188
+  },
+  {
+   "palavra": "viu",
+   "cena": 18,
+   "inicio": 74.293,
+   "fim": 74.507
+  },
+  {
+   "palavra": "o",
+   "cena": 18,
+   "inicio": 74.64,
+   "fim": 74.64
+  },
+  {
+   "palavra": "lado",
+   "cena": 18,
+   "inicio": 74.743,
+   "fim": 74.877
+  },
+  {
+   "palavra": "de",
+   "cena": 18,
+   "inicio": 74.95,
+   "fim": 75.05
+  },
+  {
+   "palavra": "dentro.",
+   "cena": 18,
+   "inicio": 75.127,
+   "fim": 75.393
+  },
+  {
+   "palavra": "Porque",
+   "cena": 19,
+   "inicio": 75.777,
+   "fim": 76.143
+  },
+  {
+   "palavra": "nenhuma",
+   "cena": 19,
+   "inicio": 76.199,
+   "fim": 76.421
+  },
+  {
+   "palavra": "informação",
+   "cena": 19,
+   "inicio": 76.476,
+   "fim": 77.124
+  },
+  {
+   "palavra": "consegue",
+   "cena": 19,
+   "inicio": 77.199,
+   "fim": 77.741
+  },
+  {
+   "palavra": "sair",
+   "cena": 19,
+   "inicio": 77.815,
+   "fim": 78.025
+  },
+  {
+   "palavra": "de",
+   "cena": 19,
+   "inicio": 78.095,
+   "fim": 78.165
+  },
+  {
+   "palavra": "lá.",
+   "cena": 19,
+   "inicio": 78.24,
+   "fim": 78.32
+  },
+  {
+   "palavra": "Então",
+   "cena": 20,
+   "inicio": 78.848,
+   "fim": 79.232
+  },
+  {
+   "palavra": "a",
+   "cena": 20,
+   "inicio": 79.43,
+   "fim": 79.43
+  },
+  {
+   "palavra": "resposta",
+   "cena": 20,
+   "inicio": 79.475,
+   "fim": 79.685
+  },
+  {
+   "palavra": "honesta",
+   "cena": 20,
+   "inicio": 79.744,
+   "fim": 80.276
+  },
+  {
+   "palavra": "é:",
+   "cena": 20,
+   "inicio": 80.41,
+   "fim": 80.41
+  },
+  {
+   "palavra": "ninguém",
+   "cena": 20,
+   "inicio": 80.923,
+   "fim": 81.197
+  },
+  {
+   "palavra": "sabe.",
+   "cena": 20,
+   "inicio": 81.272,
+   "fim": 81.588
+  },
+  {
+   "palavra": "Você",
+   "cena": 21,
+   "inicio": 82.443,
+   "fim": 82.697
+  },
+  {
+   "palavra": "entraria",
+   "cena": 21,
+   "inicio": 82.772,
+   "fim": 83.228
+  },
+  {
+   "palavra": "num",
+   "cena": 21,
+   "inicio": 83.287,
+   "fim": 83.393
+  },
+  {
+   "palavra": "buraco",
+   "cena": 21,
+   "inicio": 83.445,
+   "fim": 83.695
+  },
+  {
+   "palavra": "negro?",
+   "cena": 21,
+   "inicio": 83.744,
+   "fim": 83.936
+  },
+  {
+   "palavra": "Comenta.",
+   "cena": 21,
+   "inicio": 84.033,
+   "fim": 84.907
+  },
+  {
+   "palavra": "E",
+   "cena": 22,
+   "inicio": 85.22,
+   "fim": 85.22
+  },
+  {
+   "palavra": "segue",
+   "cena": 22,
+   "inicio": 85.49,
+   "fim": 85.73
+  },
+  {
+   "palavra": "o",
+   "cena": 22,
+   "inicio": 85.82,
+   "fim": 85.82
+  },
+  {
+   "palavra": "@quebra.padrao",
+   "cena": 22,
+   "inicio": 85.907,
+   "fim": 86.53
+  }
+ ],
+ "cenas": [
+  {
+   "inicio": 0,
+   "fim": 2.6
+  },
+  {
+   "inicio": 2.6,
+   "fim": 6.619999999999999
+  },
+  {
+   "inicio": 6.619999999999999,
+   "fim": 11.53
+  },
+  {
+   "inicio": 11.53,
+   "fim": 15.487
+  },
+  {
+   "inicio": 15.487,
+   "fim": 20.01
+  },
+  {
+   "inicio": 20.01,
+   "fim": 25.76
+  },
+  {
+   "inicio": 25.76,
+   "fim": 29.415000000000003
+  },
+  {
+   "inicio": 29.415000000000003,
+   "fim": 33.22
+  },
+  {
+   "inicio": 33.22,
+   "fim": 37.486000000000004
+  },
+  {
+   "inicio": 37.486000000000004,
+   "fim": 40.75
+  },
+  {
+   "inicio": 40.75,
+   "fim": 44.54
+  },
+  {
+   "inicio": 44.54,
+   "fim": 47.81
+  },
+  {
+   "inicio": 47.81,
+   "fim": 52.160000000000004
+  },
+  {
+   "inicio": 52.160000000000004,
+   "fim": 55.29
+  },
+  {
+   "inicio": 55.29,
+   "fim": 59.885
+  },
+  {
+   "inicio": 59.885,
+   "fim": 65.21
+  },
+  {
+   "inicio": 65.21,
+   "fim": 68.25999999999999
+  },
+  {
+   "inicio": 68.25999999999999,
+   "fim": 72.35199999999999
+  },
+  {
+   "inicio": 72.35199999999999,
+   "fim": 75.627
+  },
+  {
+   "inicio": 75.627,
+   "fim": 78.698
+  },
+  {
+   "inicio": 78.698,
+   "fim": 82.29299999999999
+  },
+  {
+   "inicio": 82.29299999999999,
+   "fim": 85.07
+  },
+  {
+   "inicio": 85.07,
+   "fim": 88.12
+  }
+ ]
+}

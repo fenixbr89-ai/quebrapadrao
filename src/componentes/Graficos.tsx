@@ -231,7 +231,7 @@ export const CardVidro: React.FC<{titulo: string; texto?: string; g?: string; co
 			background: 'linear-gradient(180deg, rgba(255,255,255,0.11), rgba(255,255,255,0.04))',
 			border: '2px solid rgba(255,255,255,0.14)',
 			boxShadow: '0 30px 60px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.2)',
-			backdropFilter: 'blur(20px)',
+			
 			display: 'flex',
 			alignItems: 'center',
 			gap: 28,

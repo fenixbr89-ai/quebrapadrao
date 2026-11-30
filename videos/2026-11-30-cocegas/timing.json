@@ -1,0 +1,1296 @@
+{
+ "duracaoAudio": 73.76,
+ "divergencia": 0,
+ "palavras": [
+  {
+   "palavra": "Você",
+   "cena": 0,
+   "inicio": 0.058,
+   "fim": 0.403
+  },
+  {
+   "palavra": "não",
+   "cena": 0,
+   "inicio": 0.49,
+   "fim": 0.61
+  },
+  {
+   "palavra": "sente",
+   "cena": 0,
+   "inicio": 0.668,
+   "fim": 0.892
+  },
+  {
+   "palavra": "cócegas",
+   "cena": 0,
+   "inicio": 0.964,
+   "fim": 1.496
+  },
+  {
+   "palavra": "em",
+   "cena": 0,
+   "inicio": 1.58,
+   "fim": 1.66
+  },
+  {
+   "palavra": "si",
+   "cena": 0,
+   "inicio": 1.735,
+   "fim": 1.805
+  },
+  {
+   "palavra": "mesmo",
+   "cena": 0,
+   "inicio": 1.874,
+   "fim": 2.146
+  },
+  {
+   "palavra": "porque",
+   "cena": 0,
+   "inicio": 2.213,
+   "fim": 2.547
+  },
+  {
+   "palavra": "o",
+   "cena": 0,
+   "inicio": 2.65,
+   "fim": 2.65
+  },
+  {
+   "palavra": "cérebro",
+   "cena": 0,
+   "inicio": 2.754,
+   "fim": 3.166
+  },
+  {
+   "palavra": "sabe",
+   "cena": 0,
+   "inicio": 3.26,
+   "fim": 3.62
+  },
+  {
+   "palavra": "o",
+   "cena": 0,
+   "inicio": 3.76,
+   "fim": 3.76
+  },
+  {
+   "palavra": "futuro.",
+   "cena": 0,
+   "inicio": 3.865,
+   "fim": 4.115
+  },
+  {
+   "palavra": "Faz",
+   "cena": 1,
+   "inicio": 4.787,
+   "fim": 4.973
+  },
+  {
+   "palavra": "o",
+   "cena": 1,
+   "inicio": 5.09,
+   "fim": 5.09
+  },
+  {
+   "palavra": "teste",
+   "cena": 1,
+   "inicio": 5.176,
+   "fim": 5.304
+  },
+  {
+   "palavra": "agora:",
+   "cena": 1,
+   "inicio": 5.348,
+   "fim": 5.572
+  },
+  {
+   "palavra": "tenta",
+   "cena": 1,
+   "inicio": 6.186,
+   "fim": 6.394
+  },
+  {
+   "palavra": "fazer",
+   "cena": 1,
+   "inicio": 6.446,
+   "fim": 6.654
+  },
+  {
+   "palavra": "cócegas",
+   "cena": 1,
+   "inicio": 6.716,
+   "fim": 7.144
+  },
+  {
+   "palavra": "no",
+   "cena": 1,
+   "inicio": 7.22,
+   "fim": 7.3
+  },
+  {
+   "palavra": "seu",
+   "cena": 1,
+   "inicio": 7.38,
+   "fim": 7.54
+  },
+  {
+   "palavra": "pé.",
+   "cena": 1,
+   "inicio": 7.64,
+   "fim": 7.76
+  },
+  {
+   "palavra": "Não",
+   "cena": 2,
+   "inicio": 8.413,
+   "fim": 8.627
+  },
+  {
+   "palavra": "funciona,",
+   "cena": 2,
+   "inicio": 8.703,
+   "fim": 9.017
+  },
+  {
+   "palavra": "né?",
+   "cena": 2,
+   "inicio": 9.34,
+   "fim": 9.38
+  },
+  {
+   "palavra": "Toda",
+   "cena": 3,
+   "inicio": 10.072,
+   "fim": 10.268
+  },
+  {
+   "palavra": "vez",
+   "cena": 3,
+   "inicio": 10.33,
+   "fim": 10.45
+  },
+  {
+   "palavra": "que",
+   "cena": 3,
+   "inicio": 10.5,
+   "fim": 10.58
+  },
+  {
+   "palavra": "você",
+   "cena": 3,
+   "inicio": 10.622,
+   "fim": 10.758
+  },
+  {
+   "palavra": "se",
+   "cena": 3,
+   "inicio": 10.83,
+   "fim": 10.93
+  },
+  {
+   "palavra": "mexe,",
+   "cena": 3,
+   "inicio": 11.035,
+   "fim": 11.365
+  },
+  {
+   "palavra": "o",
+   "cena": 3,
+   "inicio": 11.62,
+   "fim": 11.62
+  },
+  {
+   "palavra": "cérebro",
+   "cena": 3,
+   "inicio": 11.684,
+   "fim": 11.976
+  },
+  {
+   "palavra": "faz",
+   "cena": 3,
+   "inicio": 12.04,
+   "fim": 12.2
+  },
+  {
+   "palavra": "uma",
+   "cena": 3,
+   "inicio": 12.273,
+   "fim": 12.407
+  },
+  {
+   "palavra": "previsão.",
+   "cena": 3,
+   "inicio": 12.476,
+   "fim": 12.984
+  },
+  {
+   "palavra": "Ele",
+   "cena": 4,
+   "inicio": 13.613,
+   "fim": 13.667
+  },
+  {
+   "palavra": "calcula",
+   "cena": 4,
+   "inicio": 13.724,
+   "fim": 14.256
+  },
+  {
+   "palavra": "exatamente",
+   "cena": 4,
+   "inicio": 14.32,
+   "fim": 14.68
+  },
+  {
+   "palavra": "o",
+   "cena": 4,
+   "inicio": 14.92,
+   "fim": 14.92
+  },
+  {
+   "palavra": "que",
+   "cena": 4,
+   "inicio": 15.15,
+   "fim": 15.19
+  },
+  {
+   "palavra": "você",
+   "cena": 4,
+   "inicio": 15.237,
+   "fim": 15.463
+  },
+  {
+   "palavra": "vai",
+   "cena": 4,
+   "inicio": 15.523,
+   "fim": 15.617
+  },
+  {
+   "palavra": "sentir.",
+   "cena": 4,
+   "inicio": 15.667,
+   "fim": 15.933
+  },
+  {
+   "palavra": "Quem",
+   "cena": 5,
+   "inicio": 16.665,
+   "fim": 16.815
+  },
+  {
+   "palavra": "faz",
+   "cena": 5,
+   "inicio": 16.877,
+   "fim": 17.023
+  },
+  {
+   "palavra": "isso",
+   "cena": 5,
+   "inicio": 17.098,
+   "fim": 17.322
+  },
+  {
+   "palavra": "é",
+   "cena": 5,
+   "inicio": 17.47,
+   "fim": 17.47
+  },
+  {
+   "palavra": "o",
+   "cena": 5,
+   "inicio": 17.63,
+   "fim": 17.63
+  },
+  {
+   "palavra": "cerebelo,",
+   "cena": 5,
+   "inicio": 17.718,
+   "fim": 18.242
+  },
+  {
+   "palavra": "na",
+   "cena": 5,
+   "inicio": 18.39,
+   "fim": 18.45
+  },
+  {
+   "palavra": "parte",
+   "cena": 5,
+   "inicio": 18.504,
+   "fim": 18.696
+  },
+  {
+   "palavra": "de",
+   "cena": 5,
+   "inicio": 18.765,
+   "fim": 18.855
+  },
+  {
+   "palavra": "trás",
+   "cena": 5,
+   "inicio": 18.935,
+   "fim": 19.145
+  },
+  {
+   "palavra": "da",
+   "cena": 5,
+   "inicio": 19.225,
+   "fim": 19.315
+  },
+  {
+   "palavra": "cabeça.",
+   "cena": 5,
+   "inicio": 19.388,
+   "fim": 19.672
+  },
+  {
+   "palavra": "Quando",
+   "cena": 6,
+   "inicio": 20.305,
+   "fim": 20.555
+  },
+  {
+   "palavra": "o",
+   "cena": 6,
+   "inicio": 20.67,
+   "fim": 20.67
+  },
+  {
+   "palavra": "toque",
+   "cena": 6,
+   "inicio": 20.79,
+   "fim": 21.03
+  },
+  {
+   "palavra": "é",
+   "cena": 6,
+   "inicio": 21.12,
+   "fim": 21.12
+  },
+  {
+   "palavra": "igual",
+   "cena": 6,
+   "inicio": 21.204,
+   "fim": 21.396
+  },
+  {
+   "palavra": "ao",
+   "cena": 6,
+   "inicio": 21.48,
+   "fim": 21.6
+  },
+  {
+   "palavra": "previsto,",
+   "cena": 6,
+   "inicio": 21.69,
+   "fim": 22.11
+  },
+  {
+   "palavra": "o",
+   "cena": 6,
+   "inicio": 22.73,
+   "fim": 22.73
+  },
+  {
+   "palavra": "cérebro",
+   "cena": 6,
+   "inicio": 22.851,
+   "fim": 23.229
+  },
+  {
+   "palavra": "abaixa",
+   "cena": 6,
+   "inicio": 23.297,
+   "fim": 23.663
+  },
+  {
+   "palavra": "o",
+   "cena": 6,
+   "inicio": 23.77,
+   "fim": 23.77
+  },
+  {
+   "palavra": "volume.",
+   "cena": 6,
+   "inicio": 23.872,
+   "fim": 24.188
+  },
+  {
+   "palavra": "Por",
+   "cena": 7,
+   "inicio": 24.743,
+   "fim": 24.917
+  },
+  {
+   "palavra": "isso",
+   "cena": 7,
+   "inicio": 24.985,
+   "fim": 25.135
+  },
+  {
+   "palavra": "você",
+   "cena": 7,
+   "inicio": 25.223,
+   "fim": 25.357
+  },
+  {
+   "palavra": "não",
+   "cena": 7,
+   "inicio": 25.403,
+   "fim": 25.497
+  },
+  {
+   "palavra": "sente",
+   "cena": 7,
+   "inicio": 25.546,
+   "fim": 25.754
+  },
+  {
+   "palavra": "a",
+   "cena": 7,
+   "inicio": 25.87,
+   "fim": 25.87
+  },
+  {
+   "palavra": "própria",
+   "cena": 7,
+   "inicio": 25.976,
+   "fim": 26.164
+  },
+  {
+   "palavra": "roupa",
+   "cena": 7,
+   "inicio": 26.226,
+   "fim": 26.594
+  },
+  {
+   "palavra": "o",
+   "cena": 7,
+   "inicio": 26.7,
+   "fim": 26.7
+  },
+  {
+   "palavra": "dia",
+   "cena": 7,
+   "inicio": 26.793,
+   "fim": 26.927
+  },
+  {
+   "palavra": "todo.",
+   "cena": 7,
+   "inicio": 26.998,
+   "fim": 27.223
+  },
+  {
+   "palavra": "A",
+   "cena": 8,
+   "inicio": 27.69,
+   "fim": 27.69
+  },
+  {
+   "palavra": "cócega",
+   "cena": 8,
+   "inicio": 28.172,
+   "fim": 28.688
+  },
+  {
+   "palavra": "precisa",
+   "cena": 8,
+   "inicio": 28.776,
+   "fim": 29.204
+  },
+  {
+   "palavra": "de",
+   "cena": 8,
+   "inicio": 29.31,
+   "fim": 29.45
+  },
+  {
+   "palavra": "surpresa.",
+   "cena": 8,
+   "inicio": 29.551,
+   "fim": 29.989
+  },
+  {
+   "palavra": "Quando",
+   "cena": 9,
+   "inicio": 30.698,
+   "fim": 30.882
+  },
+  {
+   "palavra": "outra",
+   "cena": 9,
+   "inicio": 30.93,
+   "fim": 31.17
+  },
+  {
+   "palavra": "pessoa",
+   "cena": 9,
+   "inicio": 31.223,
+   "fim": 31.457
+  },
+  {
+   "palavra": "encosta,",
+   "cena": 9,
+   "inicio": 31.513,
+   "fim": 31.907
+  },
+  {
+   "palavra": "o",
+   "cena": 9,
+   "inicio": 32.43,
+   "fim": 32.43
+  },
+  {
+   "palavra": "cérebro",
+   "cena": 9,
+   "inicio": 32.503,
+   "fim": 32.777
+  },
+  {
+   "palavra": "não",
+   "cena": 9,
+   "inicio": 32.83,
+   "fim": 32.95
+  },
+  {
+   "palavra": "consegue",
+   "cena": 9,
+   "inicio": 33.011,
+   "fim": 33.449
+  },
+  {
+   "palavra": "prever.",
+   "cena": 9,
+   "inicio": 33.513,
+   "fim": 33.847
+  },
+  {
+   "palavra": "Cientistas",
+   "cena": 10,
+   "inicio": 34.594,
+   "fim": 35.206
+  },
+  {
+   "palavra": "de",
+   "cena": 10,
+   "inicio": 35.285,
+   "fim": 35.375
+  },
+  {
+   "palavra": "Londres",
+   "cena": 10,
+   "inicio": 35.444,
+   "fim": 35.736
+  },
+  {
+   "palavra": "testaram",
+   "cena": 10,
+   "inicio": 35.796,
+   "fim": 36.304
+  },
+  {
+   "palavra": "isso",
+   "cena": 10,
+   "inicio": 36.365,
+   "fim": 36.515
+  },
+  {
+   "palavra": "com",
+   "cena": 10,
+   "inicio": 36.573,
+   "fim": 36.707
+  },
+  {
+   "palavra": "um",
+   "cena": 10,
+   "inicio": 36.77,
+   "fim": 36.83
+  },
+  {
+   "palavra": "robô.",
+   "cena": 10,
+   "inicio": 36.888,
+   "fim": 37.052
+  },
+  {
+   "palavra": "A",
+   "cena": 11,
+   "inicio": 37.76,
+   "fim": 37.76
+  },
+  {
+   "palavra": "pessoa",
+   "cena": 11,
+   "inicio": 37.86,
+   "fim": 38.06
+  },
+  {
+   "palavra": "mexia",
+   "cena": 11,
+   "inicio": 38.122,
+   "fim": 38.458
+  },
+  {
+   "palavra": "uma",
+   "cena": 11,
+   "inicio": 38.523,
+   "fim": 38.617
+  },
+  {
+   "palavra": "alavanca,",
+   "cena": 11,
+   "inicio": 38.671,
+   "fim": 39.109
+  },
+  {
+   "palavra": "e",
+   "cena": 11,
+   "inicio": 39.3,
+   "fim": 39.3
+  },
+  {
+   "palavra": "o",
+   "cena": 11,
+   "inicio": 39.5,
+   "fim": 39.5
+  },
+  {
+   "palavra": "robô",
+   "cena": 11,
+   "inicio": 39.567,
+   "fim": 39.733
+  },
+  {
+   "palavra": "fazia",
+   "cena": 11,
+   "inicio": 39.79,
+   "fim": 40.03
+  },
+  {
+   "palavra": "cócegas",
+   "cena": 11,
+   "inicio": 40.09,
+   "fim": 40.45
+  },
+  {
+   "palavra": "nela",
+   "cena": 11,
+   "inicio": 40.525,
+   "fim": 40.795
+  },
+  {
+   "palavra": "mesma.",
+   "cena": 11,
+   "inicio": 40.866,
+   "fim": 41.074
+  },
+  {
+   "palavra": "Sem",
+   "cena": 12,
+   "inicio": 41.63,
+   "fim": 41.75
+  },
+  {
+   "palavra": "atraso:",
+   "cena": 12,
+   "inicio": 41.818,
+   "fim": 42.202
+  },
+  {
+   "palavra": "nada.",
+   "cena": 12,
+   "inicio": 42.745,
+   "fim": 43.015
+  },
+  {
+   "palavra": "Com",
+   "cena": 13,
+   "inicio": 43.88,
+   "fim": 44.04
+  },
+  {
+   "palavra": "um",
+   "cena": 13,
+   "inicio": 44.11,
+   "fim": 44.17
+  },
+  {
+   "palavra": "atraso",
+   "cena": 13,
+   "inicio": 44.232,
+   "fim": 44.548
+  },
+  {
+   "palavra": "de",
+   "cena": 13,
+   "inicio": 44.61,
+   "fim": 44.67
+  },
+  {
+   "palavra": "só",
+   "cena": 13,
+   "inicio": 44.75,
+   "fim": 44.85
+  },
+  {
+   "palavra": "0,2",
+   "cena": 13,
+   "inicio": 45.07,
+   "fim": 45.56
+  },
+  {
+   "palavra": "segundo,",
+   "cena": 13,
+   "inicio": 45.913,
+   "fim": 46.303
+  },
+  {
+   "palavra": "a",
+   "cena": 13,
+   "inicio": 46.94,
+   "fim": 46.94
+  },
+  {
+   "palavra": "cócega",
+   "cena": 13,
+   "inicio": 47.075,
+   "fim": 47.425
+  },
+  {
+   "palavra": "voltava.",
+   "cena": 13,
+   "inicio": 47.499,
+   "fim": 47.961
+  },
+  {
+   "palavra": "O",
+   "cena": 14,
+   "inicio": 48.69,
+   "fim": 48.69
+  },
+  {
+   "palavra": "cérebro",
+   "cena": 14,
+   "inicio": 48.786,
+   "fim": 49.094
+  },
+  {
+   "palavra": "já",
+   "cena": 14,
+   "inicio": 49.165,
+   "fim": 49.255
+  },
+  {
+   "palavra": "não",
+   "cena": 14,
+   "inicio": 49.317,
+   "fim": 49.383
+  },
+  {
+   "palavra": "conseguia",
+   "cena": 14,
+   "inicio": 49.426,
+   "fim": 49.834
+  },
+  {
+   "palavra": "acertar",
+   "cena": 14,
+   "inicio": 49.891,
+   "fim": 50.269
+  },
+  {
+   "palavra": "a",
+   "cena": 14,
+   "inicio": 50.36,
+   "fim": 50.36
+  },
+  {
+   "palavra": "previsão.",
+   "cena": 14,
+   "inicio": 50.443,
+   "fim": 50.758
+  },
+  {
+   "palavra": "Os",
+   "cena": 15,
+   "inicio": 51.56,
+   "fim": 51.76
+  },
+  {
+   "palavra": "pés",
+   "cena": 15,
+   "inicio": 51.913,
+   "fim": 52.127
+  },
+  {
+   "palavra": "e",
+   "cena": 15,
+   "inicio": 52.25,
+   "fim": 52.25
+  },
+  {
+   "palavra": "as",
+   "cena": 15,
+   "inicio": 52.345,
+   "fim": 52.395
+  },
+  {
+   "palavra": "axilas",
+   "cena": 15,
+   "inicio": 52.463,
+   "fim": 52.897
+  },
+  {
+   "palavra": "estão",
+   "cena": 15,
+   "inicio": 52.956,
+   "fim": 53.084
+  },
+  {
+   "palavra": "entre",
+   "cena": 15,
+   "inicio": 53.122,
+   "fim": 53.298
+  },
+  {
+   "palavra": "as",
+   "cena": 15,
+   "inicio": 53.355,
+   "fim": 53.425
+  },
+  {
+   "palavra": "partes",
+   "cena": 15,
+   "inicio": 53.482,
+   "fim": 53.698
+  },
+  {
+   "palavra": "mais",
+   "cena": 15,
+   "inicio": 53.758,
+   "fim": 53.983
+  },
+  {
+   "palavra": "sensíveis.",
+   "cena": 15,
+   "inicio": 54.048,
+   "fim": 54.492
+  },
+  {
+   "palavra": "E",
+   "cena": 16,
+   "inicio": 54.9,
+   "fim": 54.9
+  },
+  {
+   "palavra": "rir",
+   "cena": 16,
+   "inicio": 55.32,
+   "fim": 55.48
+  },
+  {
+   "palavra": "de",
+   "cena": 16,
+   "inicio": 55.535,
+   "fim": 55.565
+  },
+  {
+   "palavra": "cócegas",
+   "cena": 16,
+   "inicio": 55.62,
+   "fim": 56.1
+  },
+  {
+   "palavra": "não",
+   "cena": 16,
+   "inicio": 56.21,
+   "fim": 56.49
+  },
+  {
+   "palavra": "quer",
+   "cena": 16,
+   "inicio": 56.588,
+   "fim": 56.752
+  },
+  {
+   "palavra": "dizer",
+   "cena": 16,
+   "inicio": 56.794,
+   "fim": 56.906
+  },
+  {
+   "palavra": "que",
+   "cena": 16,
+   "inicio": 56.943,
+   "fim": 57.037
+  },
+  {
+   "palavra": "a",
+   "cena": 16,
+   "inicio": 57.07,
+   "fim": 57.07
+  },
+  {
+   "palavra": "pessoa",
+   "cena": 16,
+   "inicio": 57.1,
+   "fim": 57.3
+  },
+  {
+   "palavra": "está",
+   "cena": 16,
+   "inicio": 57.335,
+   "fim": 57.425
+  },
+  {
+   "palavra": "gostando.",
+   "cena": 16,
+   "inicio": 57.469,
+   "fim": 57.871
+  },
+  {
+   "palavra": "Muitas",
+   "cena": 17,
+   "inicio": 58.355,
+   "fim": 58.705
+  },
+  {
+   "palavra": "vezes,",
+   "cena": 17,
+   "inicio": 58.774,
+   "fim": 59.046
+  },
+  {
+   "palavra": "é",
+   "cena": 17,
+   "inicio": 59.19,
+   "fim": 59.19
+  },
+  {
+   "palavra": "só",
+   "cena": 17,
+   "inicio": 59.33,
+   "fim": 59.39
+  },
+  {
+   "palavra": "um",
+   "cena": 17,
+   "inicio": 59.44,
+   "fim": 59.48
+  },
+  {
+   "palavra": "reflexo",
+   "cena": 17,
+   "inicio": 59.539,
+   "fim": 60.001
+  },
+  {
+   "palavra": "de",
+   "cena": 17,
+   "inicio": 60.055,
+   "fim": 60.085
+  },
+  {
+   "palavra": "defesa.",
+   "cena": 17,
+   "inicio": 60.142,
+   "fim": 60.558
+  },
+  {
+   "palavra": "Até",
+   "cena": 18,
+   "inicio": 61.193,
+   "fim": 61.407
+  },
+  {
+   "palavra": "ratos",
+   "cena": 18,
+   "inicio": 61.508,
+   "fim": 61.892
+  },
+  {
+   "palavra": "riem",
+   "cena": 18,
+   "inicio": 61.97,
+   "fim": 62.15
+  },
+  {
+   "palavra": "com",
+   "cena": 18,
+   "inicio": 62.207,
+   "fim": 62.313
+  },
+  {
+   "palavra": "cócegas,",
+   "cena": 18,
+   "inicio": 62.379,
+   "fim": 62.841
+  },
+  {
+   "palavra": "num",
+   "cena": 18,
+   "inicio": 62.947,
+   "fim": 63.213
+  },
+  {
+   "palavra": "som",
+   "cena": 18,
+   "inicio": 63.317,
+   "fim": 63.463
+  },
+  {
+   "palavra": "que",
+   "cena": 18,
+   "inicio": 63.527,
+   "fim": 63.633
+  },
+  {
+   "palavra": "a",
+   "cena": 18,
+   "inicio": 63.69,
+   "fim": 63.69
+  },
+  {
+   "palavra": "gente",
+   "cena": 18,
+   "inicio": 63.734,
+   "fim": 63.846
+  },
+  {
+   "palavra": "não",
+   "cena": 18,
+   "inicio": 63.9,
+   "fim": 64.06
+  },
+  {
+   "palavra": "escuta.",
+   "cena": 18,
+   "inicio": 64.137,
+   "fim": 64.503
+  },
+  {
+   "palavra": "Não",
+   "cena": 19,
+   "inicio": 65.277,
+   "fim": 65.423
+  },
+  {
+   "palavra": "é",
+   "cena": 19,
+   "inicio": 65.52,
+   "fim": 65.52
+  },
+  {
+   "palavra": "que",
+   "cena": 19,
+   "inicio": 65.603,
+   "fim": 65.697
+  },
+  {
+   "palavra": "você",
+   "cena": 19,
+   "inicio": 65.772,
+   "fim": 66.088
+  },
+  {
+   "palavra": "não",
+   "cena": 19,
+   "inicio": 66.18,
+   "fim": 66.34
+  },
+  {
+   "palavra": "sente.",
+   "cena": 19,
+   "inicio": 66.418,
+   "fim": 66.722
+  },
+  {
+   "palavra": "É",
+   "cena": 19,
+   "inicio": 67.37,
+   "fim": 67.37
+  },
+  {
+   "palavra": "que",
+   "cena": 19,
+   "inicio": 67.497,
+   "fim": 67.563
+  },
+  {
+   "palavra": "seu",
+   "cena": 19,
+   "inicio": 67.62,
+   "fim": 67.78
+  },
+  {
+   "palavra": "cérebro",
+   "cena": 19,
+   "inicio": 67.857,
+   "fim": 68.303
+  },
+  {
+   "palavra": "chega",
+   "cena": 19,
+   "inicio": 68.378,
+   "fim": 68.682
+  },
+  {
+   "palavra": "antes.",
+   "cena": 19,
+   "inicio": 68.762,
+   "fim": 69.098
+  },
+  {
+   "palavra": "Onde",
+   "cena": 20,
+   "inicio": 69.98,
+   "fim": 70.1
+  },
+  {
+   "palavra": "você",
+   "cena": 20,
+   "inicio": 70.145,
+   "fim": 70.295
+  },
+  {
+   "palavra": "sente",
+   "cena": 20,
+   "inicio": 70.344,
+   "fim": 70.536
+  },
+  {
+   "palavra": "mais",
+   "cena": 20,
+   "inicio": 70.582,
+   "fim": 70.718
+  },
+  {
+   "palavra": "cócegas?",
+   "cena": 20,
+   "inicio": 70.779,
+   "fim": 71.241
+  },
+  {
+   "palavra": "Comenta.",
+   "cena": 20,
+   "inicio": 71.57,
+   "fim": 71.93
+  },
+  {
+   "palavra": "E",
+   "cena": 21,
+   "inicio": 72.23,
+   "fim": 72.23
+  },
+  {
+   "palavra": "segue",
+   "cena": 21,
+   "inicio": 72.53,
+   "fim": 72.77
+  },
+  {
+   "palavra": "o",
+   "cena": 21,
+   "inicio": 72.86,
+   "fim": 72.86
+  },
+  {
+   "palavra": "@quebra.padrao",
+   "cena": 21,
+   "inicio": 72.935,
+   "fim": 73.412
+  }
+ ],
+ "cenas": [
+  {
+   "inicio": 0,
+   "fim": 4.637
+  },
+  {
+   "inicio": 4.637,
+   "fim": 8.263
+  },
+  {
+   "inicio": 8.263,
+   "fim": 9.921999999999999
+  },
+  {
+   "inicio": 9.921999999999999,
+   "fim": 13.463
+  },
+  {
+   "inicio": 13.463,
+   "fim": 16.515
+  },
+  {
+   "inicio": 16.515,
+   "fim": 20.155
+  },
+  {
+   "inicio": 20.155,
+   "fim": 24.593
+  },
+  {
+   "inicio": 24.593,
+   "fim": 27.540000000000003
+  },
+  {
+   "inicio": 27.540000000000003,
+   "fim": 30.548000000000002
+  },
+  {
+   "inicio": 30.548000000000002,
+   "fim": 34.444
+  },
+  {
+   "inicio": 34.444,
+   "fim": 37.61
+  },
+  {
+   "inicio": 37.61,
+   "fim": 41.480000000000004
+  },
+  {
+   "inicio": 41.480000000000004,
+   "fim": 43.730000000000004
+  },
+  {
+   "inicio": 43.730000000000004,
+   "fim": 48.54
+  },
+  {
+   "inicio": 48.54,
+   "fim": 51.410000000000004
+  },
+  {
+   "inicio": 51.410000000000004,
+   "fim": 54.75
+  },
+  {
+   "inicio": 54.75,
+   "fim": 58.205
+  },
+  {
+   "inicio": 58.205,
+   "fim": 61.043
+  },
+  {
+   "inicio": 61.043,
+   "fim": 65.127
+  },
+  {
+   "inicio": 65.127,
+   "fim": 69.83
+  },
+  {
+   "inicio": 69.83,
+   "fim": 72.08
+  },
+  {
+   "inicio": 72.08,
+   "fim": 74.96000000000001
+  }
+ ]
+}

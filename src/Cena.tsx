@@ -62,13 +62,18 @@ const conteudo = (e: Elemento, t: number, p: number): React.ReactNode => {
 };
 
 /** Uma cena: fundo com vinheta, câmera com deriva, elementos entrando com mola + desfoque, legenda karaokê. */
-export const Cena: React.FC<{cena: TCena; duracao: number; faladas?: number}> = ({cena, duracao, faladas}) => {
+export const Cena: React.FC<{cena: TCena; duracao: number; faladas?: number; palavras?: {inicio: number; fim: number}[]}> = ({cena, duracao, faladas, palavras}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const t = frame / fps;
 	const p = frame / duracao;
 	const total = contarPalavras(cena.texto);
-	const palavrasFaladas = faladas ?? Math.min(total, (frame / (duracao * 0.85)) * total);
+	// karaokê: com a narração, cada palavra acende no tempo exato da voz
+	const palavrasFaladas =
+		faladas ??
+		(palavras
+			? palavras.reduce((n, w) => n + (t >= w.inicio ? Math.min(1, (t - w.inicio) / Math.max(0.06, Math.min(0.12, w.fim - w.inicio)) * 0.5 + 0.5) : 0), 0)
+			: Math.min(total, (frame / (duracao * 0.85)) * total));
 
 	// câmera: leve zoom e deriva contínuos
 	const zoom = interpolate(frame, [0, duracao], [1.0, 1.045]);
@@ -123,7 +128,7 @@ export const Cena: React.FC<{cena: TCena; duracao: number; faladas?: number}> = 
 					top: e.y ?? 720,
 					transform: `translate(-50%, -50%) scale(${0.82 + 0.18 * ent})`,
 					opacity: Math.min(1, ent * 1.4) * (e.opacidade ?? 1),
-					filter: `blur(${(1 - ent) * 14 + (e.blur ?? 0)}px)`,
+					filter: (1 - ent) * 14 + (e.blur ?? 0) > 0.3 ? `blur(${(1 - ent) * 14 + (e.blur ?? 0)}px)` : undefined,
 				}}
 			>
 				{conteudo(e, t, local)}
