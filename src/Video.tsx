@@ -12,13 +12,16 @@ export type VideoProps = {
   timing: Timing | null;
   /** Caminho do áudio relativo a videos/ (ou null). */
   audio: string | null;
+  /** 'horizontal' = 1920×1080 (YouTube); padrão vertical 1080×1920 (Reels). */
+  formato?: 'vertical' | 'horizontal';
 };
 
 const timingDe = (p: VideoProps) => p.timing ?? estimarTiming(p.roteiro);
 
 export const calcularMetadata: CalculateMetadataFunction<VideoProps> = ({ props }) => {
   const cenas = calcularCenas(props.roteiro, timingDe(props), 30);
-  return { durationInFrames: duracaoTotal(cenas), fps: 30, width: 1080, height: 1920 };
+  const h = props.formato === 'horizontal';
+  return { durationInFrames: duracaoTotal(cenas), fps: 30, width: h ? 1920 : 1080, height: h ? 1080 : 1920 };
 };
 
 export const criarVideo = (defs: Record<string, DefCena>): React.FC<VideoProps> => {

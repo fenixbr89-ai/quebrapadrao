@@ -1,4 +1,4 @@
-// Uso: npm run render -- <slug> [--audio audio/narracao.m4a]
+// Uso: npm run render -- <slug> [--audio audio/narracao.m4a] [--horizontal]  (--horizontal → 1920×1080 para YouTube, saída *-youtube.mp4)
 // Sem timing.json/áudio → videos/<slug>/previa.mp4 (mudo, tempos estimados).
 // Com timing.json + áudio → videos/<slug>/final.mp4 (1080×1920, 30 fps, só a narração).
 import { bundle } from '@remotion/bundler';
@@ -19,8 +19,9 @@ const audioRel = ia >= 0 ? args[ia + 1] : null;
 if (audioRel && !fs.existsSync(path.join(dir, audioRel))) throw new Error(`Áudio não encontrado: ${path.join(dir, audioRel)}`);
 const audio = audioRel ? `${slug}/${audioRel}` : null;
 const final = Boolean(timing && audio);
-const props = { roteiro, timing, audio };
-const saida = path.join(dir, final ? 'final.mp4' : 'previa.mp4');
+const formato = args.includes('--horizontal') ? 'horizontal' : 'vertical';
+const props = { roteiro, timing, audio, formato };
+const saida = path.join(dir, (final ? 'final' : 'previa') + (formato === 'horizontal' ? '-youtube' : '') + '.mp4');
 
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts'), publicDir: path.resolve('videos') });
 const composition = await selectComposition({ serveUrl, id: slug, inputProps: props });

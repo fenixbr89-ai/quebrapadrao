@@ -23,6 +23,7 @@ Alternativa ao estilo Titanic: **só vídeos e fotos em tela cheia** (P&B, zoom 
 - Componente: `src/componentes/CenaDoc.tsx`. Exemplo: `src/videos/taliba-mulheres-doc.tsx`.
 - Vídeos livres: Wikimedia Commons (VOA, militares dos EUA = domínio público; CC BY com crédito). Nada de YouTube/TikTok/TV. Trechos sem logo, legenda queimada ou apresentador.
 - Fotos em tela cheia: baixar em 1920 px (miniatura de 960 px fica borrada).
+- **YouTube horizontal** (1920×1080): `npm run render -- <slug> --audio ... --horizontal` → `final-youtube.mp4`. Fotos em pé precisam de `posicaoH` para não cortar o rosto.
 
 ## Elementos visuais
 > **Preferências do dono (fixas, 29/11/2026):**

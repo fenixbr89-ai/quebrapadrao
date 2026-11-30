@@ -1,5 +1,5 @@
 import React from 'react';
-import { interpolate } from 'remotion';
+import { interpolate, useVideoConfig } from 'remotion';
 import { FONTE, VERMELHO } from './base';
 import { normalizar, PalavraTempo } from '../roteiro';
 
@@ -13,10 +13,9 @@ type Props = {
   claro?: boolean;
 };
 
-const MAX_BLOCO = 56; // caracteres que cabem em 2 linhas a 48px em 864px
 
 /** Divide a frase em blocos equilibrados de até 2 linhas (sem sobras de 1–2 palavras). */
-const blocos = (palavras: PalavraTempo[]): number[][] => {
+const blocos = (palavras: PalavraTempo[], MAX_BLOCO: number): number[][] => {
   const lens = palavras.map((p) => p.palavra.length + 1);
   const total = lens.reduce((a, b) => a + b, 0);
   const k = Math.max(1, Math.ceil(total / MAX_BLOCO));
@@ -41,8 +40,11 @@ const blocos = (palavras: PalavraTempo[]): number[][] => {
 
 /** Legenda karaokê: palavra futura quase invisível, falada em branco, destaques em negrito (branco/vermelho). */
 export const Legenda: React.FC<Props> = ({ palavras, destaques, vermelhos, t, claro }) => {
+  const { width, height } = useVideoConfig();
+  const horizontal = width > height;
   if (!palavras.length) return null;
-  const bs = blocos(palavras);
+  // vertical: 2 linhas a 48px em 864px (~56 caracteres); horizontal (YouTube): até 2 linhas a 56px em 1400px
+  const bs = blocos(palavras, horizontal ? 70 : 56);
   // bloco atual = o último cuja 1ª palavra já começou
   let atual = 0;
   bs.forEach((b, i) => {
@@ -55,12 +57,12 @@ export const Legenda: React.FC<Props> = ({ palavras, destaques, vermelhos, t, cl
     <div
       style={{
         position: 'absolute',
-        top: 1360,
-        left: 108,
-        width: 864,
+        top: horizontal ? 850 : 1360,
+        left: horizontal ? 260 : 108,
+        width: horizontal ? 1400 : 864,
         textAlign: 'center',
         fontFamily: FONTE,
-        fontSize: 48,
+        fontSize: horizontal ? 56 : 48,
         lineHeight: 1.3,
         letterSpacing: -0.3,
       }}
