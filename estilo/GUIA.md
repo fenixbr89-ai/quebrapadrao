@@ -34,7 +34,9 @@ Alternativa ao estilo Titanic: **só vídeos e fotos em tela cheia** (P&B, zoom 
 
 ## Som (dono, 30/11/2026 — substitui o "sem música/efeitos")
 - **Música de fundo** baixinha (padrão 0.18, entra/sai suave): `--musica _som/musica/<arquivo>` no render. Atual: "Lightless Dawn" (Kevin MacLeod, CC BY 3.0 → crédito na descrição).
-- **Efeitos de interface** da pasta do dono (Drive "Ui sounds"), **de vez em quando**: clique em tarja, tom de vidro em número, "confirma" em palavra de impacto, swipe em capítulo/cortina, riser em ano rolando. Volume 0.2–0.5. Componente `Sons` (`src/componentes/Som.tsx`); lista em `videos/_som/SONS.md`.
+- ~~Efeitos de interface~~ — **REMOVIDOS a pedido do dono ("pode tirar tudo")**. Não usar efeitos sonoros. Antes: clique em tarja, tom de vidro em número, "confirma" em palavra de impacto, swipe em capítulo/cortina, riser em ano rolando. Volume 0.2–0.5. Componente `Sons` (`src/componentes/Som.tsx`); lista em `videos/_som/SONS.md`.
+
+- Dono achou a edição do documentário longo com "cara de jornal" (tarjas de local/data, linha do tempo, mapas) — evitar esse visual de telejornal.
 
 ## Documentário LONGO (YouTube, 5+ min) — "tem que prender o público" (dono, 30/11/2026)
 Base documentário (tela cheia + legenda), mas com **edição animada o tempo todo**, uma animação por vez:

@@ -202,21 +202,6 @@ const SONS: Record<string, SomCena[]> = {
 const CAPITULOS = new Set(['p1-01', 'p2-02', 'p3-01', 'p4-01', 'p5-01', 'p6-01']);
 const CORTINA = new Set(['a-01', 'p2-03', 'p4-05', 'f-01']);
 
-export const cenasTalibaDocumentario: Record<string, DefCena> = Object.fromEntries(
-  Object.entries(cenasBase).map(([id, def]) => {
-    const C: React.FC = () => {
-      const { durationInFrames } = useVideoConfig();
-      const capDur = CAPITULOS.has(id) ? Math.min(48, Math.floor(durationInFrames * 0.45)) : 0;
-      const sons: SomCena[] = [...(SONS[id] ?? [])];
-      if (CAPITULOS.has(id)) sons.push({ e: 'swipe', em: -capDur, v: 0.25 });
-      if (CORTINA.has(id)) sons.push({ e: 'swipe', em: 0, v: 0.18 });
-      return (
-        <>
-          <def.C />
-          <Sons sons={sons} desloc={capDur} />
-        </>
-      );
-    };
-    return [id, { ...def, C }];
-  }),
-);
+// Dono (30/11/2026): "os efeitos sonoros pode tirar tudo" — só a música de fundo fica. O mapa SONS acima fica sem uso.
+export const cenasTalibaDocumentario: Record<string, DefCena> = cenasBase;
+void SONS; void CAPITULOS; void CORTINA; void Sons;
