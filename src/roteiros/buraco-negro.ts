@@ -24,7 +24,7 @@ export const buracoNegro: Roteiro = {
 		{texto: 'um ponto onde a física que a gente conhece ==para de funcionar.==', visual: [sat('atom', 'sigma'), ic('atom', {y: 680, s: 300}), icV('triangle-alert', {x: 720, y: 860, s: 150, atraso: 0.25})]},
 		{texto: 'Perto dele, o tempo passa mais **devagar.**', visual: [sat('timer', 'hourglass'), {t: 'circular', txt: ' O TEMPO PASSA MAIS DEVAGAR • O TEMPO PASSA MAIS DEVAGAR •', g: 'hourglass', x: 540, y: 720, s: 640}]},
 		{texto: 'Uma hora perto dele pode valer **anos** aqui na Terra.', visual: [card('Perto do buraco negro', {texto: '1 hora', g: 'hourglass', y: 600}), card('Aqui na Terra', {texto: 'anos', g: 'earth', cor: 'vermelho', y: 860, atraso: 0.2})]},
-		{texto: 'E quem cai é esticado como um **espaguete.**', visual: [des('espaguete', {y: 720})]},
+		{texto: 'E quem cai é esticado como um **espaguete.**', visual: [F('espaguete', {y: 680, w: 820, h: 560, alt: 'orbit'})]},
 		{
 			texto: 'A primeira foto de um buraco negro só saiu em **2019.**',
 			visual: [sat('camera', 'telescope'), F('alma', {y: 520, w: 700, h: 420, alt: 'telescope'}), F('m87', {y: 980, w: 380, h: 380, atraso: 0.2}), {t: 'texto', txt: '2019', x: 840, y: 1180, s: 70}],

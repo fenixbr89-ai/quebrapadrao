@@ -1,5 +1,7 @@
 # Guia de estilo — @quebra.padrao
 
+**Antes de tudo, leia `APRENDIZADOS-VISUAIS.md` (retorno do dono).**
+
 **Referência principal: o vídeo do Titanic** (`referencias/titanic-prancha.jpg` e `referencias/titanic/quadro-NN.jpg`, um quadro a cada 2 s).
 Wizebot e Cervello (`referencias/movimento-*`) são só referência de **técnica de movimento** — nunca copiar marca, logo ou a paleta azul/verde.
 

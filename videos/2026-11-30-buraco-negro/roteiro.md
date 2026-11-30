@@ -15,7 +15,7 @@
 | 9 | um ponto onde a física que a gente conhece ==para de funcionar.== | ícone atom + ícone triangle-alert (vermelho) |
 | 10 | Perto dele, o tempo passa mais **devagar.** | circular |
 | 11 | Uma hora perto dele pode valer **anos** aqui na Terra. | card + card |
-| 12 | E quem cai é esticado como um **espaguete.** | gráfico espaguete |
+| 12 | E quem cai é esticado como um **espaguete.** | foto espaguete.jpg |
 | 13 | A primeira foto de um buraco negro só saiu em **2019.** | foto alma.jpg + foto m87.jpg + texto |
 | 14 | Ele fica a **55 milhões** de anos-luz daqui. | foto m87.jpg + numero |
 | 15 | E tem **6,5 bilhões** de vezes a massa do Sol. | ícone sun + numero |

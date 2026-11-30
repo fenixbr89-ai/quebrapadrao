@@ -28,7 +28,7 @@ export const tardigrado: Roteiro = {
 		{texto: 'Esse vidro protege as células como uma ==armadura.==', visual: [icV('shield', {y: 720, s: 320}), {t: 'aneis', x: 540, y: 720, s: 760, cor: 'vermelho'}]},
 		{texto: 'Cientistas já reviveram tardígrados que ficaram **30 anos** congelados.', visual: [sat('snowflake', 'calendar'), {t: 'linhaTempo', marcos: [{ano: '1983', texto: 'congelados'}, {ano: '30 anos', texto: 'no gelo', cor: 'vermelho'}, {ano: '2014', texto: 'acordaram'}], x: 540, y: 720}]},
 		{texto: 'Em **2019,** uma sonda caiu na **Lua** levando tardígrados a bordo.', visual: [sat('moon'), ic('moon', {y: 640, s: 280}), num('2019', {y: 1000, s: 110})]},
-		{texto: 'Com uma gota d’água, ele **acorda** e volta a andar.', visual: [des('tun', {y: 720, p: 0})]},
+		{texto: 'Com uma gota d’água, ele **acorda** e volta a andar.', visual: [F('tardigrado', {y: 680, w: 760, h: 560, pb: true}), ic('droplet', {x: 860, y: 950, s: 140, atraso: 0.2})]},
 		{texto: 'Mas ele não é imortal: ativo, vive só alguns ==meses.==', visual: [sat('hourglass'), ic('hourglass', {y: 700, s: 300}), icV('calendar', {x: 760, y: 900, s: 150, atraso: 0.2})]},
 		...fechamento('Você conhecia esse bicho? **Comenta.**', 'você conhecia esse bicho?'),
 	],

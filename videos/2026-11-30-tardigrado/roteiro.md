@@ -22,7 +22,7 @@
 | 16 | Esse vidro protege as células como uma ==armadura.== | ícone shield (vermelho) + aneis |
 | 17 | Cientistas já reviveram tardígrados que ficaram **30 anos** congelados. | linhaTempo |
 | 18 | Em **2019,** uma sonda caiu na **Lua** levando tardígrados a bordo. | ícone moon + numero |
-| 19 | Com uma gota d’água, ele **acorda** e volta a andar. | gráfico tun |
+| 19 | Com uma gota d’água, ele **acorda** e volta a andar. | foto tardigrado.jpg + ícone droplet |
 | 20 | Mas ele não é imortal: ativo, vive só alguns ==meses.== | ícone hourglass + ícone calendar (vermelho) |
 | 21 | Você conhecia esse bicho? **Comenta.** | final |
 | 22 | E segue o **@quebra.padrao** | final |
