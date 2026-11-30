@@ -9,6 +9,7 @@ import { Camera, Em } from '../componentes/base';
 import { Mapa, PAIS } from '../componentes/Mapa';
 import { Abertura, AnoContando, Capitulo, Carimbo, ItemLinha, LinhaDoTempo, ListaRiscada, LowerThird, NumeroGrande, OndaSilenciada, TextoCinetico } from '../componentes/motion';
 import { DefCena } from '../Video';
+import { SomCena, Sons } from '../componentes/Som';
 
 const S = '2026-11-29-taliba-mulheres/';
 const L = '2026-11-30-taliba-documentario/';
@@ -91,7 +92,7 @@ const Final: React.FC = () => {
   );
 };
 
-export const cenasTalibaDocumentario: Record<string, DefCena> = {
+const cenasBase: Record<string, DefCena> = {
   // ABERTURA
   'a-01': cena({ src: FS('meninas-janela.jpg'), posicaoH: 'center 40%', zoomDe: 1.25, zoomPara: 1.05 }, <LowerThird titulo="Mazar-i-Sharif" sub="Província de Balkh · Afeganistão" inicio={10} />, undefined, true),
   'a-02': cena({ src: FS('rosto-coberto.jpg'), posicaoH: 'center 62%', escuro: 0.6, zoomDe: 1.1, zoomPara: 1.2 }, <TextoCinetico texto="“BIBI”" vermelhas={['“BIBI”']} tamanho={260} y={38} />),
@@ -159,3 +160,63 @@ export const cenasTalibaDocumentario: Record<string, DefCena> = {
   'f-05': cena({ src: VS('rua-cabul.mp4'), video: true }),
   'f-06': { C: Final },
 };
+
+// Efeitos sonoros "de vez em quando" (frames contados a partir do começo da animação da cena).
+const SONS: Record<string, SomCena[]> = {
+  'a-01': [{ e: 'clique-1', em: 10 }],
+  'a-02': [{ e: 'tom-vidro', em: 2, v: 0.3 }],
+  'a-03': [{ e: 'confirma-seco', em: 22, v: 0.45 }],
+  'a-04': [{ e: 'ui-03', em: 22, v: 0.3 }, { e: 'ui-03', em: 34, v: 0.25 }],
+  'a-05': [{ e: 'riser', em: 6, v: 0.22 }],
+  'a-06': [{ e: 'riser', em: 4, v: 0.28 }],
+  'p1-01': [{ e: 'riser', em: 4, v: 0.22 }],
+  'p1-02': [{ e: 'clique-2', em: 8 }, { e: 'clique-2', em: 24 }, { e: 'clique-2', em: 40 }],
+  'p1-03': [{ e: 'clique-1', em: 10 }],
+  'p1-04': [{ e: 'tom-vidro', em: 4, v: 0.3 }],
+  'p2-01': [{ e: 'clique-1', em: 6 }, { e: 'ui-02', em: 12, v: 0.25 }, { e: 'ui-03', em: 30, v: 0.3 }],
+  'p2-03': [{ e: 'clique-1', em: 6 }],
+  'p2-06': [{ e: 'confirma-seco', em: 14, v: 0.45 }],
+  'p3-01': [{ e: 'ui-02', em: 6, v: 0.3 }],
+  'p3-02': [{ e: 'confirma-seco', em: 20, v: 0.45 }],
+  'p3-03': [{ e: 'tom-vidro', em: 4, v: 0.3 }],
+  'p3-05': [{ e: 'confirma-seco', em: 14, v: 0.45 }],
+  'p3-08': [{ e: 'clique-2', em: 10 }, { e: 'clique-2', em: 50 }],
+  'p3-09': [{ e: 'tom-vidro', em: 4, v: 0.3 }],
+  'p3-12': [{ e: 'confirma-seco', em: 18, v: 0.45 }],
+  'p3-13': [{ e: 'clique-1', em: 8 }],
+  'p3-14': [{ e: 'clique-1', em: 8 }],
+  'p4-01': [{ e: 'tom-vidro', em: 4, v: 0.3 }],
+  'p4-02': [{ e: 'clique-1', em: 6 }, { e: 'ui-03', em: 16, v: 0.3 }],
+  'p4-06': [{ e: 'tom-vidro', em: 4, v: 0.3 }],
+  'p4-07': [{ e: 'clique-1', em: 10 }, { e: 'ui-02', em: 20, v: 0.25 }],
+  'p5-01': [{ e: 'clique-1', em: 6 }],
+  'p5-02': [{ e: 'confirma-seco', em: 10, v: 0.45 }],
+  'p5-03': [{ e: 'ui-03', em: 16, v: 0.3 }, { e: 'ui-03', em: 28, v: 0.25 }],
+  'p5-04': [{ e: 'tom-vidro', em: 4, v: 0.3 }],
+  'p6-02': [{ e: 'clique-1', em: 10 }],
+  'p6-03': [{ e: 'confirma-seco', em: 8, v: 0.45 }],
+  'f-02': [14, 34, 54, 74, 94].map((em) => ({ e: 'clique-2' as const, em })),
+  'f-03': [{ e: 'confirma-seco', em: 20, v: 0.45 }],
+  'f-06': [{ e: 'clique-3', em: 40, v: 0.5 }],
+};
+const CAPITULOS = new Set(['p1-01', 'p2-02', 'p3-01', 'p4-01', 'p5-01', 'p6-01']);
+const CORTINA = new Set(['a-01', 'p2-03', 'p4-05', 'f-01']);
+
+export const cenasTalibaDocumentario: Record<string, DefCena> = Object.fromEntries(
+  Object.entries(cenasBase).map(([id, def]) => {
+    const C: React.FC = () => {
+      const { durationInFrames } = useVideoConfig();
+      const capDur = CAPITULOS.has(id) ? Math.min(48, Math.floor(durationInFrames * 0.45)) : 0;
+      const sons: SomCena[] = [...(SONS[id] ?? [])];
+      if (CAPITULOS.has(id)) sons.push({ e: 'swipe', em: -capDur, v: 0.25 });
+      if (CORTINA.has(id)) sons.push({ e: 'swipe', em: 0, v: 0.18 });
+      return (
+        <>
+          <def.C />
+          <Sons sons={sons} desloc={capDur} />
+        </>
+      );
+    };
+    return [id, { ...def, C }];
+  }),
+);

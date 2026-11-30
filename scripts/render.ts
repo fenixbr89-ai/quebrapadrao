@@ -21,7 +21,10 @@ const audio = audioRel ? `${slug}/${audioRel}` : null;
 const final = Boolean(timing && audio);
 const formato = args.includes('--horizontal') ? 'horizontal' : 'vertical';
 const tema = args.includes('--minimal') ? 'minimal' : 'padrao';
-const props = { roteiro, timing, audio, formato, tema };
+const im = args.indexOf('--musica');
+const musica = im >= 0 ? args[im + 1] : null;
+if (musica && !fs.existsSync(path.resolve('videos', musica))) throw new Error(`Música não encontrada: videos/${musica}`);
+const props = { roteiro, timing, audio, formato, tema, musica };
 const iq = args.indexOf('--frames');
 const frameRange = iq >= 0 ? (args[iq + 1].split('-').map(Number) as [number, number]) : undefined;
 const saida = path.join(dir, (final ? 'final' : 'previa') + (formato === 'horizontal' ? '-youtube' : '') + (frameRange ? '-trecho' : '') + '.mp4');
@@ -37,7 +40,7 @@ await renderMedia({
   inputProps: props,
   crf: 18,
   frameRange,
-  muted: !audio,
+  muted: false,
   chromiumOptions: { gl: 'angle' },
   onProgress: ({ progress }) => {
     const p = Math.floor(progress * 10);

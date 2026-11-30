@@ -16,6 +16,10 @@ export type VideoProps = {
   formato?: 'vertical' | 'horizontal';
   /** estilo da legenda */
   tema?: 'padrao' | 'minimal';
+  /** música de fundo (relativa a videos/), tocada baixinho por baixo da voz */
+  musica?: string | null;
+  /** volume da música (0–1). Padrão 0.18 (~16 dB abaixo da voz) */
+  volumeMusica?: number;
 };
 
 const timingDe = (p: VideoProps) => p.timing ?? estimarTiming(p.roteiro);
@@ -57,6 +61,18 @@ export const criarVideo = (defs: Record<string, DefCena>): React.FC<VideoProps> 
           tema={props.tema}
         />
         {props.audio ? <Audio src={staticFile(props.audio)} /> : null}
+        {props.musica ? (
+          <Audio
+            src={staticFile(props.musica)}
+            loop
+            volume={(f) => {
+              const total = cenas[cenas.length - 1].inicioFrame + cenas[cenas.length - 1].duracaoFrames;
+              const entra = Math.min(1, f / (fps * 2));
+              const sai = Math.min(1, Math.max(0, (total - f) / (fps * 3)));
+              return (props.volumeMusica ?? 0.18) * entra * sai;
+            }}
+          />
+        ) : null}
       </AbsoluteFill>
     );
   };

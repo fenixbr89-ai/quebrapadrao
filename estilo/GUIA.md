@@ -32,6 +32,10 @@ Alternativa ao estilo Titanic: **só vídeos e fotos em tela cheia** (P&B, zoom 
 - Legenda: `tema: 'minimal'`; render/storyboard com `--minimal`.
 - A versão anterior (vermelho, carimbos, grão) foi rejeitada: "muita cara de IA".
 
+## Som (dono, 30/11/2026 — substitui o "sem música/efeitos")
+- **Música de fundo** baixinha (padrão 0.18, entra/sai suave): `--musica _som/musica/<arquivo>` no render. Atual: "Lightless Dawn" (Kevin MacLeod, CC BY 3.0 → crédito na descrição).
+- **Efeitos de interface** da pasta do dono (Drive "Ui sounds"), **de vez em quando**: clique em tarja, tom de vidro em número, "confirma" em palavra de impacto, swipe em capítulo/cortina, riser em ano rolando. Volume 0.2–0.5. Componente `Sons` (`src/componentes/Som.tsx`); lista em `videos/_som/SONS.md`.
+
 ## Documentário LONGO (YouTube, 5+ min) — "tem que prender o público" (dono, 30/11/2026)
 Base documentário (tela cheia + legenda), mas com **edição animada o tempo todo**, uma animação por vez:
 anos contando (`AnoContando`), carimbo vermelho (`Carimbo`), mapa em linha com pinos e arcos (`Mapa`), linha do tempo deslizante (`LinhaDoTempo`),
